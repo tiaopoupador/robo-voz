@@ -1,0 +1,217 @@
+{
+ "shorts": [
+  {
+   "id": "02-13-salario-conta-de-luz",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas"
+    ],
+    "trechos": [
+     "A primeira parcela do benefício deve ser paga até a próxima segunda-feira (30).",
+     "As campanhas oferecem condições de parcelamento e descontos, que variam conforme a empresa, e podem ajudar consumidores a evitar a negativação e até o corte de energia.",
+     "A empresa oferece parcelamento em até 12 vezes, com entrada de 30% do valor devido.",
+     "para clientes de São Paulo, Rio de Janeiro e Ceará com contas de energia vencidas há mais de 60 dias",
+     "O país tem mais de 40 distribuidoras"
+    ]
+   },
+   "titulo_yt": "Conta de luz atrasada? Dá pra usar o décimo terceiro e renegociar 💡 #shorts",
+   "titulo_curto": "Conta de luz atrasada: renegocie com o décimo terceiro",
+   "descricao_yt": "Distribuidoras de energia abriram campanhas para renegociar dívida com desconto, de olho no décimo terceiro salário. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 27/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #contadeluz #decimoterceiro #renegociacao #shorts",
+   "legenda": "Distribuidoras de energia estão renegociando dívidas com desconto, de olho no décimo terceiro salário. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (27/11/2026).\n\n#plantaodotiao #contadeluz #decimoterceiro #renegociacao #seubolso",
+   "legenda_curta": "Distribuidoras de energia estão renegociando dívidas com desconto, de olho no décimo terceiro salário. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "conta de luz atrasada",
+    "décimo terceiro",
+    "renegociação",
+    "energia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Conta de luz atrasada? Tem distribuidora oferecendo desconto e parcelamento, de olho no seu décimo terceiro. E a primeira parcela é paga até segunda!",
+     "tela": "Conta de luz atrasada? Tem distribuidora oferecendo desconto e parcelamento, de olho no seu décimo terceiro. E a primeira parcela é paga até segunda!"
+    },
+    {
+     "fala": "As distribuidoras abriram campanhas de renegociação para quem quer usar o décimo terceiro e quitar o débito.",
+     "tela": "As distribuidoras abriram campanhas de renegociação para quem quer usar o décimo terceiro e quitar o débito."
+    },
+    {
+     "fala": "O desconto e o parcelamento variam conforme a empresa. E o país tem mais de quarenta distribuidoras, então confere a sua.",
+     "tela": "O desconto e o parcelamento variam conforme a empresa. E o país tem mais de 40 distribuidoras, então confere a sua."
+    },
+    {
+     "fala": "Um exemplo: a Enel, em São Paulo, Rio de Janeiro e Ceará, parcela em até doze vezes, com entrada de trinta por cento do valor devido.",
+     "tela": "Um exemplo: a Enel, em São Paulo, Rio de Janeiro e Ceará, parcela em até 12 vezes, com entrada de 30% do valor devido."
+    },
+    {
+     "fala": "Vale para conta vencida há mais de sessenta dias, e a campanha vai até trinta e um de dezembro.",
+     "tela": "Vale para conta vencida há mais de 60 dias, e a campanha vai até 31 de dezembro."
+    },
+    {
+     "fala": "Segundo a reportagem, renegociar pode ajudar a evitar a negativação e até o corte de energia.",
+     "tela": "Segundo a reportagem, renegociar pode ajudar a evitar a negativação e até o corte de energia."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como é a campanha da Enel, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como é a campanha da Enel, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta de luz *atrasada*? Dá pra negociar",
+     "emoji": "💡"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Desconto e parcelamento no *décimo terceiro*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 2,
+     "tipo": "lista",
+     "titulo": "CAMPANHAS DE RENEGOCIAÇÃO",
+     "itens": [
+      {
+       "t": "Descontos",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "t": "Parcelamento",
+       "ok": true,
+       "linha": 1,
+       "palavra": 5
+      },
+      {
+       "t": "Quitar com o décimo terceiro",
+       "ok": true,
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 40,
+     "antes": "mais de ",
+     "depois": "",
+     "rotulo": "distribuidoras de energia no país",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Campanha da Enel",
+     "cards": [
+      {
+       "emoji": "📍",
+       "t": "Estados",
+       "valor": "SP, RJ e CE",
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "emoji": "🧾",
+       "t": "Parcelas",
+       "valor": "até 12 vezes",
+       "ok": true,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "emoji": "💵",
+       "t": "Entrada",
+       "valor": "30% da dívida",
+       "linha": 3,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 18,
+     "tipo": "numero",
+     "ate": 30,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "de entrada sobre o valor devido",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "compara",
+     "titulo": "Quem pode entrar na Enel",
+     "de": "em dia",
+     "para": "mais de 60 dias",
+     "rotuloDe": "fora da campanha",
+     "rotuloPara": "conta vencida",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "RENEGOCIAR PODE EVITAR",
+     "itens": [
+      {
+       "t": "Negativação",
+       "ok": true,
+       "linha": 5,
+       "palavra": 8
+      },
+      {
+       "t": "Corte de energia",
+       "ok": true,
+       "linha": 5,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como é a campanha da Enel? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 22,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}

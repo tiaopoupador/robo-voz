@@ -1,0 +1,785 @@
+{
+ "shorts": [
+  {
+   "id": "01-conta-de-luz-dezembro",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro"
+    ],
+    "trechos": [
+     "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo terceiro mês seguido.",
+     "Quando a conta de luz é calculada pela bandeira verde, não há nenhum acréscimo.",
+     "Quando são aplicadas as bandeiras vermelha ou amarela, a conta sofre acréscimos de acordo com o consumo de cada cliente."
+    ]
+   },
+   "titulo_yt": "Conta de luz em dezembro: vem taxa extra ou não? 💡 #shorts",
+   "titulo_curto": "Conta de luz em dezembro: vem taxa extra?",
+   "descricao_yt": "A Aneel decidiu a bandeira tarifária de dezembro. O que muda na sua conta de luz, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Aneel, 27/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #contadeluz #bandeiraverde #shorts",
+   "legenda": "A Aneel manteve a bandeira verde pelo terceiro mês seguido. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Aneel (27/11/2026).\n\n#plantaodotiao #contadeluz #bandeiraverde #aneel #seubolso",
+   "legenda_curta": "A Aneel manteve a bandeira verde pelo terceiro mês seguido. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "conta de luz",
+    "bandeira verde",
+    "aneel",
+    "energia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A conta de luz de dezembro vem com taxa extra? A Aneel decidiu e a resposta é: não! Pelo terceiro mês seguido.",
+     "tela": "A conta de luz de dezembro vem com taxa extra? A Aneel decidiu e a resposta é: não! Pelo 3º mês seguido."
+    },
+    {
+     "fala": "A Aneel manteve a bandeira verde. Isso quer dizer que, em dezembro, não tem nenhum acréscimo na conta por causa do custo de gerar a energia.",
+     "tela": "A Aneel manteve a bandeira verde. Isso quer dizer que, em dezembro, não tem nenhum acréscimo na conta por causa do custo de gerar a energia."
+    },
+    {
+     "fala": "Funciona assim: a cor da bandeira mostra quanto está custando gerar a energia que chega na sua casa, no comércio e na indústria.",
+     "tela": "Funciona assim: a cor da bandeira mostra quanto está custando gerar a energia que chega na sua casa, no comércio e na indústria."
+    },
+    {
+     "fala": "Quando a bandeira é amarela ou vermelha, a conta sobe de acordo com o consumo de cada cliente. Na verde, não sobe nada.",
+     "tela": "Quando a bandeira é amarela ou vermelha, a conta sobe de acordo com o consumo de cada cliente. Na verde, não sobe nada."
+    },
+    {
+     "fala": "E por que ficou verde? Segundo a Aneel, as condições de geração de energia no país estão favoráveis.",
+     "tela": "E por que ficou verde? Segundo a Aneel, as condições de geração de energia no país estão favoráveis."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como a Aneel define a cor da bandeira de cada mês, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como a Aneel define a cor da bandeira de cada mês, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta de luz em *dezembro*: vem taxa extra?",
+     "emoji": "💡"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "A resposta é *NÃO*!",
+     "emoji": "✅"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Bandeira de dezembro",
+     "cards": [
+      {
+       "emoji": "🟢",
+       "t": "Bandeira verde",
+       "valor": "sem acréscimo",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "emoji": "💡",
+       "t": "Sua conta",
+       "valor": "sem taxa extra",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "A BANDEIRA MOSTRA O CUSTO DE GERAR ENERGIA",
+     "itens": [
+      {
+       "t": "Casas",
+       "ok": true,
+       "linha": 2,
+       "palavra": 18
+      },
+      {
+       "t": "Comércio",
+       "ok": true,
+       "linha": 2,
+       "palavra": 21
+      },
+      {
+       "t": "Indústria",
+       "ok": true,
+       "linha": 2,
+       "palavra": 24
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 2,
+     "tipo": "compara",
+     "titulo": "Como a conta muda",
+     "de": "Verde",
+     "para": "Amarela ou vermelha",
+     "rotuloDe": "nenhum acréscimo",
+     "rotuloPara": "conta sobe com o consumo",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 12,
+     "tipo": "numero",
+     "ate": 0,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "de acréscimo na bandeira verde",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Bandeira verde seguida",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "1º mês",
+       "valor": 1,
+       "txt": "verde"
+      },
+      {
+       "rotulo": "2º mês",
+       "valor": 2,
+       "txt": "verde"
+      },
+      {
+       "rotulo": "dezembro",
+       "valor": 3,
+       "txt": "verde"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Três meses seguidos!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 8,
+     "tipo": "manchete",
+     "texto": "Geração de energia está *favorável*",
+     "emoji": "⚡"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "Como a Aneel escolhe a cor? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 23,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-13-salario-conta-de-luz",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas"
+    ],
+    "trechos": [
+     "A primeira parcela do benefício deve ser paga até a próxima segunda-feira (30).",
+     "As campanhas oferecem condições de parcelamento e descontos, que variam conforme a empresa, e podem ajudar consumidores a evitar a negativação e até o corte de energia.",
+     "A empresa oferece parcelamento em até 12 vezes, com entrada de 30% do valor devido.",
+     "para clientes de São Paulo, Rio de Janeiro e Ceará com contas de energia vencidas há mais de 60 dias",
+     "O país tem mais de 40 distribuidoras"
+    ]
+   },
+   "titulo_yt": "Conta de luz atrasada? Dá pra usar o 13º e renegociar 💡 #shorts",
+   "titulo_curto": "Conta de luz atrasada: renegocie com o 13º",
+   "descricao_yt": "Distribuidoras de energia abriram campanhas para renegociar dívida com desconto, de olho no 13º salário. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 27/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #contadeluz #13salario #renegociacao #shorts",
+   "legenda": "Distribuidoras de energia estão renegociando dívidas com desconto, de olho no 13º salário. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (27/11/2026).\n\n#plantaodotiao #contadeluz #13salario #renegociacao #seubolso",
+   "legenda_curta": "Distribuidoras de energia estão renegociando dívidas com desconto, de olho no 13º salário. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "conta de luz atrasada",
+    "13º salário",
+    "renegociação",
+    "energia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Conta de luz atrasada? Tem distribuidora oferecendo desconto e parcelamento, de olho no seu décimo terceiro. E a primeira parcela é paga até segunda!",
+     "tela": "Conta de luz atrasada? Tem distribuidora oferecendo desconto e parcelamento, de olho no seu 13º. E a primeira parcela é paga até segunda!"
+    },
+    {
+     "fala": "As distribuidoras abriram campanhas de renegociação para quem quer usar o décimo terceiro e quitar o débito.",
+     "tela": "As distribuidoras abriram campanhas de renegociação para quem quer usar o 13º e quitar o débito."
+    },
+    {
+     "fala": "O desconto e o parcelamento variam conforme a empresa. E o país tem mais de quarenta distribuidoras, então confere a sua.",
+     "tela": "O desconto e o parcelamento variam conforme a empresa. E o país tem mais de 40 distribuidoras, então confere a sua."
+    },
+    {
+     "fala": "Um exemplo: a Enel, em São Paulo, Rio de Janeiro e Ceará, parcela em até doze vezes, com entrada de trinta por cento do valor devido.",
+     "tela": "Um exemplo: a Enel, em São Paulo, Rio de Janeiro e Ceará, parcela em até 12 vezes, com entrada de 30% do valor devido."
+    },
+    {
+     "fala": "Vale para conta vencida há mais de sessenta dias, e a campanha vai até trinta e um de dezembro.",
+     "tela": "Vale para conta vencida há mais de 60 dias, e a campanha vai até 31 de dezembro."
+    },
+    {
+     "fala": "Segundo a reportagem, renegociar pode ajudar a evitar a negativação e até o corte de energia.",
+     "tela": "Segundo a reportagem, renegociar pode ajudar a evitar a negativação e até o corte de energia."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como é a campanha da Enel, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como é a campanha da Enel, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta de luz *atrasada*? Dá pra negociar",
+     "emoji": "💡"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "manchete",
+     "texto": "Desconto e parcelamento de olho no *13º*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 2,
+     "tipo": "lista",
+     "titulo": "CAMPANHAS DE RENEGOCIAÇÃO",
+     "itens": [
+      {
+       "t": "Descontos",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      },
+      {
+       "t": "Parcelamento",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      },
+      {
+       "t": "Quitar com o 13º",
+       "ok": true,
+       "linha": 1,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 40,
+     "antes": "mais de ",
+     "depois": "",
+     "rotulo": "distribuidoras de energia no país",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Campanha da Enel",
+     "cards": [
+      {
+       "emoji": "📍",
+       "t": "Estados",
+       "valor": "SP, RJ e CE",
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "emoji": "🧾",
+       "t": "Parcelas",
+       "valor": "até 12 vezes",
+       "ok": true,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "emoji": "💵",
+       "t": "Entrada",
+       "valor": "30% da dívida",
+       "linha": 3,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 18,
+     "tipo": "numero",
+     "ate": 30,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "de entrada sobre o valor devido",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "compara",
+     "titulo": "Quem pode entrar na Enel",
+     "de": "em dia",
+     "para": "mais de 60 dias",
+     "rotuloDe": "fora da campanha",
+     "rotuloPara": "conta vencida",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "RENEGOCIAR PODE EVITAR",
+     "itens": [
+      {
+       "t": "Negativação",
+       "ok": true,
+       "linha": 5,
+       "palavra": 8
+      },
+      {
+       "t": "Corte de energia",
+       "ok": true,
+       "linha": 5,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como é a campanha da Enel? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 22,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-dolar-cai-trabuco",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco"
+    ],
+    "trechos": [
+     "O dólar caiu quase 4% nesta sexta-feira (27) e fechou em R$ 5,51, após a confirmação de Luiz Carlos Trabuco no comando do Ministério da Fazenda no próximo governo de Luiz Inácio Lula da Silva.",
+     "a moeda americana acumulou recuo de pouco mais de 7% na semana, o maior desde outubro de 2008",
+     "queda do dólar na semana: 7,07%",
+     "Ibovespa: 176.573,35 pontos (-0,13%); alta da bolsa na semana: 6,13%"
+    ]
+   },
+   "titulo_yt": "Dólar caiu quase 4% em um dia: maior queda semanal desde 2008 💵 #shorts",
+   "titulo_curto": "Dólar cai a R$ 5,51: maior queda desde 2008",
+   "descricao_yt": "O dólar caiu quase 4% e fechou em R$ 5,51, na maior queda semanal desde outubro de 2008. O que isso muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 27/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #dolar #economia #shorts",
+   "legenda": "O dólar caiu quase 4% e fechou em R$ 5,51, a maior queda semanal desde outubro de 2008. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (27/11/2026).\n\n#plantaodotiao #dolar #economia #bolsa #seubolso",
+   "legenda_curta": "O dólar caiu quase 4% e fechou em R$ 5,51, a maior queda semanal desde outubro de 2008. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar",
+    "queda do dólar",
+    "bolsa de valores",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar caiu quase quatro por cento em um dia só e fechou em cinco reais e cinquenta e um centavos! Será que isso chega no seu bolso?",
+     "tela": "O dólar caiu quase 4% em um dia só e fechou em R$ 5,51! Será que isso chega no seu bolso?"
+    },
+    {
+     "fala": "Foi nesta sexta, depois que a escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda foi confirmada.",
+     "tela": "Foi nesta sexta, depois que a escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda foi confirmada."
+    },
+    {
+     "fala": "Foi a quinta queda seguida. Na semana, o dólar recuou mais de sete por cento, a maior queda semanal desde outubro de dois mil e oito.",
+     "tela": "Foi a 5ª queda seguida. Na semana, o dólar recuou mais de 7%, a maior queda semanal desde outubro de 2008."
+    },
+    {
+     "fala": "A bolsa de valores fechou o dia em leve baixa, de zero vírgula treze por cento, mas subiu mais de seis por cento na semana.",
+     "tela": "A bolsa de valores fechou o dia em leve baixa, de 0,13%, mas subiu mais de 6% na semana."
+    },
+    {
+     "fala": "O petróleo também terminou o dia em queda. O Brent fechou em noventa dólares e oitenta e quatro centavos.",
+     "tela": "O petróleo também terminou o dia em queda. O Brent fechou em US$ 90,84."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quanto a bolsa subiu na semana, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quanto a bolsa subiu na semana, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O dólar *despencou* em um dia",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 3.97,
+     "antes": "-",
+     "depois": "%",
+     "rotulo": "queda do dólar em um dia",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "numero",
+     "ate": 5.51,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "onde o dólar fechou",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Trabuco confirmado na *Fazenda*",
+     "emoji": "🏛️"
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "grafico",
+     "titulo": "Dólar: queda na semana",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "dia",
+       "valor": 3.97,
+       "txt": "-3,97%"
+      },
+      {
+       "rotulo": "semana",
+       "valor": 7.07,
+       "txt": "-7,07%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Maior queda desde 2008!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 2,
+     "tipo": "cards",
+     "titulo": "Como fechou a semana",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Dólar",
+       "valor": "- 7,07%",
+       "ok": true,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "emoji": "📈",
+       "t": "Bolsa",
+       "valor": "+ 6,13%",
+       "ok": true,
+       "linha": 3,
+       "palavra": 13
+      },
+      {
+       "emoji": "🛢️",
+       "t": "Petróleo",
+       "valor": "em queda",
+       "linha": 4,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 90.84,
+     "antes": "US$ ",
+     "depois": "",
+     "rotulo": "petróleo Brent no fechamento",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Quanto a bolsa subiu? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 23,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "04-trabalhador-ganha-mais",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/rendimento-real-do-trabalhador-cresceu-35-em-um-ano"
+    ],
+    "trechos": [
+     "O rendimento real habitual de todos os trabalhos ficou em R$ 3.812, no trimestre encerrado em outubro deste ano.",
+     "de 3,5% em relação ao trimestre encerrado em outubro do ano passado",
+     "a taxa de desemprego atingiu 5,1% no trimestre, ficando abaixo dos 5,3% de julho e dos 5,4% de outubro de 2025",
+     "O contingente de 103,7 milhões é recorde."
+    ]
+   },
+   "titulo_yt": "Salário do brasileiro subiu 3,5% e desemprego caiu a 5,1% 📈 #shorts",
+   "titulo_curto": "Rendimento do trabalhador sobe 3,5% em um ano",
+   "descricao_yt": "O IBGE mostrou que o rendimento real do trabalhador cresceu 3,5% em um ano e o desemprego caiu para 5,1%. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE, 27/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #salario #desemprego #ibge #shorts",
+   "legenda": "O rendimento real do trabalhador cresceu 3,5% em um ano e o desemprego caiu para 5,1%. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE (27/11/2026).\n\n#plantaodotiao #salario #desemprego #ibge #seubolso",
+   "legenda_curta": "O rendimento real do trabalhador cresceu 3,5% em um ano e o desemprego caiu para 5,1%. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário",
+    "desemprego",
+    "ibge",
+    "renda do trabalhador",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O rendimento do trabalhador brasileiro subiu três vírgula cinco por cento em um ano. Isso quer dizer que o seu salário rende mais?",
+     "tela": "O rendimento do trabalhador brasileiro subiu 3,5% em um ano. Isso quer dizer que o seu salário rende mais?"
+    },
+    {
+     "fala": "O IBGE mostrou que o rendimento real habitual, já descontada a inflação, ficou em três mil, oitocentos e doze reais.",
+     "tela": "O IBGE mostrou que o rendimento real habitual, já descontada a inflação, ficou em R$ 3.812."
+    },
+    {
+     "fala": "Esse valor é de um por cento a mais do que no trimestre encerrado em julho. E três vírgula cinco por cento a mais do que um ano atrás.",
+     "tela": "Esse valor é 1% maior do que no trimestre encerrado em julho. E 3,5% maior do que um ano atrás."
+    },
+    {
+     "fala": "O desemprego caiu para cinco vírgula um por cento no trimestre. Era cinco vírgula três em julho e cinco vírgula quatro em outubro do ano passado.",
+     "tela": "O desemprego caiu para 5,1% no trimestre. Era 5,3% em julho e 5,4% em outubro do ano passado."
+    },
+    {
+     "fala": "E tem mais gente trabalhando: cento e três vírgula sete milhões de pessoas ocupadas, um número recorde.",
+     "tela": "E tem mais gente trabalhando: 103,7 milhões de pessoas ocupadas, um número recorde."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quanto cresceu a massa de rendimento, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quanto cresceu a massa de rendimento, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O rendimento do trabalhador *subiu*",
+     "emoji": "📈"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 3.5,
+     "antes": "+",
+     "depois": "%",
+     "rotulo": "rendimento real em um ano",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 1,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 3812,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "rendimento real habitual por mês",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "grafico",
+     "titulo": "Rendimento real: quanto cresceu",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "desde julho",
+       "valor": 1,
+       "txt": "+ 1%"
+      },
+      {
+       "rotulo": "em um ano",
+       "valor": 3.5,
+       "txt": "+ 3,5%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Salário rendendo mais!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Taxa de desemprego",
+     "de": "5,4%",
+     "para": "5,1%",
+     "rotuloDe": "outubro de 2025",
+     "rotuloPara": "trimestre até outubro",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Mais gente trabalhando",
+     "cards": [
+      {
+       "emoji": "👷",
+       "t": "Pessoas ocupadas",
+       "valor": "103,7 milhões",
+       "ok": true,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "emoji": "🏆",
+       "t": "Recorde",
+       "valor": "número recorde",
+       "ok": true,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "emoji": "📉",
+       "t": "Desemprego",
+       "valor": "5,1%",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quanto cresceu a massa de rendimento? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 22,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}
