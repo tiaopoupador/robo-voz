@@ -1,0 +1,618 @@
+{
+ "data": "2026-11-30",
+ "texto": "plantao-2026-11-30.txt",
+ "tela": [
+  "A Pluxee cancelou cartões virtuais de vale-refeição e vale-alimentação! Será que o seu foi atingido?",
+  "A empresa que administra esses benefícios anunciou o cancelamento preventivo de parte dos cartões virtuais neste domingo.",
+  "O motivo: um acesso não autorizado a uma parte dos sistemas dela no Brasil. O problema foi detectado na quarta-feira.",
+  "Os dados que foram acessados incluem o CPF, o nome do titular e o número do cartão.",
+  "A empresa diz que não houve acesso a senhas, dados biométricos nem credenciais de autenticação.",
+  "Você usa cartão da Pluxee? Comenta SIM ou NÃO!",
+  "E se quiser saber o que a empresa fez para proteger os sistemas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "A primeira parcela do décimo terceiro vence hoje! E a sua conta de luz atrasada pode ficar mais barata para pagar. Entenda!",
+  "As distribuidoras de energia abriram campanhas para renegociar dívida com quem quer usar o décimo terceiro.",
+  "Elas oferecem parcelamento e desconto. O valor muda conforme a empresa e o tipo de dívida.",
+  "Um exemplo é a Enel, em São Paulo, Rio de Janeiro e Ceará. Vale para conta vencida há mais de 60 dias. Dá para parcelar em até 12 vezes, com entrada de 30%.",
+  "E vale a pena resolver logo, porque a dívida pode levar ao nome sujo e até ao corte de energia.",
+  "Você tem conta de luz atrasada? Comenta SIM ou NÃO!",
+  "E se quiser saber como é a campanha de outras distribuidoras, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "Quem usa o rotativo do cartão de crédito vai perder limite a partir de julho de 2027! Entenda a regra.",
+  "O Conselho Monetário Nacional e o Banco Central anunciaram um pacote para segurar o superendividamento das famílias.",
+  "O banco vai reduzir aos poucos o limite de quem, nos últimos seis meses, deixou de pagar a fatura inteira três vezes ou mais, em meses diferentes.",
+  "O rotativo é uma das modalidades de crédito mais caras do mercado. A ideia é evitar que a dívida vire bola de neve.",
+  "O pacote também restringe novos empréstimos para quem já está com dificuldade financeira. A mudança só vale a partir de julho do ano que vem.",
+  "Você já caiu no rotativo? Comenta SIM ou NÃO!",
+  "E se quiser saber como o limite vai ser reduzido, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O Tesouro Direto teve o melhor outubro da história! E um título novo, o Tesouro Reserva, é uma das razões.",
+  "No mês passado, o Tesouro Direto vendeu R$ 10,57 bilhões em títulos para pessoas físicas pela internet.",
+  "O Tesouro Reserva é um título novo ligado aos juros básicos. Funciona como as caixinhas dos bancos digitais.",
+  "Ele vendeu R$ 1,26 bilhão em outubro. Isso é 11,9% de tudo que foi vendido.",
+  "Mas calma: o recorde de todos os meses continua sendo de agosto, com R$ 15 bilhões.",
+  "Você investe no Tesouro Direto? Comenta SIM ou NÃO!",
+  "E se quiser saber quais títulos foram os mais procurados, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-11-30/fontes.md",
+ "shorts": [
+  {
+   "id": "01-pluxee-cartoes-cancelados",
+   "titulo": "Pluxee cancelou cartões de vale-refeição: o seu foi atingido? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Pluxee *cancelou* cartões virtuais",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "O *seu* cartão foi atingido?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que a Pluxee administra",
+     "cards": [
+      {
+       "emoji": "🍽️",
+       "t": "Vale-refeição",
+       "valor": "cartão virtual",
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "emoji": "🛒",
+       "t": "Vale-alimentação",
+       "valor": "cartão virtual",
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "emoji": "🚫",
+       "t": "Parte dos cartões",
+       "valor": "cancelados",
+       "ok": false,
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "manchete",
+     "texto": "Acesso *não autorizado* aos sistemas",
+     "emoji": "🔓"
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "lista",
+     "titulo": "O QUE FOI ACESSADO",
+     "itens": [
+      {
+       "t": "CPF",
+       "ok": false,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "t": "Nome do titular",
+       "ok": false,
+       "linha": 3,
+       "palavra": 7
+      },
+      {
+       "t": "Número do cartão",
+       "ok": false,
+       "linha": 3,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "O QUE NÃO FOI ACESSADO",
+     "itens": [
+      {
+       "t": "Senhas",
+       "ok": true,
+       "linha": 4,
+       "palavra": 8
+      },
+      {
+       "t": "Dados biométricos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "t": "Credenciais de autenticação",
+       "ok": true,
+       "linha": 4,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você usa cartão da Pluxee?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "O que a empresa fez? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-decimo-terceiro-divida-luz",
+   "titulo": "Décimo terceiro cai hoje: dá para limpar a conta de luz atrasada? 💡 #shorts",
+   "linhas": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Décimo terceiro vence *hoje*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Conta de luz atrasada *mais fácil* de pagar",
+     "emoji": "💡"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Campanha das distribuidoras",
+     "cards": [
+      {
+       "emoji": "💡",
+       "t": "Distribuidoras",
+       "valor": "renegociam",
+       "ok": true,
+       "linha": 1,
+       "palavra": 1
+      },
+      {
+       "emoji": "💰",
+       "t": "Décimo terceiro",
+       "valor": "quita a dívida",
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 2,
+     "tipo": "lista",
+     "titulo": "O QUE ELAS OFERECEM",
+     "itens": [
+      {
+       "t": "Parcelamento",
+       "ok": true,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "t": "Desconto",
+       "ok": true,
+       "linha": 2,
+       "palavra": 5
+      },
+      {
+       "t": "Igual em todo lugar",
+       "ok": false,
+       "linha": 2,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 19,
+     "tipo": "numero",
+     "ate": 12,
+     "antes": "até ",
+     "depois": "x",
+     "rotulo": "parcelas da campanha da Enel",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 25,
+     "tipo": "numero",
+     "ate": 30,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "de entrada do valor devido",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Se a conta continuar atrasada",
+     "cards": [
+      {
+       "emoji": "📛",
+       "t": "Nome sujo",
+       "valor": "negativação",
+       "ok": false,
+       "linha": 4,
+       "palavra": 11
+      },
+      {
+       "emoji": "🔌",
+       "t": "Energia",
+       "valor": "corte",
+       "ok": false,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você tem conta de luz atrasada?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como é a campanha das outras? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "03-rotativo-cartao",
+   "titulo": "Cartão de crédito: quem usa o rotativo vai perder limite em 2027 💳 #shorts",
+   "linhas": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Rotativo do cartão: *limite menor* em 2027",
+     "emoji": "💳"
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "Vale a partir de *julho de 2027*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem anunciou o pacote",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Conselho Monetário",
+       "valor": "Nacional",
+       "linha": 1,
+       "palavra": 1
+      },
+      {
+       "emoji": "🏦",
+       "t": "Banco Central",
+       "valor": "anunciou",
+       "linha": 1,
+       "palavra": 5
+      },
+      {
+       "emoji": "👨‍👩‍👧",
+       "t": "Famílias",
+       "valor": "menos dívida",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "lista",
+     "titulo": "QUEM PERDE LIMITE",
+     "itens": [
+      {
+       "t": "Olhada de seis meses",
+       "ok": false,
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "t": "Três faturas não pagas",
+       "ok": false,
+       "linha": 2,
+       "palavra": 17
+      },
+      {
+       "t": "Em meses diferentes",
+       "ok": false,
+       "linha": 2,
+       "palavra": 22
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Limite de quem usa muito o rotativo",
+     "de": "limite atual",
+     "para": "cai aos poucos",
+     "rotuloDe": "hoje",
+     "rotuloPara": "a partir de julho de 2027",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE O PACOTE FAZ",
+     "itens": [
+      {
+       "t": "Corta limite do rotativo",
+       "ok": false,
+       "linha": 4,
+       "palavra": 0
+      },
+      {
+       "t": "Restringe novo empréstimo",
+       "ok": false,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Protege contra dívida",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já caiu no rotativo?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como o limite vai cair? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "04-tesouro-direto-outubro",
+   "titulo": "Tesouro Direto: melhor outubro da história, mas o que é Tesouro Reserva? 💰 #shorts",
+   "linhas": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Tesouro Direto: *melhor outubro* da história",
+     "emoji": "📈"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Um título novo: *Tesouro Reserva*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 10.57,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "vendidos em outubro",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Tesouro Reserva",
+     "cards": [
+      {
+       "emoji": "🆕",
+       "t": "Título novo",
+       "valor": "lançado",
+       "linha": 2,
+       "palavra": 4
+      },
+      {
+       "emoji": "📊",
+       "t": "Ligado aos juros",
+       "valor": "básicos",
+       "linha": 2,
+       "palavra": 8
+      },
+      {
+       "emoji": "🏦",
+       "t": "Como caixinha",
+       "valor": "de banco digital",
+       "ok": true,
+       "linha": 2,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 2,
+     "tipo": "numero",
+     "ate": 1.26,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "vendidos só do Tesouro Reserva",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Vendas do Tesouro Direto",
+     "barras": [
+      {
+       "rotulo": "setembro",
+       "valor": 8.77,
+       "txt": "R$ 8,77 bi"
+      },
+      {
+       "rotulo": "outubro",
+       "valor": 10.57,
+       "txt": "R$ 10,57 bi"
+      },
+      {
+       "rotulo": "agosto",
+       "valor": 15,
+       "txt": "R$ 15 bi"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Agosto segue como recorde!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você investe no Tesouro Direto?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quais títulos mais venderam? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

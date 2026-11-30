@@ -1,0 +1,750 @@
+{
+ "shorts": [
+  {
+   "id": "01-decimo-terceiro-divida-luz",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas"
+    ],
+    "trechos": [
+     "A primeira parcela do benefício deve ser paga até a próxima segunda-feira (30)",
+     "As campanhas oferecem condições de parcelamento e descontos, que variam conforme a empresa, e podem ajudar consumidores a evitar a negativação e até o corte de energia",
+     "A empresa oferece parcelamento em até 12 vezes, com entrada de 30% do valor devido"
+    ]
+   },
+   "titulo_yt": "Décimo terceiro cai hoje: dá para limpar a conta de luz atrasada? 💡 #shorts",
+   "titulo_curto": "Décimo terceiro: dá pra limpar a conta de luz?",
+   "descricao_yt": "A primeira parcela do décimo terceiro vence hoje, e as distribuidoras de energia abriram campanhas para renegociar dívida. O que isso muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê tem conta de luz atrasada? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados das distribuidoras de energia, 27/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #contadeluz #decimoterceiro #shorts",
+   "legenda": "A primeira parcela do décimo terceiro vence hoje, e as distribuidoras abriram campanha para renegociar conta de luz atrasada. Você tem conta atrasada?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (27/11/2026).\n\n#plantaodotiao #contadeluz #decimoterceiro #renegociacao #seubolso",
+   "legenda_curta": "O décimo terceiro cai hoje e as distribuidoras abriram campanha para renegociar conta de luz atrasada. Você tem conta atrasada? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "conta de luz",
+    "décimo terceiro",
+    "renegociar dívida",
+    "enel",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A primeira parcela do décimo terceiro vence hoje! E a sua conta de luz atrasada pode ficar mais barata para pagar. Entenda!",
+     "tela": "A primeira parcela do décimo terceiro vence hoje! E a sua conta de luz atrasada pode ficar mais barata para pagar. Entenda!"
+    },
+    {
+     "fala": "As distribuidoras de energia abriram campanhas para renegociar dívida com quem quer usar o décimo terceiro.",
+     "tela": "As distribuidoras de energia abriram campanhas para renegociar dívida com quem quer usar o décimo terceiro."
+    },
+    {
+     "fala": "Elas oferecem parcelamento e desconto. O valor muda conforme a empresa e o tipo de dívida.",
+     "tela": "Elas oferecem parcelamento e desconto. O valor muda conforme a empresa e o tipo de dívida."
+    },
+    {
+     "fala": "Um exemplo é a Enel, em São Paulo, Rio de Janeiro e Ceará. Vale para conta vencida há mais de sessenta dias. Dá para parcelar em até doze vezes, com entrada de trinta por cento.",
+     "tela": "Um exemplo é a Enel, em São Paulo, Rio de Janeiro e Ceará. Vale para conta vencida há mais de 60 dias. Dá para parcelar em até 12 vezes, com entrada de 30%."
+    },
+    {
+     "fala": "E vale a pena resolver logo, porque a dívida pode levar ao nome sujo e até ao corte de energia.",
+     "tela": "E vale a pena resolver logo, porque a dívida pode levar ao nome sujo e até ao corte de energia."
+    },
+    {
+     "fala": "Você tem conta de luz atrasada? Comenta SIM ou NÃO!",
+     "tela": "Você tem conta de luz atrasada? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como é a campanha de outras distribuidoras, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como é a campanha de outras distribuidoras, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Décimo terceiro vence *hoje*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Conta de luz atrasada *mais fácil* de pagar",
+     "emoji": "💡"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Campanha das distribuidoras",
+     "cards": [
+      {
+       "emoji": "💡",
+       "t": "Distribuidoras",
+       "valor": "renegociam",
+       "ok": true,
+       "linha": 1,
+       "palavra": 1
+      },
+      {
+       "emoji": "💰",
+       "t": "Seu 13º",
+       "valor": "quita a dívida",
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 2,
+     "tipo": "lista",
+     "titulo": "O QUE ELAS OFERECEM",
+     "itens": [
+      {
+       "t": "Parcelamento",
+       "ok": true,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "t": "Desconto",
+       "ok": true,
+       "linha": 2,
+       "palavra": 5
+      },
+      {
+       "t": "Igual em todo lugar",
+       "ok": false,
+       "linha": 2,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 12,
+     "antes": "até ",
+     "depois": "x",
+     "rotulo": "parcelas da campanha da Enel",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 23,
+     "tipo": "numero",
+     "ate": 30,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "de entrada do valor devido",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Se a conta continuar atrasada",
+     "cards": [
+      {
+       "emoji": "📛",
+       "t": "Nome sujo",
+       "valor": "negativação",
+       "ok": false,
+       "linha": 4,
+       "palavra": 11
+      },
+      {
+       "emoji": "🔌",
+       "t": "Energia",
+       "valor": "corte",
+       "ok": false,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você tem conta de luz atrasada?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como é a campanha das outras? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-rotativo-cartao",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito"
+    ],
+    "trechos": [
+     "A partir de julho de 2027, os clientes que recorrem repetidamente ao rotativo terão redução gradual dos limites dos cartões de crédito",
+     "deixarem de pagar integralmente três ou mais faturas, em meses diferentes, e recorrerem ao crédito rotativo",
+     "nos últimos seis meses",
+     "O pacote também restringe a concessão de novos empréstimos a consumidores com dificuldades financeiras"
+    ]
+   },
+   "titulo_yt": "Cartão de crédito: quem usa o rotativo vai perder limite em 2027 💳 #shorts",
+   "titulo_curto": "Rotativo do cartão: você pode perder limite em 2027",
+   "descricao_yt": "A partir de julho de 2027, quem recorre repetidamente ao rotativo do cartão terá o limite reduzido aos poucos. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê já usou o rotativo? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Conselho Monetário Nacional e do Banco Central, 29/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #cartaodecredito #rotativo #shorts",
+   "legenda": "A partir de julho de 2027, quem usa o rotativo do cartão várias vezes vai ter o limite reduzido aos poucos. Você já usou o rotativo?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (29/11/2026).\n\n#plantaodotiao #cartaodecredito #rotativo #superendividamento #seubolso",
+   "legenda_curta": "A partir de julho de 2027, quem usa o rotativo do cartão várias vezes vai ter o limite reduzido aos poucos. Você já usou o rotativo? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "rotativo do cartão",
+    "cartão de crédito",
+    "limite do cartão",
+    "banco central",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Quem usa o rotativo do cartão de crédito vai perder limite a partir de julho de dois mil e vinte e sete! Entenda a regra.",
+     "tela": "Quem usa o rotativo do cartão de crédito vai perder limite a partir de julho de 2027! Entenda a regra."
+    },
+    {
+     "fala": "O Conselho Monetário Nacional e o Banco Central anunciaram um pacote para segurar o superendividamento das famílias.",
+     "tela": "O Conselho Monetário Nacional e o Banco Central anunciaram um pacote para segurar o superendividamento das famílias."
+    },
+    {
+     "fala": "O banco vai reduzir aos poucos o limite de quem, nos últimos seis meses, deixou de pagar a fatura inteira três vezes ou mais, em meses diferentes.",
+     "tela": "O banco vai reduzir aos poucos o limite de quem, nos últimos seis meses, deixou de pagar a fatura inteira 3 vezes ou mais, em meses diferentes."
+    },
+    {
+     "fala": "O rotativo é uma das modalidades de crédito mais caras do mercado. A ideia é evitar que a dívida vire bola de neve.",
+     "tela": "O rotativo é uma das modalidades de crédito mais caras do mercado. A ideia é evitar que a dívida vire bola de neve."
+    },
+    {
+     "fala": "O pacote também restringe novos empréstimos para quem já está com dificuldade financeira. A mudança só vale a partir de julho do ano que vem.",
+     "tela": "O pacote também restringe novos empréstimos para quem já está com dificuldade financeira. A mudança só vale a partir de julho do ano que vem."
+    },
+    {
+     "fala": "Você já caiu no rotativo? Comenta SIM ou NÃO!",
+     "tela": "Você já caiu no rotativo? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como o limite vai ser reduzido, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como o limite vai ser reduzido, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Rotativo do cartão: *limite menor* em 2027",
+     "emoji": "💳"
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "Vale a partir de *julho de 2027*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem anunciou o pacote",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Conselho Monetário",
+       "valor": "Nacional",
+       "linha": 1,
+       "palavra": 1
+      },
+      {
+       "emoji": "🏦",
+       "t": "Banco Central",
+       "valor": "anunciou",
+       "linha": 1,
+       "palavra": 5
+      },
+      {
+       "emoji": "👨‍👩‍👧",
+       "t": "Famílias",
+       "valor": "menos dívida",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 6,
+     "antes": "",
+     "depois": " meses",
+     "rotulo": "de histórico olhados pelo banco",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 17,
+     "tipo": "numero",
+     "ate": 3,
+     "antes": "",
+     "depois": " ou mais",
+     "rotulo": "faturas não pagas por inteiro",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Limite do cartão de quem usa muito o rotativo",
+     "de": "limite atual",
+     "para": "reduzido aos poucos",
+     "rotuloDe": "hoje",
+     "rotuloPara": "a partir de julho de 2027",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE O PACOTE FAZ",
+     "itens": [
+      {
+       "t": "Corta limite do rotativo",
+       "ok": false,
+       "linha": 4,
+       "palavra": 0
+      },
+      {
+       "t": "Restringe novo empréstimo",
+       "ok": false,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Protege contra dívida",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já caiu no rotativo?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como o limite vai cair? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-pluxee-cartoes-cancelados",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca"
+    ],
+    "trechos": [
+     "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários",
+     "O incidente foi detectado na última quarta-feira (25)",
+     "as informações acessadas incluem Cadastro de Pessoas Físicas (CPF), nome do titular e número do cartão",
+     "não houve acesso a senhas, dados biométricos ou credenciais de autenticação dos usuários"
+    ]
+   },
+   "titulo_yt": "Pluxee cancelou cartões de vale-refeição: o seu foi atingido? 🚨 #shorts",
+   "titulo_curto": "Pluxee cancelou cartões virtuais: o seu foi?",
+   "descricao_yt": "A Pluxee, que administra vale-refeição e vale-alimentação, cancelou cartões virtuais depois de um acesso não autorizado. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê usa cartão da Pluxee? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 29/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #pluxee #valerefeicao #shorts",
+   "legenda": "A Pluxee cancelou cartões virtuais de vale-refeição e vale-alimentação depois de um acesso não autorizado. Você usa cartão da Pluxee?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (29/11/2026).\n\n#plantaodotiao #pluxee #valerefeicao #valealimentacao #seubolso",
+   "legenda_curta": "A Pluxee cancelou cartões virtuais de vale-refeição e vale-alimentação depois de um acesso não autorizado. Você usa cartão da Pluxee? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "pluxee",
+    "vale-refeição",
+    "vale-alimentação",
+    "cartão cancelado",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Pluxee cancelou cartões virtuais de vale-refeição e vale-alimentação! Será que o seu foi atingido?",
+     "tela": "A Pluxee cancelou cartões virtuais de vale-refeição e vale-alimentação! Será que o seu foi atingido?"
+    },
+    {
+     "fala": "A empresa que administra esses benefícios anunciou o cancelamento preventivo de parte dos cartões virtuais neste domingo.",
+     "tela": "A empresa que administra esses benefícios anunciou o cancelamento preventivo de parte dos cartões virtuais neste domingo."
+    },
+    {
+     "fala": "O motivo: um acesso não autorizado a uma parte dos sistemas dela no Brasil. O problema foi detectado na quarta-feira.",
+     "tela": "O motivo: um acesso não autorizado a uma parte dos sistemas dela no Brasil. O problema foi detectado na quarta-feira."
+    },
+    {
+     "fala": "Os dados que foram acessados incluem o CPF, o nome do titular e o número do cartão.",
+     "tela": "Os dados que foram acessados incluem o CPF, o nome do titular e o número do cartão."
+    },
+    {
+     "fala": "A empresa diz que não houve acesso a senhas, dados biométricos nem credenciais de autenticação.",
+     "tela": "A empresa diz que não houve acesso a senhas, dados biométricos nem credenciais de autenticação."
+    },
+    {
+     "fala": "Você usa cartão da Pluxee? Comenta SIM ou NÃO!",
+     "tela": "Você usa cartão da Pluxee? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que a empresa fez para proteger os sistemas, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que a empresa fez para proteger os sistemas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Pluxee *cancelou* cartões virtuais",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "O *seu* cartão foi atingido?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que a Pluxee administra",
+     "cards": [
+      {
+       "emoji": "🍽️",
+       "t": "Vale-refeição",
+       "valor": "cartão virtual",
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "emoji": "🛒",
+       "t": "Vale-alimentação",
+       "valor": "cartão virtual",
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "emoji": "🚫",
+       "t": "Parte dos cartões",
+       "valor": "cancelados",
+       "ok": false,
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "manchete",
+     "texto": "Acesso *não autorizado* aos sistemas",
+     "emoji": "🔓"
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "lista",
+     "titulo": "O QUE FOI ACESSADO",
+     "itens": [
+      {
+       "t": "CPF",
+       "ok": false,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "t": "Nome do titular",
+       "ok": false,
+       "linha": 3,
+       "palavra": 7
+      },
+      {
+       "t": "Número do cartão",
+       "ok": false,
+       "linha": 3,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "O QUE NÃO FOI ACESSADO",
+     "itens": [
+      {
+       "t": "Senhas",
+       "ok": true,
+       "linha": 4,
+       "palavra": 8
+      },
+      {
+       "t": "Dados biométricos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "t": "Credenciais de autenticação",
+       "ok": true,
+       "linha": 4,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você usa cartão da Pluxee?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "O que a empresa fez? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "04-tesouro-direto-outubro",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia"
+    ],
+    "trechos": [
+     "No mês passado, o Tesouro Direto vendeu R$ 10,57 bilhões em papéis",
+     "Impulsionadas pelo novo título Tesouro Reserva",
+     "Tesouro Reserva, novo título indexado aos juros básicos que funciona como as caixinhas de bancos digitais, somaram R$ 1,26 bilhões (11,9% do total)",
+     "O recorde histórico de vendas do Tesouro Direto foi registrado em agosto, quando as vendas de títulos federais pela internet somaram R$ 15 bilhões"
+    ]
+   },
+   "titulo_yt": "Tesouro Direto: melhor outubro da história, mas o que é Tesouro Reserva? 💰 #shorts",
+   "titulo_curto": "Tesouro Direto bate recorde em outubro. E agora?",
+   "descricao_yt": "O Tesouro Direto teve o melhor outubro da história, puxado por um título novo, o Tesouro Reserva. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê investe no Tesouro Direto? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Tesouro Nacional, 27/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #tesourodireto #investimentos #shorts",
+   "legenda": "O Tesouro Direto teve o melhor outubro da história, puxado pelo novo título Tesouro Reserva. Você investe no Tesouro Direto?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (27/11/2026).\n\n#plantaodotiao #tesourodireto #tesouroreserva #investimentos #seubolso",
+   "legenda_curta": "O Tesouro Direto teve o melhor outubro da história, puxado pelo novo título Tesouro Reserva. Você investe no Tesouro Direto? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "tesouro direto",
+    "tesouro reserva",
+    "investimentos",
+    "renda fixa",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Tesouro Direto teve o melhor outubro da história! E um título novo, o Tesouro Reserva, é uma das razões.",
+     "tela": "O Tesouro Direto teve o melhor outubro da história! E um título novo, o Tesouro Reserva, é uma das razões."
+    },
+    {
+     "fala": "No mês passado, o Tesouro Direto vendeu dez bilhões e quinhentos e setenta milhões de reais em títulos para pessoas físicas pela internet.",
+     "tela": "No mês passado, o Tesouro Direto vendeu R$ 10,57 bilhões em títulos para pessoas físicas pela internet."
+    },
+    {
+     "fala": "O Tesouro Reserva é um título novo ligado aos juros básicos. Funciona como as caixinhas dos bancos digitais.",
+     "tela": "O Tesouro Reserva é um título novo ligado aos juros básicos. Funciona como as caixinhas dos bancos digitais."
+    },
+    {
+     "fala": "Ele vendeu um bilhão e duzentos e sessenta milhões de reais em outubro, quase doze por cento de tudo que foi vendido.",
+     "tela": "Ele vendeu R$ 1,26 bilhão em outubro, quase 12% de tudo que foi vendido."
+    },
+    {
+     "fala": "Mas calma: o recorde de todos os meses continua sendo de agosto, com quinze bilhões de reais.",
+     "tela": "Mas calma: o recorde de todos os meses continua sendo de agosto, com R$ 15 bilhões."
+    },
+    {
+     "fala": "Você investe no Tesouro Direto? Comenta SIM ou NÃO!",
+     "tela": "Você investe no Tesouro Direto? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quais títulos foram os mais procurados, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quais títulos foram os mais procurados, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Tesouro Direto: *melhor outubro* da história",
+     "emoji": "📈"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Um título novo: *Tesouro Reserva*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 10.57,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "vendidos em outubro",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Tesouro Reserva",
+     "cards": [
+      {
+       "emoji": "🆕",
+       "t": "Título novo",
+       "valor": "lançado",
+       "linha": 2,
+       "palavra": 4
+      },
+      {
+       "emoji": "📊",
+       "t": "Ligado aos juros",
+       "valor": "básicos",
+       "linha": 2,
+       "palavra": 8
+      },
+      {
+       "emoji": "🏦",
+       "t": "Como caixinha",
+       "valor": "de banco digital",
+       "ok": true,
+       "linha": 2,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 2,
+     "tipo": "numero",
+     "ate": 1.26,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "vendidos só do Tesouro Reserva",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Vendas do Tesouro Direto",
+     "barras": [
+      {
+       "rotulo": "setembro",
+       "valor": 8.77,
+       "txt": "R$ 8,77 bi"
+      },
+      {
+       "rotulo": "outubro",
+       "valor": 10.57,
+       "txt": "R$ 10,57 bi"
+      },
+      {
+       "rotulo": "agosto",
+       "valor": 15,
+       "txt": "R$ 15 bi"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Agosto segue como recorde!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você investe no Tesouro Direto?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quais títulos mais venderam? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
