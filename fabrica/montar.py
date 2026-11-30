@@ -195,6 +195,14 @@ for k in linhas:
                     return publica(q_[2][3:])[1] if q_ and str(q_[2]).startswith("cf:") else None
                 spec["imgs"] = [x for x in (so_foto(n) for n in spec["imgs"]) if x]
                 if len(spec["imgs"]) < 3: spec = {"k": "frase", "texto": "", "ini": s, "chave": chave}; avisos.append(f"{chave}: montagem rapida sem imagens")
+            if spec["k"] == "icones" and any("g" in it for it in spec["itens"]):  # 30/11: cada ficha acende na palavra dela
+                spec["itens"] = [dict(it) for it in spec["itens"]]
+                for it in spec["itens"]:
+                    g_ = it.pop("g", None)
+                    if g_ is None: continue
+                    t_ = achar(ALIN, k, g_)
+                    if t_ is None or t_ < s: avisos.append(f"{chave}: lista, nao achei '{g_}' depois do inicio da cena")
+                    else: it["em"] = round(max(0.7, t_ - s - 0.1), 2)
             cenas.append(spec); continue
         if tipo == "C":  # "Tião conversa" (Ed, 11/11): (fundo, pose[, lado]) = imagem de fundo do IMG + foto parada do Tião em render/public/marca/poses/
             fundo, pose = cont[0], cont[1]; tp, src = publica(fundo)
@@ -287,6 +295,12 @@ TELA = 10.0
 cenas.append({"ini": FIM, "k": "final", "chave": "final"})
 for i in range(len(cenas) - 1):
     d = cenas[i + 1]["ini"] - cenas[i]["ini"]
+    if cenas[i]["k"] == "icones":  # 30/11: o check do mouse cai antes de o item seguinte acender; o ultimo, antes de a tela sair
+        its = [it for it in cenas[i]["itens"] if "em" in it]
+        for a_, b_ in zip(its, its[1:] + [None]):
+            lim = (b_["em"] if b_ else d) - 0.3
+            if b_ is None and a_["em"] > d - 0.75: avisos.append(f"{cenas[i]['chave']}: a lista sai da tela {d - a_['em']:.1f}s depois do ultimo item (o check nao cabe): atrasar a cena seguinte")
+            if lim - a_["em"] >= 0.45: a_["ck"] = round(min(a_["em"] + 1.5, lim), 2)
     if d < 1.2: avisos.append(f"cena curta {cenas[i]['chave']} {d:.2f}s")
     if d > 10: avisos.append(f"cena longa {cenas[i]['chave']} {d:.2f}s")
 

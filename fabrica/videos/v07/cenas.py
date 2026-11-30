@@ -104,6 +104,9 @@ VOZ_RITMO = 1.15  # 27/11: so a voz acelera (premium.md 5)
 REELS_DE = 1  # 27/11: a fala 0 e o «No episódio anterior»
 CLIMA = {0: "drama", 1: "alerta", 5: "calma", 10: "tensao", 13: "humor", 16: "curiosa", 20: "curiosa", 23: "tensao", 26: "drama", 28: "virada", 31: "reflexiva",
          35: "drama", 41: "calma", 43: "virada", 45: "humor", 47: "reflexiva", 48: "final"}
+# 30/11 (premium.md 7, som de cinema): o coracao bate forte no susto da Dona Cida e vai diminuindo; passaros na rua de manha
+AMB = [("coracao", 1, "mensagem", 9, 0.4), ("passaros", 5, "^", 14, 0.2), ("coracao", 9, "^", 11, 0.4), ("coracao", 32, "Eu pagava", 6, 0.35),
+       ("passaros", 44, "^", 12, 0.2)]
 MSG = cel("Mensagem nova", [("Olá, Dona Cida!", "", True), ("O seu remédio de pressão acaba no dia 20.", "", False), ("Quer receber em casa?", "", False)], [1])
 L = {
  # No episodio anterior (27/11, padrao premium)
@@ -116,7 +119,7 @@ L = {
      ("mensagem", "M", MSG)],
  2: [("^", "I", "meta-cida-calcada"), ("documento do governo", "I", "governo"),
      ("potencialmente fictícios", "M", fr("Descontos *potencialmente fictícios*", "Autoridade Nacional de Proteção de Dados, Nota Técnica 6/2025"))],
- 3: [("^", "M", ic([("🏷️", "o que a farmácia vende de verdade", False), ("💸", "de onde vem o dinheiro do desconto", False), ("🫵", "quem paga a conta", False)], "Até o fim, 3 respostas")),
+ 3: [("^", "M", ic([("🏷️", "o que a farmácia vende de verdade", False, "O que a farmácia"), ("💸", "de onde vem o dinheiro do desconto", False, "De onde vem"), ("🫵", "quem paga a conta", False, "quem paga")], "Até o fim, 3 respostas")),
      ("Spoiler", "C", tiao("P4", 1))],
  4: [("^", "C", tiao("P2", 1)), ("puxa a cadeira", "I", "fachada")],
  5: [("^", "C", tiao("P1", -1))],
@@ -130,7 +133,7 @@ L = {
  11: [("^", "M", nu(8497500, "Multa do Procon de Minas Gerais", "dezembro de 2024, por exigir o CPF", cor=VERM, emoji="⚖️")),
       ("ainda está aberto", "M", fr("O processo do governo está *aberto*.", "A empresa diz que segue a lei.")), ("ninguém briga", "C", tiao("P3", 1))],
  12: [("^", "C", tiao("P1", -1)), ("furo", "M", fr("Um furo do tamanho de um *balcão*.")), ("supermercado", "C", tiao("P2", 1))],
- 13: [("^", "I", "meta-iogurte"), ("fábrica do iogurte", "M", ic([("🏭", "a fábrica paga o copinho", False), ("🛒", "o mercado só empresta o corredor", False)], "O copinho do iogurte"))],
+ 13: [("^", "I", "meta-iogurte"), ("fábrica do iogurte", "M", ic([("🏭", "a fábrica paga o copinho", False, "fábrica do iogurte"), ("🛒", "o mercado só empresta o corredor", False, "O mercado só")], "O copinho do iogurte"))],
  14: [("^", "I", "meta-iogurte"), ("mensagem do iogurte", "C", tiao("P3", -1)), ("na farmácia", "M", fr("Na farmácia, o copinho é o *desconto* do seu remédio."))],
  15: [("^", "C", tiao("P2", 1)),
       ("documento técnico", "M", fr("No programa do laboratório, é ele quem *decide os dados*; a farmácia atua *apenas como operadora*", "Autoridade Nacional de Proteção de Dados, Nota Técnica 6/2025")),
@@ -147,11 +150,11 @@ L = {
  21: [("^", "I", "meta-cida-corredor"), ("lá no fundo", "I", "corredor-fundo"), ("leite no fundo", "C", tiao("P3", 1))],
  22: [("^", "I", "expositor-caixa"), ("Leve três", "M", fr("Leve *3*, pague 2")), ("A Dona Cida", "I", "meta-cida-caixa")],
  23: [("^", "C", tiao("P4", -1)),
-      ("pesquisa de mercado", "M", ic([("🛍️", "o que você compra", False), ("📅", "quando compra", False), ("⏳", "quando acaba", False), ("🧺", "junto com o quê", False)], "A pesquisa de graça")),
+      ("pesquisa de mercado", "M", ic([("🛍️", "o que você compra", False, "o que compra"), ("📅", "quando compra", False, "quando compra"), ("⏳", "quando acaba", False, "de quanto em quanto"), ("🧺", "junto com o quê", False, "junto com")], "A pesquisa de graça")),
       ("Só um", "I", "maquininha")],
  24: [("^", "M", fr("Dado referente à saúde = *dado pessoal sensível*", "Lei 13.709/2018, art. 5º, II (Lei Geral de Proteção de Dados)")), ("pressão alta", "C", tiao("P2", 1))],
  25: [("^", "I", "meta-cida-cozinha"),
-      ("fralda geriátrica", "M", ic([("💊", "remédio de pressão: dia certo para acabar", False), ("🧓", "fralda geriátrica: um idoso em casa", False), ("🍼", "teste de gravidez: um bebê a caminho", False)], "Cada caixinha conta")),
+      ("Quem compra remédio", "M", ic([("💊", "remédio de pressão: dia certo para acabar", False, "remédio de pressão"), ("🧓", "fralda geriátrica: um idoso em casa", False, "fralda geriátrica"), ("🍼", "teste de gravidez: um bebê a caminho", False, "teste de gravidez")], "Cada caixinha conta")),
       ("montar perfis", "I", "governo")],
  26: [("^", "I", "meta-cida-termo"), ("laboratório", "M", fr("Quem mandou a mensagem: o *laboratório* do remédio")), ("dia em que a caixa acaba", "C", tiao("P4", 1))],
  27: [("^", "M", nu(50, "A menos no remédio de pressão", "menos da metade do preço", cor=VERDE, emoji="💊")), ("mensagem", "I", "meta-cida-calcada"),
@@ -163,7 +166,7 @@ L = {
       ("trinta e uma mil", "M", nu(31170, "Farmácias credenciadas", "Agência Gov, janeiro de 2025", fmt="int", emoji="🏥")),
       ("três bilhões", "M", nu(3600000000, "O programa em 2024", "Agência Gov", emoji="💰"))],
  31: [("^", "C", tiao("P4", -1)), ("de graça", "M", fr("Desde fevereiro de 2025: *100% de graça*", "site oficial do Ministério da Saúde")),
-      ("pressão alta", "M", ic([("🧾", "receita do posto ou de médico particular", False), ("🪪", "documento com foto", False), ("🔢", "CPF", False)], "Remédio de pressão: o que levar"))],
+      ("pressão alta", "M", ic([("🧾", "receita do posto ou de médico particular", False, "a receita"), ("🪪", "documento com foto", False, "documento com foto"), ("🔢", "CPF", False, "e o cê pê éfe")], "Remédio de pressão: o que levar"))],
  32: [("^", "I", "meta-cida-lista-gov"), ("Eu pagava por isso", "M", nu(39.90, "Ela pagava por mês", "por um remédio de graça", cor=VERM, casas=2, emoji="😳"))],
  33: [("^", "C", tiao("P2", 1)), ("regra de um programa do governo", "M", fr("No Farmácia Popular, o CPF é *regra do programa*", "para registrar a entrega, não para vender"))],
  34: [("^", "C", tiao("P3", -1)), ("comentários", "M", fr("Comenta: *sabia* ou *não sabia*?")), ("quem paga", "C", tiao("P4", 1))],
@@ -180,7 +183,7 @@ L = {
       ("sair do programa", "M", fr("2. *Saiu* do programa do laboratório")), ("de graça", "I", "meta-cida-sai")],
  44: [("^", "M", nu(478.80, "Por ano, que ficam com ela", "R$ 39,90 × 12", cor=VERDE, casas=2, emoji="✅")), ("Caneca velha", "I", "meta-cida-sai")],
  45: [("^", "I", "meta-valeria-caixa"), ("Hoje não", "M", fr("«Hoje *não*, obrigada.»")), ("canto de olho", "C", tiao("P1", 1))],
- 46: [("^", "M", ic([("🏷️", "o preço sem o CPF, antes de dar o número", False), ("🏥", "o remédio de todo mês no Farmácia Popular", False)], "As duas coisas da Dona Cida"))],
+ 46: [("^", "M", ic([("🏷️", "o preço sem o CPF, antes de dar o número", False, "Pediu o preço"), ("🏥", "o remédio de todo mês no Farmácia Popular", False, "conferiu se")], "As duas coisas da Dona Cida"))],
  47: [("^", "C", tiao("P2", -1)), ("o caminho até ele", "I", "corredor-fundo"), ("fiado do laboratório", "M", fr("O seu CPF virou o *fiado* do laboratório."))],
  48: [("^", "I", "meta-marcos-portaria"), ("Qual é o número", "M", fr("«Tião, qual é o *número*?»")), ("buzinou", "C", tiao("P4", 1))],
  49: [("^", "M", fr("A regra dos *R$ 1.000*", "o número que te tira da corrida dos ratos")), ("Clica agora", "C", tiao("P2", 1))],

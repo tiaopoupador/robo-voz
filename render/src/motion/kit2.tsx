@@ -5,22 +5,51 @@ import { caixa, COR, Destacado, flutua, fontFamily, Fundo, LINHA, m, Pos, sombra
 import { Emoji, Som } from "./vivo";
 
 // 8. ICONES em fichas (emoji + rotulo); risca = um X vermelho passa por cima
-export const Icones: React.FC<{ titulo?: string; itens: { e: string; r: string; risca?: boolean }[] }> = ({ titulo, itens }) => {
+// 30/11/2026 (Ed, ao ver o 06: «as telas sempre são do mesmo jeito e isso cansa»; premium.md 6): quando o item traz "em" (o
+// segundo em que a voz o diz, medido pelo montar.py), a lista entra APAGADA e fica na tela; cada ficha acende na palavra dela e
+// o mouse voa até ela e dá o ✓ (som de acerto) no "ck". Peça principal = a ficha que acende; as outras ficam quietas.
+type ItemIc = { e: string; r: string; risca?: boolean; em?: number; ck?: number };
+const suaveIc = (x: number) => { const p = Math.min(1, Math.max(0, x)); return p * p * (3 - 2 * p); };
+export const Icones: React.FC<{ titulo?: string; itens: ItemIc[] }> = ({ titulo, itens }) => {
   const t = useT();
   // 19/11 (Ed: «as imagens das laterais saíram cortadas»): com 5 cartões não cabia (5 x 400 + 4 x 60 = 2240 px numa tela de 1920).
   // Agora o cartão encolhe para caber sempre em 1760 px, e o emoji e a letra encolhem junto.
   const gap = itens.length > 3 ? 40 : 60, W = itens.length === 1 ? 660 : Math.min(400, Math.floor((1760 - gap * (itens.length - 1)) / itens.length)), k = W / 400;  // 1 cartão só (Dica 1): grande, sem tela vazia
+  const vivo = itens.some((it) => it.em != null);
+  const ATRASO = [0.15, 0.33, 0.47, 0.58, 0.66, 0.72];  // atrasos que encolhem, nunca iguais (coreografia)
+  let atual = -1; if (vivo) itens.forEach((it, i) => { if (it.em != null && t >= it.em) atual = i; });
+  // o mouse: sai de fora da tela (embaixo, à direita) e voa de ✓ em ✓, chegando 0,12 s antes de cada clique
+  const alvo = (i: number) => ({ x: i * (W + gap) + W - 14, y: 26 });  // a ponta do mouse na beira do ✓, sem tapá-lo
+  const cks = itens.map((it, i) => ({ i, ck: it.ck })).filter((c) => c.ck != null) as { i: number; ck: number }[];
+  let cur: { x: number; y: number; ap: number } | null = null;
+  if (vivo && cks.length) {
+    const VOO = 0.5, FORA = { x: itens.length * (W + gap), y: 620 };
+    let n = -1; cks.forEach((c, j) => { if (t >= c.ck - 0.12 - VOO) n = j; });
+    if (n >= 0) {
+      const de = n === 0 ? FORA : alvo(cks[n - 1].i), para = alvo(cks[n].i), p = suaveIc((t - (cks[n].ck - 0.12 - VOO)) / VOO);
+      const ap = Math.max(0, 1 - Math.abs(t - cks[n].ck) / 0.14);
+      cur = { x: de.x + (para.x - de.x) * p, y: de.y + (para.y - de.y) * p - Math.sin(p * Math.PI) * 60, ap };
+    }
+  }
   return (
     <Fundo>
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", gap: 70 }}>
         {titulo && <div style={{ ...txt(76), opacity: m(t, 0), transform: `translateY(${(1 - m(t, 0)) * -30}px)`, textAlign: "center", maxWidth: 1600 }}>{titulo}</div>}
-        <div style={{ display: "flex", gap }}>
+        <div style={{ display: "flex", gap, position: "relative" }}>
           {itens.map((it, i) => {
-            const d = 0.3 + i * 0.35, e = m(t, d, "estalo"), x = it.risca ? Math.min(1, Math.max(0, (t - d - 0.7) / 0.35)) : 0;
+            const d = vivo ? ATRASO[Math.min(i, ATRASO.length - 1)] : 0.3 + i * 0.35, e = m(t, d, vivo ? "cartao" : "estalo");
+            const xIni = vivo && it.em != null ? it.em + 0.25 : d + 0.7, x = it.risca ? Math.min(1, Math.max(0, (t - xIni) / 0.35)) : 0;
+            const luz = !vivo ? 1 : it.em == null ? 1 : Math.max(0, m(t, it.em, "estalo"));   // 0 apagada, 1 acesa (passa um fio e assenta)
+            const eAtual = vivo && i === atual, feito = it.ck != null ? Math.max(0, m(t, it.ck, "estalo")) : 0;
+            const esc = e * (vivo ? 0.9 + 0.1 * luz + (eAtual ? 0.05 : 0) : 1);
             return (
-              <div key={i} style={{ ...caixa(), width: W, padding: "34px 20px 34px", textAlign: "center", position: "relative", transform: `scale(${e}) rotate(${(i % 2 ? 2 : -2) * e}deg) translateY(${flutua(t + i, 6)}px)` }}>
-                <Som nome="pop" em={d} />
-                {it.risca && <Som nome="thud" em={d + 0.75} />}
+              <div key={i} style={{ ...caixa(eAtual ? "#FFF1C7" : COR.branco), width: W, padding: "34px 20px 34px", textAlign: "center", position: "relative",
+                opacity: vivo ? Math.min(1, e) * (0.34 + 0.66 * Math.min(1, luz)) : 1, filter: vivo && luz < 0.5 ? "grayscale(1)" : "none",
+                transform: `scale(${esc}) rotate(${(i % 2 ? 2 : -2) * e * (vivo ? 0.5 : 1)}deg) translateY(${flutua(t + i, eAtual || !vivo ? 6 : 2)}px)` }}>
+                {!vivo && <Som nome="pop" em={d} />}
+                {vivo && it.em != null && <Som nome="pop" em={it.em} />}
+                {it.risca && <Som nome="thud" em={xIni + 0.05} />}
+                {it.ck != null && !it.risca && <><Som nome="click" em={it.ck} vol={0.3} /><Som nome="ding" em={it.ck + 0.03} /></>}
                 <div style={{ position: "relative", width: 200 * k, height: 200 * k, margin: "0 auto" }}>
                   <Emoji e={it.e} tam={Math.round(200 * k)} />
                   {x > 0 && <svg viewBox="0 0 100 100" style={{ position: "absolute", inset: -10, width: 220, height: 220 }}>
@@ -29,9 +58,16 @@ export const Icones: React.FC<{ titulo?: string; itens: { e: string; r: string; 
                   </svg>}
                 </div>
                 <div style={{ ...txt(Math.round(50 * Math.max(0.8, k)), it.risca && x > 0.5 ? COR.cinza : COR.tinta), marginTop: 14, textDecoration: it.risca && x > 0.9 ? "line-through" : "none", textDecorationColor: COR.vermelho, textDecorationThickness: 5 }}>{it.r}</div>
+                {feito > 0 && !it.risca && <div style={{ position: "absolute", top: -26, right: -26, width: 84, height: 84, borderRadius: 42, background: COR.verde, border: `${LINHA}px solid ${COR.tinta}`,
+                  transform: `scale(${feito})`, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                  <svg viewBox="0 0 40 40" width="50" height="50"><path d="M8 21 L17 30 L33 11" fill="none" stroke={COR.branco} strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                </div>}
               </div>
             );
           })}
+          {cur && <svg width="62" height="74" viewBox="0 0 27 32" style={{ position: "absolute", left: cur.x, top: cur.y, transform: `scale(${1 - 0.18 * cur.ap})`, transformOrigin: "0 0", filter: "drop-shadow(0 5px 6px rgba(0,0,0,0.35))" }}>
+            <path d="M2 2 L2 26 L8.5 20 L13 30 L17.5 28 L13 18.5 L22 18.5 Z" fill="white" stroke="#111" strokeWidth="2" strokeLinejoin="round" />
+          </svg>}
         </div>
       </AbsoluteFill>
     </Fundo>
