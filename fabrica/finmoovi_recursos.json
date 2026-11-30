@@ -87,13 +87,15 @@
    "usado": []
   },
   {
-   "recurso": "calculadoras (juros, financiamento, reserva): estão no SITE finmoovi.com; conferir se estão no app antes de dizer",
+   "recurso": "calculadora de juros compostos (está no SITE finmoovi.com, não no app: dizer «no site do FinMoovi»)",
    "palavras": [
     "calculadora",
     "simulador"
    ],
-   "clipe": "8-calculadoras",
-   "usado": []
+   "clipe": "8-calculadoras/calculadora-juros-compostos__desktop-16-9.mp4",
+   "usado": [
+    "08"
+   ]
   }
  ]
 }

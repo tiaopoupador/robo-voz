@@ -164,7 +164,7 @@ L = {
       ("corredor da beleza", "I", "corredor-fundo")],
  30: [("^", "I", "meta-senhor-receita"), ("Farmácia Popular", "I", "farm-popular"),
       ("trinta e uma mil", "M", nu(31170, "Farmácias credenciadas", "Agência Gov, janeiro de 2025", fmt="int", emoji="🏥")),
-      ("três bilhões", "M", nu(3600000000, "O programa em 2024", "Agência Gov", emoji="💰"))],
+      ("o orçamento", "M", nu(3600000000, "O programa em 2024", "Agência Gov", emoji="💰"))],
  31: [("^", "C", tiao("P4", -1)), ("de graça", "M", fr("Desde fevereiro de 2025: *100% de graça*", "site oficial do Ministério da Saúde")),
       ("pressão alta", "M", ic([("🧾", "receita do posto ou de médico particular", False, "a receita"), ("🪪", "documento com foto", False, "documento com foto"), ("🔢", "CPF", False, "e o cê pê éfe")], "Remédio de pressão: o que levar"))],
  32: [("^", "I", "meta-cida-lista-gov"), ("Eu pagava por isso", "M", nu(39.90, "Ela pagava por mês", "por um remédio de graça", cor=VERM, casas=2, emoji="😳"))],

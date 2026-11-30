@@ -228,6 +228,8 @@ if conv:
         prox = cenas[i + 1]["ini"] if i + 1 < len(cenas) else FIM
         falando = c["k"] == "conversa"   # o Tiao ja esta na tela: so troca de pose, do mesmo lado
         t = c["ini"] + (11.0 if falando else 8.0)
+        # 30/11: a lista viva (cada item acende na palavra) fica na tela ate o ultimo item e o check dele (premium.md 6)
+        if c["k"] == "icones" and any("em" in it for it in c["itens"]): t = c["ini"] + max(8.0, max(it.get("em", 0) for it in c["itens"]) + 2.4)
         while prox - t > 3.0:
             ult = c if falando else max((x for x in conv if x["ini"] <= t), key=lambda x: x["ini"], default=conv[0])
             atual = POSES.index(ult["pose"][-6:-4]) if ult["pose"][-6:-4] in POSES else n_ex
