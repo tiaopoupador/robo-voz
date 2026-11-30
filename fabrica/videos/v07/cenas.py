@@ -21,6 +21,8 @@ IMG = {
  "maquininha":     ("cf", "", "Extreme close-up of a black card payment machine lying on a white drugstore counter, its screen glowing with one big plain green rounded button with a white check mark icon and some tiny grey lines (no words, no letters). Empty blurred background, nobody in the scene, no people, no hands."),
  "governo":        ("cf", "", "A modern government building in Brasilia on a sunny day, the Brazilian flag waving in front, clear blue sky. No people, no readable text."),
  "farm-popular":   ("cf", "", "Close-up of the glass door of a Brazilian drugstore with a round generic sticker of a government health program (a simple heart and cross drawing, NO words), sunny street reflected. No people."),
+ "iogurte-mesa":   ("cf", "", "Inside a bright Brazilian supermarket aisle, one friendly promoter woman in a plain red apron stands behind a small tasting table covered with a white cloth and many tiny plastic cups of white yogurt on a tray; she holds one little cup out toward the viewer, smiling. Shelves with plain products behind. Only ONE person in the scene, nobody else. No readable text, no brands, no logos."),
+ "iogurte-prancheta": ("cf", "", "Close-up of a small supermarket tasting table with tiny plastic cups of white yogurt on a tray and, next to them, a clipboard with a pen and a list of scribbled wavy lines (no readable words). A red apron partly visible at the edge. No faces, no people, no readable text, no brands."),
  # ---- cenas com gente (o Matheus, no Team) ----
  "meta-cida-calcada":  ("meta", _CT, "cf:fachada"),
  "meta-cida-balcao":   ("meta", _C, "cf:maquininha"),
@@ -58,6 +60,8 @@ PEDIDO = {
  "meta-marcos-portaria":f"Early morning in the lobby of a fancy city apartment building. Marcos (tall slim man, gelled dark hair, white shirt, big silver watch, clean-shaven) stands at the doorman desk holding out a folded banknote, with a car key in his other hand, a hesitant face as if about to ask something; {_TIAO}, the doorman, behind the desk, takes the note, surprised.",
 }
 NOMES = {}
+# 30/11: escolhidas olhando uma a uma (M02-b tem a moca do balcao; no M14-b e no M01-b o Tiao saiu com cara de menino)
+ESCOLHA = {"meta-cida-balcao": "b", "meta-valeria-caixa": "a", "meta-cida-calcada": "a", "meta-cida-muro": "a", "meta-cida-termo": "a"}
 TITULO = "Como as Farmácias Ganham Dinheiro? (Não É o Remédio)"
 MODELO = {"id": "JMDZ-934bpo", "canal": "@dinheirodescomplicadooficial", "vezes": 12.0}
 CAPA_TEXTO = "DESCONTO DE FARMÁCIA É ISCA"
@@ -133,8 +137,8 @@ L = {
  11: [("^", "M", nu(8497500, "Multa do Procon de Minas Gerais", "dezembro de 2024, por exigir o CPF", cor=VERM, emoji="⚖️")),
       ("ainda está aberto", "M", fr("O processo do governo está *aberto*.", "A empresa diz que segue a lei.")), ("ninguém briga", "C", tiao("P3", 1))],
  12: [("^", "C", tiao("P1", -1)), ("furo", "M", fr("Um furo do tamanho de um *balcão*.")), ("supermercado", "C", tiao("P2", 1))],
- 13: [("^", "I", "meta-iogurte"), ("fábrica do iogurte", "M", ic([("🏭", "a fábrica paga o copinho", False, "fábrica do iogurte"), ("🛒", "o mercado só empresta o corredor", False, "O mercado só")], "O copinho do iogurte"))],
- 14: [("^", "I", "meta-iogurte"), ("mensagem do iogurte", "C", tiao("P3", -1)), ("na farmácia", "M", fr("Na farmácia, o copinho é o *desconto* do seu remédio."))],
+ 13: [("^", "I", "iogurte-mesa"), ("fábrica do iogurte", "M", ic([("🏭", "a fábrica paga o copinho", False, "fábrica do iogurte"), ("🛒", "o mercado só empresta o corredor", False, "O mercado só")], "O copinho do iogurte"))],
+ 14: [("^", "I", "iogurte-prancheta"), ("mensagem do iogurte", "C", tiao("P3", -1)), ("na farmácia", "M", fr("Na farmácia, o copinho é o *desconto* do seu remédio."))],
  15: [("^", "C", tiao("P2", 1)),
       ("documento técnico", "M", fr("No programa do laboratório, é ele quem *decide os dados*; a farmácia atua *apenas como operadora*", "Autoridade Nacional de Proteção de Dados, Nota Técnica 6/2025")),
       ("A farmácia é o corredor", "I", "corredor-fundo")],
