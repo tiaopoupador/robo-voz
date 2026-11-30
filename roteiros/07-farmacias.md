@@ -1,7 +1,7 @@
 # Vídeo 07 · Longo com imagens · Como as Farmácias Ganham Dinheiro? (Não É o Remédio)
 
 **Formato:** longo com imagens (as cenas com gente: Matheus no Team; lugares e objetos sem gente: Cloudflare grátis).
-**Publica:** domingo, 29/11/2026, 17:00 (Brasília; 20:00 em Lisboa).
+**Publica:** segunda, 30/11/2026, à tarde (Brasília). Era domingo 29/11; o Ed remarcou a 30/11.
 **Título:** Como as Farmácias Ganham Dinheiro? (Não É o Remédio)
 **Modelo:** Dinheiro Descomplicado, «Como Buffets Livres Ganham Dinheiro? (Não É Comida)», 12x (ficha `07-preparo.md`).
 **Capa (mesma composição do modelo):** o balcão da farmácia em primeiro plano, a Dona Cida com a sacolinha à esquerda, a atendente esperta no caixa à direita, fundo azul de planta técnica, título grande no alto sublinhado de vermelho, setas com números curtos.
@@ -21,7 +21,7 @@ Regras deste texto: sem travessão; números por extenso na fala; as marcas entr
 
 [CENA: lembranças do 06, o açougue, o degrau do prédio, a farmácia] [TRILHA: drama baixo]
 
-No episódio anterior: eu te mostrei as dez regras que me deixam dormir tranquilo ganhando dois mil e oitocentos reais. O Marcos, meu vizinho, que ganha o triplo, me pediu cem reais na fila do açougue e jurou devolver no dia cinco. A Valéria, que um dia riu da minha caneca, me disse boa tarde na frente da rua. E na segunda, a minha folga, eu fui com a Dona Cida buscar o remédio de pressão dela. A moça do balcão pediu o cê pê éfe, o desconto veio enorme, e na calçada o celular dela apitou: uma mensagem que já sabia o nome do remédio.
+No episódio anterior: eu te mostrei as dez regras que me deixam dormir tranquilo ganhando dois mil e oitocentos reais. O Marcos, meu vizinho, que ganha o triplo, me pediu cem reais na fila do açougue e jurou devolver no dia cinco. A Valéria, a vizinha que um dia zombou de mim, me disse boa tarde na frente da rua. E na segunda, a minha folga, eu fui com a Dona Cida buscar o remédio de pressão dela. A moça do balcão pediu o cê pê éfe, o desconto veio enorme, e na calçada o celular dela apitou: uma mensagem que já sabia o nome do remédio.
 
 ## 0. Abertura (é um Reels: entende-se sozinha)
 
@@ -47,7 +47,7 @@ Se você dá o seu cê pê éfe em toda farmácia sem nem pensar, fica comigo at
 
 Chega mais! O café tá passado e hoje tem conta pra fazer.
 
-Se você chegou agora, eu sou o Tião, o da caneca lascada, que faz a conta antes de abrir a carteira. E a Dona Cida é a aposentada da esquina da minha rua, a que guardou dinheiro com medo a vida inteira. Hoje eu te conto a resposta inteira, e para isso eu preciso voltar uns minutos, para dentro da farmácia.
+Se você chegou agora, eu sou o Tião, porteiro de prédio, e eu faço a conta antes de abrir a carteira. E a Dona Cida é a aposentada da esquina da minha rua, a que guardou dinheiro com medo a vida inteira. Hoje eu te conto a resposta inteira, e para isso eu preciso voltar uns minutos, para dentro da farmácia.
 
 [CENA: a farmácia do bairro por dentro, de manhã, a Dona Cida no balcão, a atendente sorrindo com a mão no teclado] [TEXTO: SEM CPF: R$ 89,90]
 
@@ -161,7 +161,7 @@ E aí vem a parte que deixou a Dona Cida de boca aberta. Desde fevereiro de dois
 
 [CENA: a Dona Cida com a mão na boca, a sacolinha da farmácia no colo]
 
-Na quarta à tarde, eu abri o site do Ministério da Saúde no celular, ali na portaria, e li a lista com ela. A Dona Cida bateu o dedo na tela: "Remédio de pressão... Eu pagava por isso, Tião?" Ela estava pagando trinta e nove e noventa, feliz da vida com o desconto, por um remédio que podia levar de graça.
+Na quarta à tarde, eu abri o site do Ministério da Saúde no celular, ali na portaria, e li a lista com ela. A Dona Cida bateu o dedo na tela: "Remédio de pressão! Eu pagava por isso, Tião?" Ela estava pagando trinta e nove e noventa, feliz da vida com o desconto, por um remédio que podia levar de graça.
 
 E ali tem um detalhe que eu acho justo dizer: no Farmácia Popular o cê pê éfe também é pedido, mas é a regra de um programa do governo, para registrar a entrega. Não é para te vender nada.
 
@@ -217,7 +217,7 @@ Trinta e nove e noventa por mês, que agora ficam com ela. Em um ano, quatrocent
 
 [CENA: a fila da farmácia, a Valéria de óculos escuros na cabeça, ouvindo calada a Dona Cida e o Tião] [L5]
 
-E sabe quem estava na fila, dois lugares atrás, ouvindo tudo? A Valéria, a vizinha elegante da minha rua, que um dia riu da minha caneca velha na frente de todo mundo. Desta vez ela não riu. Guardou o celular, chegou no caixa, e quando a moça pediu o cê pê éfe, ela respondeu baixinho: "Hoje não, obrigada." E me olhou de canto de olho, com um meio sorriso. Foi a primeira vez que ela usou uma dica minha na frente de alguém.
+E sabe quem estava na fila, dois lugares atrás, ouvindo tudo? A Valéria, a vizinha elegante da minha rua, que um dia zombou de mim na frente de todo mundo. Desta vez ela não riu. Guardou o celular, chegou no caixa, e quando a moça pediu o cê pê éfe, ela respondeu baixinho: "Hoje não, obrigada." E me olhou de canto de olho, com um meio sorriso. Foi a primeira vez que ela usou uma dica minha na frente de alguém.
 
 [POSE: o Tião explicando] [TEXTO: PREÇO SEM CPF · FARMÁCIA POPULAR]
 
@@ -233,7 +233,7 @@ A farmácia não está te enganando com o remédio. O remédio é o mesmo. O que
 
 [TRILHA: Hitman, a do gancho] [CENA: a portaria do prédio chique, dia 5, o Marcos chegando de cabeça erguida com uma nota de cem reais dobrada na mão] [FECHA L6]
 
-Agora, lembra do Marcos, o vizinho da picape, que jurou me devolver os cem reais do açougue no dia cinco? Dia cinco, sete da manhã, ele apareceu na portaria. Com a nota de cem dobradinha na mão, contada. Me entregou e não foi embora. Ficou ali, mexendo na chave da picape, e soltou: "Tião... e se eu quiser começar a guardar de verdade? Quanto? Qual é o número?" Eu puxei o ar para responder. E nessa hora a Sandra buzinou da picape, lá na esquina.
+Agora, lembra do Marcos, o vizinho da picape, que jurou me devolver os cem reais do açougue no dia cinco? Dia cinco, sete da manhã, ele apareceu na portaria. Com a nota de cem dobradinha na mão, contada. Me entregou e não foi embora. Ficou ali, mexendo na chave da picape, e soltou: "Tião, e se eu quiser começar a guardar de verdade? Quanto? Qual é o número?" Eu puxei o ar para responder. E nessa hora a Sandra buzinou da picape, lá na esquina.
 
 [TEXTO GRANDE NO MEIO: A REGRA DOS R$ 1.000]
 

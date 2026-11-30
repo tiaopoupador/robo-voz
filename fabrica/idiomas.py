@@ -9,6 +9,8 @@ from fabrica.sincronia import alinhar
 NN, ACAO = sys.argv[1], sys.argv[2]
 SAI = f"{P}/fabrica/saida"; IDIOMAS = {"es": "espanhol (América Latina)", "en": "inglês (Estados Unidos)"}
 MODELO = "claude-sonnet-5-5"  # o mesmo do posts.py; US$ 2 / US$ 10 por milhao de tokens
+# 28/11 (Ed: «se falhar use o haiku»): --pago --haiku usa o Haiku 5.5 (US$ 1 / US$ 5), mais barato
+if "--haiku" in sys.argv: MODELO = "claude-haiku-5-5"
 # 14/11: no 02 custou US$ 0,47 (o "pensar" do modelo dobrou a saida); effort "low" para traduzir. Esperado: uns US$ 0,25 por video.
 
 def blocos():
@@ -42,9 +44,42 @@ if ACAO == "legenda":
     print(len(cues), "legendas;", sum(len(c[2].split()) for c in cues), "palavras")
 
 elif ACAO == "traduzir":
-    import anthropic
+    import anthropic, urllib.request
     from fabrica.google import chaves
     cli = anthropic.Anthropic(api_key=chaves()["CLAUDE_TIAO"]); titulo, desc = youtube_md(); res, custo = {}, 0.0
+    GRATIS = "@cf/meta/llama-4-scout-17b-16e-instruct"  # Cloudflare Workers AI, na conta gratis do Tiao
+    class _R:  # imita o r.usage do Claude, para o resto do codigo nao mudar
+        class usage: input_tokens = 0; output_tokens = 0
+    def gratis(msg):
+        e = chaves()
+        # o modelo gratis erra JSON com quebras de linha: pede-se um formato de texto simples, com marcadores
+        so_linhas = "'linhas' vazio" not in msg and "Devolva 'linhas' vazio" not in msg
+        msg = msg.replace("Devolva 'linhas' vazio.", "").replace("Devolva 'titulo' e 'descricao' vazios. ", "")
+        fmt = ("\n\nResponda SÓ assim, sem mais nada:\nLINHAS:\n1. <tradução da linha 1>\n2. <tradução da linha 2>\n(...)" if so_linhas else
+               "\n\nResponda SÓ assim, sem mais nada:\nTITULO: <o título traduzido>\nDESCRICAO:\n<a descrição traduzida, com as mesmas quebras de linha>\nFIM")
+        for tentativa in (1, 2, 3):
+            req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{e['CLOUDFLARE_TIAO_CONTA']}/ai/run/{GRATIS}",
+                                         data=json.dumps({"messages": [{"role": "user", "content": msg + fmt}], "max_tokens": 8000,
+                                                          "temperature": 0.2}).encode(),
+                                         headers={"Authorization": "Bearer " + e["CLOUDFLARE_TIAO"], "Content-Type": "application/json"})
+            try: r = json.loads(urllib.request.urlopen(req, timeout=300).read())["result"]["response"]
+            except Exception as ex: print(f"gratis: a Cloudflare nao respondeu (tentativa {tentativa}): {ex}"); continue
+            if so_linhas:
+                # cada linha volta com o MESMO numero da entrada; falta um numero = pede de novo (o gratis juntava linhas e a
+                # legenda andava: no 06 a linha 100 em espanhol era a frase seguinte)
+                n = len(re.findall(r"(?m)^\d+\. ", msg.split("LINHAS:", 1)[-1]))
+                por = {}
+                for l in r.split("LINHAS:", 1)[-1].splitlines():
+                    m = re.match(r"^\s*(\d+)[.)]\s*(.+)", l)
+                    if m and 1 <= int(m.group(1)) <= n and int(m.group(1)) not in por: por[int(m.group(1))] = m.group(2).strip()
+                if len(por) == n: return _R, {"titulo": "", "descricao": "", "linhas": [por[i] for i in range(1, n + 1)]}
+            else:
+                t = re.search(r"TITULO:\s*(.+)", r); d = re.search(r"DESCRICAO:\s*\n(.*?)(?:\nFIM\b|$)", r, re.S)
+                orig_t = re.search(r"TÍTULO:\n(.+)", msg)
+                if t and d and (not orig_t or len(t.group(1).strip()) >= 0.6 * len(orig_t.group(1))):  # titulo cortado = de novo
+                    return _R, {"titulo": t.group(1).strip(), "descricao": d.group(1).strip(), "linhas": []}
+            print(f"gratis: resposta fora do formato (tentativa {tentativa}): {r[:120]!r}")
+        raise SystemExit("a traducao gratis falhou 3 vezes; a paga (--pago) so com o «pode» do Ed")
     ESQ = {"type": "object", "additionalProperties": False, "required": ["titulo", "descricao", "linhas"],
            "properties": {"titulo": {"type": "string"}, "descricao": {"type": "string"}, "linhas": {"type": "array", "items": {"type": "string"}}}}
     for lg, nome in IDIOMAS.items():
@@ -59,24 +94,31 @@ elif ACAO == "traduzir":
                 "O título até 100 caracteres, com o mesmo mistério do original. Nunca use travessão. ")
         def pedir(msg):
             global custo
+            # 28/11 (Ed: «como o FinMoovi faz? me parece que ele nao gasta tanto assim!»; «Traducao pode ser»): primeiro o modelo
+            # GRATIS da Cloudflare do Tiao (como o FinMoovi faz com os gratuitos); o Claude pago so com --pago (e com o «pode»).
+            if "--pago" not in sys.argv: return gratis(msg)
             with cli.messages.stream(model=MODELO, max_tokens=64000, output_config={"effort": "low", "format": {"type": "json_schema", "schema": ESQ}},
                                      messages=[{"role": "user", "content": msg}]) as s:
                 r = s.get_final_message()
-            custo += r.usage.input_tokens * 2e-6 + r.usage.output_tokens * 10e-6
+            custo += (r.usage.input_tokens * 0.1e-6 + r.usage.output_tokens * 0.5e-6) if "haiku" in MODELO else (r.usage.input_tokens * 2e-6 + r.usage.output_tokens * 10e-6)
             return r, json.loads(next(b.text for b in r.content if b.type == "text"))
         # 1) titulo e descricao (centavos)
+        PARC = f"{SAI}/{NN}-idiomas-{lg}-parcial.json"  # 28/11: o PC mata o programa por falta de memoria; guarda pedaco a pedaco
         r, d = pedir(BASE.replace("{pede}", "o título e a descrição") + "Devolva 'linhas' vazio.\n\n" + f"TÍTULO:\n{titulo}\n\nDESCRIÇÃO:\n{desc}")
         d["linhas"] = []
         # 2) as legendas em pedacos de 60 (23/11/2026: no 04 o en voltou 2x com 279 de 280, inteiro, e perderam-se os dois
         #    pagamentos; com pedacos pequenos ele nao junta linhas, e so o pedaco que falhar e pedido de novo)
         if not so_texto:
-            for ini in range(0, len(cues), 60):
-                bloco = cues[ini:ini + 60]
+            PED = 60 if "--pago" in sys.argv else 15  # o gratis acerta melhor com pedacos pequenos
+            for ini in range(0, len(cues), PED):
+                bloco = cues[ini:ini + PED]
+                _pc = json.load(open(PARC, encoding="utf-8")) if os.path.exists(PARC) else []
+                if len(_pc) >= ini + len(bloco): d["linhas"] = _pc[:ini + len(bloco)]; continue
                 for tentativa in (1, 2, 3):
                     numeradas = "\n".join(f"{i + 1}. {c[2]}" for i, c in enumerate(bloco))
                     _, dd = pedir(BASE.replace("{pede}", f"as {len(bloco)} linhas de legenda") + "Devolva 'titulo' e 'descricao' vazios. "
                                   f"Devolva exatamente {len(bloco)} linhas, na mesma ordem, sem os números. Uma linha de entrada = uma linha de saída, nunca junte duas.\n\nLINHAS:\n{numeradas}")
-                    if len(dd["linhas"]) == len(bloco): d["linhas"] += dd["linhas"]; break
+                    if len(dd["linhas"]) == len(bloco): d["linhas"] += dd["linhas"]; json.dump(d["linhas"], open(PARC, "w", encoding="utf-8"), ensure_ascii=False); break
                     print(f"{lg}: pedaco {ini + 1}: voltaram {len(dd['linhas'])} de {len(bloco)} (tentativa {tentativa}, custo ate agora US$ {custo:.3f})")
                     if tentativa == 3:
                         import datetime; open(f"{P}/gastos-claude.csv", "a", encoding="utf-8").write(f"{datetime.date.today()},video {NN} traducao {lg} falhou (Sonnet),{custo:.3f}\n")
@@ -87,7 +129,7 @@ elif ACAO == "traduzir":
         print(f"{lg}: ok ({r.usage.input_tokens} entrada, {r.usage.output_tokens} saida) custo ate agora US$ {custo:.3f}")
     json.dump(res, open(f"{SAI}/{NN}-idiomas.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"custo total: US$ {custo:.3f}")
-    import datetime; open(f"{P}/gastos-claude.csv", "a", encoding="utf-8").write(f"{datetime.date.today()},video {NN} traducao es e en (Sonnet),{custo:.3f}\n")  # o livro dos gastos (CLAUDE.md, regras de custo)
+    import datetime; open(f"{P}/gastos-claude.csv", "a", encoding="utf-8").write(f"{datetime.date.today()},video {NN} traducao es e en ({(MODELO if "--pago" in sys.argv else "gratis Cloudflare")}),{custo:.3f}\n")  # o livro dos gastos (CLAUDE.md, regras de custo)
 
 elif ACAO == "subir":
     from fabrica.google import api

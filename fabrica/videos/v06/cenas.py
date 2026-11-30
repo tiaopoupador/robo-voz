@@ -22,8 +22,8 @@ CAPA_LETRAS = {"A": ("GANHA POUCO VIVE TRANQUILO", "TRANQUILO", "verde"), "B": (
                "C": ("GANHA O TRIPLO E PEDE EMPRESTADO", "PEDE EMPRESTADO", "vermelho"), "D": ("10 REGRAS ZERO APERTO", "ZERO APERTO", "amarelo")}
 VINHETA = 3  # a vinheta entra depois da fala 3 («Vamos começar?»)
 REELS_DE = 1  # 27/11: a fala 0 e o «No episódio anterior»; o Reels do gancho comeca na fala 1
-PUBLICA = "2026-11-27 18:00"
-PUBLICA_TXT = "sexta, 27/11, às 18h (Brasília, 21h em Lisboa)"
+PUBLICA = "2026-11-28 18:00"
+PUBLICA_TXT = "sábado, 28/11, às 18h (Brasília, 21h em Lisboa)"
 PRAZO = "sábado, 28/11, até as 9h (Brasília)"
 PRAZO_ISO = "2026-11-28T09:00:00-03:00"
 CAPA = (_T, "Same composition as a calm before-and-after split, warm cream background, flat 2D cartoon. LEFT (smaller): Tiao tired and worried at a cheap "
@@ -261,3 +261,15 @@ L = {
       ("me olhou", "M", so("cida", "P03", "Tião, como é que eles sabem disso?", "Tião", "disso"))],
  69: [("^", "M", fr("Como as farmácias ganham *dinheiro*?", "Não é o remédio")), ("esse próximo vídeo", "C", tiao("P2", 1))],
 }
+
+# 28/11: o 2.o Short (resumo de novela, fabrica/resumo.py). Os segundos sao do VIDEO-06.mp4 final (voz a 1,15x, video normal).
+RESUMO_TOPO = "Ele ganha o *TRIPLO*...|e pediu dinheiro|ao *PORTEIRO*|na fila do açougue!"
+RESUMO_EMOJI = "1f92f"
+RESUMO_TROCAS = {"cem reais": "R$ 100", "três mil reais": "R$ 3 mil"}
+RESUMO = [[46.0, 50.4],            # o triplo e a fila do açougue
+          [745.8, 756.5],          # rindo, o cartão recusado
+          [802.5, 866.5],          # a linha do extrato da Valéria, quase 3 mil por ano
+          [922.8, 926.5],          # o susto do Tião: 6 anos de cesta
+          [1345.3, 1354.0],        # o Marcos de cabeça baixa com a carta do banco
+          [1381.8, 1430.5],        # a conta no verso da carta, a Valéria para
+          [1517.8]]                # o Tião chama para o canal

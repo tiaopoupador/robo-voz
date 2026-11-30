@@ -65,8 +65,8 @@ CAPA_TEXTO = "DESCONTO DE FARMÁCIA É ISCA"
 # plano, clientes a esquerda, atendente esperta no caixa a direita, fundo azul de planta tecnica, titulo grande no alto, setas).
 CAPA_LETRAS = {"A": ("DESCONTO DE FARMÁCIA É ISCA", "ISCA", "vermelho"), "B": ("SEU CPF TEM PREÇO", "PREÇO", "amarelo"),
                "C": ("O REMÉDIO É O DE MENOS", "DE MENOS", "vermelho"), "D": ("ELES SABEM O SEU REMÉDIO", "SABEM", "amarelo")}
-PUBLICA = "2026-11-29 17:00"
-PUBLICA_TXT = "domingo, 29/11, às 17h (Brasília, 20h em Lisboa)"
+PUBLICA = "2026-11-30 18:00"
+PUBLICA_TXT = "segunda, 30/11, às 18h (Brasília, 21h em Lisboa)"
 PRAZO = "sábado, 28/11, até as 20h (o vídeo vai ao ar domingo às 17h)"
 PRAZO_ISO = "2026-11-28T20:00:00-03:00"
 CAPA = (_C, "Same composition as a classic 'how businesses make money' thumbnail. Bright BLUE blueprint background with thin white technical lines. "
@@ -100,6 +100,7 @@ RUA = "fundo-banquinho"
 def tiao(pose, lado=1): return (RUA, pose, lado)
 def cel(titulo, linhas, destaque=()): return {"k": "celular", "titulo": titulo, "linhas": [{"r": a, "v": b, **({"pos": True} if p else {})} for a, b, p in linhas], "destaque": list(destaque)}
 VINHETA = 4
+VOZ_RITMO = 1.15  # 27/11: so a voz acelera (premium.md 5)
 REELS_DE = 1  # 27/11: a fala 0 e o «No episódio anterior»
 CLIMA = {0: "drama", 1: "alerta", 5: "calma", 10: "tensao", 13: "humor", 16: "curiosa", 20: "curiosa", 23: "tensao", 26: "drama", 28: "virada", 31: "reflexiva",
          35: "drama", 41: "calma", 43: "virada", 45: "humor", 47: "reflexiva", 48: "final"}
@@ -181,6 +182,6 @@ L = {
  45: [("^", "I", "meta-valeria-caixa"), ("Hoje não", "M", fr("«Hoje *não*, obrigada.»")), ("canto de olho", "C", tiao("P1", 1))],
  46: [("^", "M", ic([("🏷️", "o preço sem o CPF, antes de dar o número", False), ("🏥", "o remédio de todo mês no Farmácia Popular", False)], "As duas coisas da Dona Cida"))],
  47: [("^", "C", tiao("P2", -1)), ("o caminho até ele", "I", "corredor-fundo"), ("fiado do laboratório", "M", fr("O seu CPF virou o *fiado* do laboratório."))],
- 48: [("^", "I", "meta-marcos-portaria"), ("Qual é o número", "M", fr("«Tião... qual é o *número*?»")), ("buzinou", "C", tiao("P4", 1))],
+ 48: [("^", "I", "meta-marcos-portaria"), ("Qual é o número", "M", fr("«Tião, qual é o *número*?»")), ("buzinou", "C", tiao("P4", 1))],
  49: [("^", "M", fr("A regra dos *R$ 1.000*", "o número que te tira da corrida dos ratos")), ("Clica agora", "C", tiao("P2", 1))],
 }

@@ -9,14 +9,21 @@ from fabrica import vertical
 NN = sys.argv[1]
 C = importlib.import_module(f"fabrica.videos.v{NN}.cenas")
 W = json.load(open(f"{P}/fabrica/saida/{NN}-palavras.json", encoding="utf-8"))
-# 27/11: do 06 em diante a fala 0 e o «No episodio anterior» (REELS_DE) e o VIDEO-NN.mp4 sai acelerado (RITMO).
-# Este programa ainda corta do segundo 0 com os tempos da voz normal: parar antes de sair um Reels errado.
-if getattr(C, "REELS_DE", 0) or getattr(C, "RITMO", 1.0) != 1.0:
-    raise SystemExit("ERRO: falta ensinar o reels.py a comecar na fala REELS_DE e a usar o RITMO (27/11). Nao gerar ate la.")
+# 28/11: do 06 em diante a fala 0 e o «No episodio anterior»: o Reels comeca na fala REELS_DE (o gancho de verdade).
+# A voz ja vem acelerada (VOZ_RITMO) e o video NAO (RITMO 1.0), entao os tempos da voz servem direto.
+if getattr(C, "RITMO", 1.0) != 1.0: raise SystemExit("ERRO: com RITMO (o video inteiro acelerado) os tempos nao batem")
+_de = getattr(C, "REELS_DE", 0)
+_txt = open(f"{P}/robo-voz/roteiro-{NN}.txt", encoding="utf-8").read().splitlines()
+_n0 = sum(len(_txt[k].split()) for k in range(_de))
+if _de:  # os numeros viram palavras diferentes na voz: acha as 2 primeiras palavras da fala REELS_DE perto da conta
+    _a, _b = [x.strip('.,!?:"«»').lower() for x in _txt[_de].split()[:2]]
+    _n0 = next(i for i in range(max(0, _n0 - 30), len(W) - 1) if W[i][2].strip('.,!?:"«»').lower() == _a and W[i + 1][2].strip('.,!?:"«»').lower() == _b)
+A = max(0.0, W[_n0][0] - 0.12) if _de else 0.0
+W = [[round(w[0] - A, 3), round(w[1] - A, 3), w[2]] for w in W[_n0:]]
 fim_i = next(i for i in range(len(W) - 1) if W[i][2].lower().startswith("vamos") and W[i + 1][2].lower().startswith("começar"))
 T = W[fim_i - 1][1] + 0.25          # um respiro depois do «...puxa a cadeira.»
 OUT = f"{P}/videos-prontos/REELS-{NN}.mp4"
-total = vertical.montar(f"{P}/videos-prontos/VIDEO-{NN}.mp4", [(0, T)], W[:fim_i], T, getattr(C, "REELS_TOPO", C.TITULO), OUT,
+total = vertical.montar(f"{P}/videos-prontos/VIDEO-{NN}.mp4", [(A, A + T)], W[:fim_i], T, getattr(C, "REELS_TOPO", C.TITULO), OUT,
                         emoji=getattr(C, "REELS_EMOJI", "1f631"), pasta=f"{P}/fabrica/saida/_reels-{NN}")
 print(f"Reels {NN}: {total:.1f} s -> {OUT}")
 if "--sem-drive" not in sys.argv:

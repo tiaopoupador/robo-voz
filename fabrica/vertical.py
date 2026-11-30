@@ -27,9 +27,14 @@ def juntar_palavras(W):
     """«R», «$», «50», «mil» viram «R$ 50 mil» numa palavra só (a legenda mostra junto)"""
     out = []
     for w in W:
-        if out and ((w[2] == "$" and out[-1][2] == "R") or (out[-1][2] == "R$" and re.match(r"[\d.,]+", w[2]))
-                    or (out[-1][2].startswith("R$ ") and re.match(r"(mil|milhão|milhões)\b", w[2]))):
-            out[-1] = [out[-1][0], w[1], out[-1][2] + ("" if w[2] == "$" else " ") + w[2]]
+        # 28/11: o Whisper tambem parte assim: «R», «$2», «.800» (o Short do 06 mostrava «Eu ganho R»): vira «R$ 2.800»
+        if out and w[2].startswith("$") and out[-1][2] == "R":
+            out[-1] = [out[-1][0], w[1], "R$" + (" " + w[2][1:] if len(w[2]) > 1 else "")]
+        elif out and out[-1][2].startswith("R$") and re.match(r"^[.,]\d", w[2]):
+            out[-1] = [out[-1][0], w[1], out[-1][2] + w[2]]
+        elif out and ((out[-1][2] == "R$" and re.match(r"[\d.,]+", w[2]))
+                      or (out[-1][2].startswith("R$ ") and re.match(r"(mil|milhão|milhões)\b", w[2]))):
+            out[-1] = [out[-1][0], w[1], out[-1][2] + " " + w[2]]
         else: out.append(list(w))
     return out
 

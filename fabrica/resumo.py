@@ -22,7 +22,11 @@ for enc in [e for e in glob.glob(PASTA + "/**/parte-*.enc", recursive=True) if n
 RESP = 0.25
 lista, t, palavras, trechos = [], 0.0, [], []
 for i, txt in enumerate(textos):
-    wav = f"{PASTA}/p{i}.wav"; d = dur(wav); lista.append(wav)
+    wav = f"{PASTA}/p{i}.wav"
+    # 28/11 (Ed: «acelerar só a voz (...) deixe como regra (...) para os shorts»): 1,15x, uma vez so (marca .r)
+    if not os.path.exists(wav + ".r"):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-af", "atempo=1.15", wav + ".t.wav"], check=True); os.replace(wav + ".t.wav", wav); open(wav + ".r", "w").close()
+    d = dur(wav); lista.append(wav)
     leg = txt  # a legenda mostra o número («R$ 189 mil»), a voz diz por extenso (RESUMO_TROCAS no cenas.py)
     for de, para in getattr(C, "RESUMO_TROCAS", {}).items(): leg = leg.replace(de, para)
     ws = leg.split(); peso = [len(w) + 2 for w in ws]; tot = sum(peso); a = t + 0.08
