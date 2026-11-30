@@ -81,7 +81,9 @@ def deg(pid, pose, texto=None, g1=None, g2=None):
     """um da turma de perto, na entrada do predio (o degrau da portaria), com balao so quando a fala dele e dita"""
     return PT([GE(pid, (pose, None), x=700)], [B(texto, 0, g1, g2, **ESQ_B)] if texto else [])
 def rua(pid, pose, texto=None, g1=None, g2=None):
-    return rua_dia([GE(pid, (pose, None), x=700)], [B(texto, 0, g1, g2, **ESQ_B)] if texto else [], carro=False)
+    """30/11 (biblia): o fundo rua_dia e a CASA DA VALERIA. Os outros ficam na esquina da rua, no ponto de onibus (neutro)."""
+    if pid == "valeria": return rua_dia([GE(pid, (pose, None), x=700)], [B(texto, 0, g1, g2, **ESQ_B)] if texto else [], carro=False)
+    return ponto([GE(pid, (pose, None), x=700)], [B(texto, 0, g1, g2, **ESQ_B)] if texto else [], perto=True)
 CONTAS = ["o celular", "luz, água, gás e internet", "o aluguel", "o mercado", "a vida inteira"]
 def caiu(i): return li(CONTAS, i, "Com R$ 1.000 por mês, o seu dinheiro paga:")
 MSG = cel("Mensagem nova", [("Olá, Dona Cida!", "", True), ("O seu remédio de pressão acaba no dia 20.", "", False)], [1])
@@ -244,7 +246,7 @@ L = {
  # 8. O proximo
  56: [("^", "C", tiao("P4", 1)), ("O meu saldo", "M", cel("Banco · conta do futuro", [("Saldo", "R$ ●●●.●●●,●●", True)], [0])),
       ("O Marcos viu", "M", deg("marcos", "P02")),
-      ("Uma semana depois", "M", rua_dia([DE("tiao", 1100)], carro=False)), ("portão da Sandra", "M", rua("sandra", "P06")),
+      ("Uma semana depois", "M", ponto([P("tiao", 1100, 860, 600, ("R1", None))])), ("portão da Sandra", "M", rua("sandra", "P06")),
       ("Seu Lourival", "M", rua("lourival", "P03"))],
  57: [("^", "M", fr("O bairro soube que o Tião tem *dinheiro*.", "E aí ficou estranho.")), ("esse próximo vídeo", "C", tiao("P2", 1))],
 }
