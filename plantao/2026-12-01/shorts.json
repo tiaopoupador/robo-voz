@@ -1,0 +1,501 @@
+{
+ "data": "2026-12-01",
+ "texto": "plantao-2026-12-01.txt",
+ "tela": [
+  "A primeira parcela do décimo terceiro tinha prazo até ontem, e a segunda vai cair mais cedo neste ano. Você sabe quando?",
+  "99,7 milhões de trabalhadores têm direito. Em média, cada um deve receber R$ 3.720, somadas as duas parcelas.",
+  "A primeira parcela é metade do valor e vem sem desconto de contribuição previdenciária nem de Imposto de Renda.",
+  "A segunda parcela vem com todos os descontos. O prazo normal é 20 de dezembro, mas neste ano cai num domingo.",
+  "Por isso, o pagamento deve ser antecipado para sexta-feira, 18 de dezembro. Anota na agenda!",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como funciona o desconto da segunda parcela, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "Seu cartão de crédito pode perder limite. É só deixar de pagar a fatura inteira em 3 meses diferentes. Isso vai pegar você?",
+  "A regra vem do Conselho Monetário Nacional e do Banco Central, e começa em julho de 2027.",
+  "Quem, nos últimos seis meses, deixar de pagar a fatura inteira em 3 ou mais meses diferentes e cair no rotativo vai ter o limite reduzido aos poucos.",
+  "O rotativo é uma das modalidades de crédito mais caras do mercado. A ideia do pacote é segurar o superendividamento das famílias.",
+  "O pacote também restringe novos empréstimos para quem já está com dificuldade financeira. Quem paga tudo em dia não sente nada.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o limite vai ser reduzido, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O Brasil abriu só 3.271 vagas com carteira assinada em outubro. É o pior outubro desde 2020!",
+  "O número vem do Caged, do Ministério do Trabalho e Emprego. É a diferença entre contratações e demissões formais.",
+  "Foram 2.107.702 contratações contra 2.104.431 demissões. Quase empatou.",
+  "Em setembro, tinham sido 121,3 mil postos criados. Outubro foi também o pior resultado mensal de 2026 até agora.",
+  "O ministro do Trabalho, Luiz Marinho, disse acreditar que os juros altos influem negativamente no mercado de trabalho.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que o ministro disse da escala 6x1, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-01/fontes.md",
+ "shorts": [
+  {
+   "id": "01-decimo-terceiro-prazo",
+   "titulo": "Décimo terceiro: o prazo da segunda parcela mudou? 💰 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Décimo terceiro*: a segunda parcela cai mais cedo",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "Você sabe *quando* cai?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 99.7,
+     "antes": "",
+     "depois": " milhões",
+     "rotulo": "de trabalhadores têm direito ao décimo terceiro",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 1,
+     "palavra": 11,
+     "tipo": "numero",
+     "ate": 3720,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "é a média por trabalhador, somadas as duas parcelas",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "1ª PARCELA: SEM DESCONTO",
+     "itens": [
+      {
+       "t": "Metade do valor",
+       "ok": true,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "t": "Sem contribuição previdenciária",
+       "ok": true,
+       "linha": 2,
+       "palavra": 8
+      },
+      {
+       "t": "Sem Imposto de Renda",
+       "ok": true,
+       "linha": 2,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "2ª parcela",
+     "cards": [
+      {
+       "emoji": "✂️",
+       "t": "Descontos",
+       "valor": "todos",
+       "ok": false,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "emoji": "📅",
+       "t": "Prazo normal",
+       "valor": "dia 20",
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "😬",
+       "t": "Neste ano",
+       "valor": "cai domingo",
+       "ok": false,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Prazo da segunda parcela",
+     "de": "dia 20",
+     "para": "dia 18",
+     "rotuloDe": "data normal",
+     "rotuloPara": "sexta-feira",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Anota: *18 de dezembro*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como funciona o desconto da 2ª parcela? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-rotativo-limite",
+   "titulo": "Cartão de crédito: quando seu limite pode encolher? ✂️ #shorts",
+   "linhas": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Seu *limite* do cartão pode cair",
+     "emoji": "💳"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 3,
+     "antes": "",
+     "depois": " meses",
+     "rotulo": "sem pagar a fatura inteira",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 19,
+     "tipo": "manchete",
+     "texto": "Isso vai pegar *você*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Regras do rotativo",
+     "de": "hoje",
+     "para": "jul. 2027",
+     "rotuloDe": "limite do cartão fica",
+     "rotuloPara": "limite começa a cair",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "QUEM PERDE LIMITE",
+     "itens": [
+      {
+       "t": "Não pagou a fatura inteira",
+       "ok": false,
+       "linha": 2,
+       "palavra": 6
+      },
+      {
+       "t": "3 meses diferentes",
+       "ok": false,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "t": "Caiu no rotativo",
+       "ok": false,
+       "linha": 2,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 24,
+     "tipo": "manchete",
+     "texto": "Limite *reduzido* aos poucos",
+     "emoji": "✂️"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Por que a mudança?",
+     "cards": [
+      {
+       "emoji": "💸",
+       "t": "Rotativo",
+       "valor": "mais caro",
+       "ok": false,
+       "linha": 3,
+       "palavra": 2
+      },
+      {
+       "emoji": "🏦",
+       "t": "Banco Central",
+       "valor": "regra nova",
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "👨‍👩‍👧",
+       "t": "Famílias",
+       "valor": "menos dívida",
+       "ok": true,
+       "linha": 3,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem sente?",
+     "cards": [
+      {
+       "emoji": "😰",
+       "t": "Quem usa o rotativo",
+       "valor": "limite cai",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      },
+      {
+       "emoji": "✅",
+       "t": "Quem paga em dia",
+       "valor": "nada muda",
+       "ok": true,
+       "linha": 4,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como o limite vai ser reduzido? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "03-caged-outubro",
+   "titulo": "Emprego: outubro teve o pior resultado desde 2020 📉 #shorts",
+   "linhas": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Pior *outubro* desde 2020",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 3271,
+     "antes": "",
+     "depois": " vagas",
+     "rotulo": "com carteira assinada em outubro",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "É o que *sobra* entre contratar e demitir",
+     "emoji": "🧮"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Contratações contra demissões",
+     "de": "2.107.702",
+     "para": "2.104.431",
+     "rotuloDe": "contratações",
+     "rotuloPara": "demissões",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Vagas com carteira criadas no mês",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "setembro",
+       "valor": 121,
+       "txt": "121,3 mil"
+      },
+      {
+       "rotulo": "outubro",
+       "valor": 3,
+       "txt": "3,2 mil"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Despencou!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem explica o quê?",
+     "cards": [
+      {
+       "emoji": "👔",
+       "t": "Ministro Marinho",
+       "valor": "juros altos",
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "emoji": "📉",
+       "t": "Mercado de trabalho",
+       "valor": "mais fraco",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "lista",
+     "titulo": "O QUE O NÚMERO MOSTRA",
+     "itens": [
+      {
+       "t": "Pior outubro desde 2020",
+       "ok": false,
+       "linha": 3,
+       "palavra": 18
+      },
+      {
+       "t": "Pior mês de 2026",
+       "ok": false,
+       "linha": 3,
+       "palavra": 23
+      },
+      {
+       "t": "Quase empate",
+       "ok": false,
+       "linha": 2,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que o ministro disse da escala 6x1? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

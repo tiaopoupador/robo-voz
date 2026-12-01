@@ -1,0 +1,604 @@
+{
+ "shorts": [
+  {
+   "id": "02-rotativo-limite",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito"
+    ],
+    "trechos": [
+     "A partir de julho de 2027, os clientes que recorrem repetidamente ao rotativo terão redução gradual dos limites dos cartões de crédito",
+     "deixarem de pagar integralmente três ou mais faturas, em meses diferentes, e recorrerem ao crédito rotativo",
+     "nos últimos seis meses",
+     "uma das modalidades de crédito mais caras do mercado",
+     "O pacote também restringe a concessão de novos empréstimos a consumidores com dificuldades financeiras"
+    ]
+   },
+   "titulo_yt": "Cartão de crédito: quando seu limite pode encolher? ✂️ #shorts",
+   "titulo_curto": "Cartão: três faturas sem pagar tudo e o limite cai",
+   "descricao_yt": "O Banco Central e o Conselho Monetário Nacional mudaram as regras do rotativo. Quem deixa de pagar a fatura inteira várias vezes pode perder limite. Sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 29/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #cartaodecredito #rotativo #shorts",
+   "legenda": "Quem deixar de pagar a fatura inteira em três meses diferentes pode ter o limite do cartão reduzido. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (29/11/2026).\n\n#plantaodotiao #cartaodecredito #rotativo #seubolso",
+   "legenda_curta": "Quem deixar de pagar a fatura inteira em três meses diferentes pode ter o limite do cartão reduzido. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "rotativo",
+    "cartão de crédito",
+    "limite do cartão",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Seu cartão de crédito pode perder limite. É só deixar de pagar a fatura inteira em três meses diferentes. Isso vai pegar você?",
+     "tela": "Seu cartão de crédito pode perder limite. É só deixar de pagar a fatura inteira em 3 meses diferentes. Isso vai pegar você?"
+    },
+    {
+     "fala": "A regra vem do Conselho Monetário Nacional e do Banco Central, e começa em julho de dois mil e vinte e sete.",
+     "tela": "A regra vem do Conselho Monetário Nacional e do Banco Central, e começa em julho de 2027."
+    },
+    {
+     "fala": "Quem, nos últimos seis meses, deixar de pagar a fatura inteira em três ou mais meses diferentes e cair no rotativo vai ter o limite reduzido aos poucos.",
+     "tela": "Quem, nos últimos seis meses, deixar de pagar a fatura inteira em 3 ou mais meses diferentes e cair no rotativo vai ter o limite reduzido aos poucos."
+    },
+    {
+     "fala": "O rotativo é uma das modalidades de crédito mais caras do mercado. A ideia do pacote é segurar o superendividamento das famílias.",
+     "tela": "O rotativo é uma das modalidades de crédito mais caras do mercado. A ideia do pacote é segurar o superendividamento das famílias."
+    },
+    {
+     "fala": "O pacote também restringe novos empréstimos para quem já está com dificuldade financeira. Quem paga tudo em dia não sente nada.",
+     "tela": "O pacote também restringe novos empréstimos para quem já está com dificuldade financeira. Quem paga tudo em dia não sente nada."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o limite vai ser reduzido, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o limite vai ser reduzido, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Seu *limite* do cartão pode cair",
+     "emoji": "💳"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 3,
+     "antes": "",
+     "depois": " meses",
+     "rotulo": "sem pagar a fatura inteira",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 19,
+     "tipo": "manchete",
+     "texto": "Isso vai pegar *você*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Regras do rotativo",
+     "de": "hoje",
+     "para": "jul. 2027",
+     "rotuloDe": "limite do cartão fica",
+     "rotuloPara": "limite começa a cair",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "QUEM PERDE LIMITE",
+     "itens": [
+      {
+       "t": "Não pagou a fatura inteira",
+       "ok": false,
+       "linha": 2,
+       "palavra": 6
+      },
+      {
+       "t": "3 meses diferentes",
+       "ok": false,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "t": "Caiu no rotativo",
+       "ok": false,
+       "linha": 2,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 24,
+     "tipo": "manchete",
+     "texto": "Limite *reduzido* aos poucos",
+     "emoji": "✂️"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Por que a mudança?",
+     "cards": [
+      {
+       "emoji": "💸",
+       "t": "Rotativo",
+       "valor": "mais caro",
+       "ok": false,
+       "linha": 3,
+       "palavra": 2
+      },
+      {
+       "emoji": "🏦",
+       "t": "Banco Central",
+       "valor": "regra nova",
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "👨‍👩‍👧",
+       "t": "Famílias",
+       "valor": "menos dívida",
+       "ok": true,
+       "linha": 3,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem sente?",
+     "cards": [
+      {
+       "emoji": "😰",
+       "t": "Quem usa o rotativo",
+       "valor": "limite cai",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      },
+      {
+       "emoji": "✅",
+       "t": "Quem paga em dia",
+       "valor": "nada muda",
+       "ok": true,
+       "linha": 4,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como o limite vai ser reduzido? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-malha-fina-hoje",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda"
+    ],
+    "trechos": [
+     "Ao todo, 223.793 contribuintes recebem R$ 666,28 milhões",
+     "Desse total, R$ 382,97 milhões vão para contribuintes com prioridade legal no reembolso",
+     "133.162 contribuintes que usaram a declaração pré-preenchida e/ou optaram simultaneamente por receber a restituição via Pix",
+     "44.975 contribuintes de 60 a 79 anos (prioridade legal)",
+     "O lote também contempla restituições residuais de anos anteriores"
+    ]
+   },
+   "titulo_yt": "Malha fina: Receita pagou R$ 666 milhões, você estava nessa? 💸 #shorts",
+   "titulo_curto": "Malha fina: Receita pagou R$ 666 milhões",
+   "descricao_yt": "A Receita Federal pagou o lote da malha fina de novembro. Veja quem recebeu e quanto saiu no total. Sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Receita Federal, 30/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #malhafina #impostoderenda #shorts",
+   "legenda": "A Receita Federal pagou ontem o lote da malha fina: 223.793 contribuintes receberam R$ 666,28 milhões. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Receita Federal (30/11/2026).\n\n#plantaodotiao #malhafina #impostoderenda #seubolso",
+   "legenda_curta": "A Receita pagou ontem o lote da malha fina: 223.793 contribuintes receberam R$ 666,28 milhões. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "malha fina",
+    "imposto de renda",
+    "restituição",
+    "receita federal",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Receita Federal pagou ontem seiscentos e sessenta e seis milhões de reais da malha fina. Será que o seu nome estava nessa lista?",
+     "tela": "A Receita Federal pagou ontem R$ 666 milhões da malha fina. Será que o seu nome estava nessa lista?"
+    },
+    {
+     "fala": "Foram mais de duzentos e vinte e três mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco.",
+     "tela": "Foram mais de 223 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco."
+    },
+    {
+     "fala": "Desse total, mais de trezentos e oitenta milhões de reais foram para quem tem prioridade legal no reembolso.",
+     "tela": "Desse total, mais de R$ 382 milhões foram para quem tem prioridade legal no reembolso."
+    },
+    {
+     "fala": "O maior grupo, com mais de cento e trinta e três mil contribuintes, usou a declaração pré-preenchida ou escolheu receber via Pix.",
+     "tela": "O maior grupo, com mais de 133 mil contribuintes, usou a declaração pré-preenchida ou escolheu receber via Pix."
+    },
+    {
+     "fala": "E o lote também pagou restituições residuais de anos anteriores. Vale conferir a sua situação no site da Receita.",
+     "tela": "E o lote também pagou restituições residuais de anos anteriores. Vale conferir a sua situação no site da Receita."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber quem tem prioridade no reembolso, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber quem tem prioridade no reembolso, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Receita pagou a *malha fina*",
+     "emoji": "💸"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 666,
+     "antes": "R$ ",
+     "depois": " milhões",
+     "rotulo": "pagos no lote da malha fina",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 16,
+     "tipo": "manchete",
+     "texto": "Seu nome estava na *lista*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 2,
+     "tipo": "numero",
+     "ate": 223,
+     "antes": "",
+     "depois": " mil",
+     "rotulo": "contribuintes receberam",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Quanto foi para quem tem prioridade legal",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "total",
+       "valor": 666,
+       "txt": "R$ 666 mi"
+      },
+      {
+       "rotulo": "prioridade",
+       "valor": 382,
+       "txt": "R$ 382 mi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Mais da metade!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Como receberam",
+     "cards": [
+      {
+       "emoji": "📝",
+       "t": "Pré-preenchida ou Pix",
+       "valor": "133 mil",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🧓",
+       "t": "60 a 79 anos",
+       "valor": "44 mil",
+       "linha": 3,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "BOM CONFERIR",
+     "itens": [
+      {
+       "t": "Restituições residuais",
+       "ok": true,
+       "linha": 4,
+       "palavra": 5
+      },
+      {
+       "t": "Anos anteriores",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "t": "Site da Receita",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Quem tem prioridade no reembolso? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "04-caged-outubro",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro"
+    ],
+    "trechos": [
+     "O Brasil registrou a abertura de 3.271 postos de trabalho com carteira assinada em outubro",
+     "2.107.702 contratações e 2.104.431 demissões formais",
+     "O número representa uma queda em relação a setembro, quando foram criados 121,3 mil postos de trabalho",
+     "O resultado referente a outubro foi o pior para o mês desde que foi adotada a metodologia atual do Caged, em 2020",
+     "Foi também o pior resultado mensal de 2026, até o momento",
+     "disse acreditar que os juros altos são um fator importante a influir negativamente no mercado de trabalho"
+    ]
+   },
+   "titulo_yt": "Emprego: outubro teve o pior resultado desde 2020 📉 #shorts",
+   "titulo_curto": "Emprego com carteira: o pior outubro desde 2020",
+   "descricao_yt": "O Caged mostrou só 3.271 vagas com carteira assinada em outubro, o pior resultado para o mês desde 2020. O que isso diz sobre o emprego, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Caged, do Ministério do Trabalho e Emprego, 30/11/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #emprego #caged #shorts",
+   "legenda": "O Brasil abriu só 3.271 vagas com carteira assinada em outubro, o pior resultado para o mês desde 2020. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Caged (30/11/2026).\n\n#plantaodotiao #emprego #caged #seubolso",
+   "legenda_curta": "O Brasil abriu só 3.271 vagas com carteira assinada em outubro, o pior resultado para o mês desde 2020. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "emprego",
+    "caged",
+    "carteira assinada",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Brasil abriu só três mil duzentas e setenta e uma vagas com carteira assinada em outubro. É o pior outubro desde dois mil e vinte!",
+     "tela": "O Brasil abriu só 3.271 vagas com carteira assinada em outubro. É o pior outubro desde 2020!"
+    },
+    {
+     "fala": "O número vem do Caged, do Ministério do Trabalho e Emprego. É a diferença entre contratações e demissões formais.",
+     "tela": "O número vem do Caged, do Ministério do Trabalho e Emprego. É a diferença entre contratações e demissões formais."
+    },
+    {
+     "fala": "Foram dois milhões cento e sete mil contratações contra dois milhões cento e quatro mil demissões. Quase empatou.",
+     "tela": "Foram 2.107.702 contratações contra 2.104.431 demissões. Quase empatou."
+    },
+    {
+     "fala": "Em setembro, tinham sido cento e vinte e um mil e trezentos postos criados. Outubro foi também o pior resultado mensal de dois mil e vinte e seis até agora.",
+     "tela": "Em setembro, tinham sido 121,3 mil postos criados. Outubro foi também o pior resultado mensal de 2026 até agora."
+    },
+    {
+     "fala": "O ministro do Trabalho, Luiz Marinho, disse acreditar que os juros altos influem negativamente no mercado de trabalho.",
+     "tela": "O ministro do Trabalho, Luiz Marinho, disse acreditar que os juros altos influem negativamente no mercado de trabalho."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que o ministro disse da escala seis por um, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que o ministro disse da escala 6x1, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Pior *outubro* desde 2020",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 3271,
+     "antes": "",
+     "depois": " vagas",
+     "rotulo": "com carteira assinada em outubro",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "É o que *sobra* entre contratar e demitir",
+     "emoji": "🧮"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Contratações contra demissões",
+     "de": "2.107.702",
+     "para": "2.104.431",
+     "rotuloDe": "contratações",
+     "rotuloPara": "demissões",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Vagas com carteira criadas no mês",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "setembro",
+       "valor": 121,
+       "txt": "121,3 mil"
+      },
+      {
+       "rotulo": "outubro",
+       "valor": 3,
+       "txt": "3,2 mil"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Despencou!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem explica o quê?",
+     "cards": [
+      {
+       "emoji": "👔",
+       "t": "Ministro Marinho",
+       "valor": "juros altos",
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "emoji": "📉",
+       "t": "Mercado de trabalho",
+       "valor": "mais fraco",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "lista",
+     "titulo": "O QUE O NÚMERO MOSTRA",
+     "itens": [
+      {
+       "t": "Pior outubro desde 2020",
+       "ok": false,
+       "linha": 3,
+       "palavra": 18
+      },
+      {
+       "t": "Pior mês de 2026",
+       "ok": false,
+       "linha": 3,
+       "palavra": 23
+      },
+      {
+       "t": "Quase empate",
+       "ok": false,
+       "linha": 2,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que o ministro disse da escala 6x1? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
