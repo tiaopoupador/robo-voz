@@ -14,7 +14,7 @@ _M = "marcos-neutro.jpg + tiao-ficha-oficial.jpg"
 IMG = {
  # ---- lugares e objetos (Cloudflare, sem pessoa) ----
  "fachada":        ("cf", "", "Exterior of a modern Brazilian neighborhood drugstore early on a sunny morning, glass front, green and white colors, a plain blank green sign, an EMPTY sidewalk in front. The street is completely deserted: NOBODY, no people, no pedestrians, no figures, no silhouettes."),
- "entrada-beleza": ("cf", "", "Right after the entrance " + FARM + "shelves full of sunscreen bottles, shampoo, makeup and perfume, beautifully lit, no medicine in sight. No people."),
+ "entrada-beleza": ("cf", "", "Right after the entrance " + FARM + "shelves full of sunscreen bottles, shampoo, makeup and perfume, beautifully lit, no medicine in sight, an empty counter at the back. The store is completely EMPTY: NOBODY, no people, no staff, no figures, no faces, no mannequins, no posters with people."),
  "corredor-fundo": ("cf", "", "Long drugstore aisle in one-point perspective, beauty and hygiene products on both sides, the medicine counter very far at the back wall. " + FARM + "No people."),
  "expositor-caixa":("cf", "", "Drugstore checkout counter with a small metal impulse rack full of chocolate bars, candies, chewing gum, batteries and small water bottles, a card machine. " + FARM + "No people."),
  "etiqueta":       ("cf", "", "Extreme close-up of a blank white drugstore shelf price tag with ONLY two thick horizontal grey bars (no digits, no letters, no numbers at all); the top bar is crossed out with a thick red diagonal line, a small green sticker shape next to it. Colorful blurred boxes around. No people."),
@@ -106,6 +106,8 @@ def cel(titulo, linhas, destaque=()): return {"k": "celular", "titulo": titulo, 
 VINHETA = 4
 VOZ_RITMO = 1.15  # 27/11: so a voz acelera (premium.md 5)
 REELS_DE = 1  # 27/11: a fala 0 e o «No episódio anterior»
+REELS_TOPO = "Ela deu o *CPF* na farmácia...|e 3 minutos depois|o celular já sabia|o *REMÉDIO* dela!"  # 01/12: frase isca do Short do gancho
+REELS_EMOJI = "1f631"
 CLIMA = {0: "drama", 1: "alerta", 5: "calma", 10: "tensao", 13: "humor", 16: "curiosa", 20: "curiosa", 23: "tensao", 26: "drama", 28: "virada", 31: "reflexiva",
          35: "drama", 41: "calma", 43: "virada", 45: "humor", 47: "reflexiva", 48: "final"}
 # 30/11 (premium.md 7, som de cinema): o coracao bate forte no susto da Dona Cida e vai diminuindo; passaros na rua de manha
@@ -192,3 +194,15 @@ L = {
  48: [("^", "I", "meta-marcos-portaria"), ("Qual é o número", "M", fr("«Tião, qual é o *número*?»")), ("buzinou", "C", tiao("P4", 1))],
  49: [("^", "M", fr("A regra dos *R$ 1.000*", "o número que te tira da corrida dos ratos")), ("Clica agora", "C", tiao("P2", 1))],
 }
+
+# 01/12: o 2.o Short (resumo de novela, fabrica/resumo.py). Os segundos sao do VIDEO-07.mp4 final (render/public/v07/props.json).
+RESUMO_TOPO = "Ela deu o *CPF*...|e a farmácia passou|o remédio dela|para *QUEM*?"
+RESUMO_EMOJI = "1f92f"
+RESUMO_TROCAS = {"oito milhões e meio de reais": "R$ 8,5 milhões"}
+RESUMO = [[144.5, 580.7],          # o preço cai na maquininha; o celular já sabia
+          [172.8],                 # a Dona Cida no muro
+          [185.7, 192.2],          # o processo do governo e a multa
+          [279.0],                 # a prancheta do iogurte (o desconto de mentirinha, sem contar a palavra)
+          [541.6],                 # a volta com a notinha
+          [907.1],                 # a Valéria na fila
+          [418.4]]                 # a fachada: corre para o canal

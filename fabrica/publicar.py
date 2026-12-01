@@ -7,6 +7,11 @@ NN = sys.argv[1]; SUBIR = os.environ.get("SUBIR", "sim") == "sim"
 C = importlib.import_module(f"fabrica.videos.v{NN}.cenas")
 from fabrica import drive, correio
 VID = f"{P}/videos-prontos/VIDEO-{NN}.mp4"
+# 01/12/2026: no PC, a copia de videos-prontos estava mais velha que a refeita na nuvem e subiu por cima dela no Drive.
+# Se o Drive do PC (G:) tem um VIDEO-NN mais novo, para aqui: copia-se primeiro o do Drive para videos-prontos.
+_g = f"G:/Meu Drive/Tiao Poupador/robo/video-{NN}/VIDEO-{NN}.mp4"
+if os.path.exists(_g) and os.path.exists(VID) and os.path.getmtime(_g) > os.path.getmtime(VID) + 60 and os.path.getsize(_g) != os.path.getsize(VID):
+    raise SystemExit(f"ERRO: o VIDEO-{NN} do Drive e mais novo que o do PC. Copie-o para videos-prontos antes de publicar.")
 dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", VID]).decode())
 link_video = drive.guardar(NN, VID); print("no Drive:", link_video)
 mont = json.load(open(f"{P}/montado/_montagem.json", encoding="utf-8")) if os.path.exists(f"{P}/montado/_montagem.json") else {}

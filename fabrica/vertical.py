@@ -20,7 +20,7 @@ def ts(s):
     h = int(s // 3600); m = int(s % 3600 // 60); return f"{h}:{m:02d}:{s % 60:05.2f}"
 def pinta(txt):  # dinheiro e número em amarelo; *palavra* também
     txt = txt.replace("{", "(").replace("}", ")")
-    txt = re.sub(r"(R\$\s?[\d.,]+(?:\s(?:mil|milhão|milhões))?|\b\d[\d.,]*|\bcinquenta\b|\breais\b)", lambda m: AMAR + m[1] + BRANCO, txt, flags=re.I)
+    txt = re.sub(r"(R\$\s?[\d.,]+(?:\s(?:milhões|milhão|mil)\b)?|\b\d[\d.,]*|\bcinquenta\b|\breais\b)", lambda m: AMAR + m[1] + BRANCO, txt, flags=re.I)
     return re.sub(r"\*([^*]+)\*", lambda m: AMAR + m[1] + BRANCO, txt)
 
 def juntar_palavras(W):
@@ -36,6 +36,15 @@ def juntar_palavras(W):
                       or (out[-1][2].startswith("R$ ") and re.match(r"(mil|milhão|milhões)\b", w[2]))):
             out[-1] = [out[-1][0], w[1], out[-1][2] + " " + w[2]]
         else: out.append(list(w))
+    # 01/12/2026: a sigla soletrada para a voz volta a ser sigla na tela («cê», «pê», «éfe» -> «CPF»)
+    lim = lambda x: re.sub(r"[^\wÀ-ú]", "", x).lower()
+    for fala, sigla in ((("cê", "pê", "éfe"), "CPF"), (("ésse", "u", "vê"), "SUV")):
+        i = 0
+        while i <= len(out) - len(fala):
+            if tuple(lim(o[2]) for o in out[i:i + len(fala)]) == fala:
+                fim = re.search(r"[^\wÀ-ú]+$", out[i + len(fala) - 1][2])
+                out[i:i + len(fala)] = [[out[i][0], out[i + len(fala) - 1][1], sigla + (fim.group() if fim else "")]]
+            i += 1
     return out
 
 def montar(video, trechos, palavras, T, topo, saida, emoji="1f631", voz=None, pasta=None, musica=None):

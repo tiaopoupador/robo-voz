@@ -1,0 +1,15 @@
+# Fontes do vídeo 09 · O Bairro Soube Que o Tião Tem Dinheiro (conferidas a 01/12/2026, páginas abertas)
+
+| Dado no roteiro | Fonte (aberta) | Trecho exato |
+|---|---|---|
+| O banco é obrigado por lei a guardar segredo da sua conta | Lei Complementar 105, de 2001, planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm | Art. 1º: «As instituições financeiras conservarão sigilo em suas operações ativas e passivas e serviços prestados.» |
+| Quebrar esse sigilo fora da lei é crime, de um a quatro anos de reclusão | mesma lei, art. 10 | «A quebra de sigilo, fora das hipóteses autorizadas nesta Lei Complementar, constitui crime e sujeita os responsáveis à pena de reclusão, de um a quatro anos, e multa» |
+| Na Holanda, quem mora ao lado de quem ganhou na loteria do código postal passou a gastar mais com carro | Kuhn, Kooreman, Soetevent e Kapteyn, American Economic Review, vol. 101, nº 5, 2011, aeaweb.org/articles?id=10.1257/aer.101.5.2226 | «PCL nonparticipants who live next door to winners have significantly higher levels of car consumption than other nonparticipants.» |
+| No Canadá, quanto maior o prêmio de um vizinho, mais os outros vizinhos pegam empréstimo e mais vão à falência; e o que cresce são os bens que aparecem (casa, carro) | Agarwal, Mikhed e Scholnick, Review of Financial Studies, vol. 33, nº 1, 2020 (resumo em ideas.repec.org); versões de trabalho do Fed da Filadélfia, WP 16-04/R e WP 18-22 | «the dollar magnitude of a lottery win of one neighbor increases subsequent borrowing and bankruptcies among other neighbors» · «a single Canadian province» · «The size of lottery prizes increases the value of visible assets (e.g., houses, cars) but not invisible assets (e.g., cash, financial assets)» |
+| Quem tem dinheiro de verdade quase nunca compra carro novo e vive abaixo do que ganha, em bairros comuns | Thomas J. Stanley e William D. Danko, «The Millionaire Next Door» (O Milionário Mora ao Lado), 1996 (resumo do livro em en.wikipedia.org/wiki/The_Millionaire_Next_Door) | «PAWs rarely purchase new model cars and are less likely to own foreign or luxury vehicles.» · «live below their means» · «disproportionately clustered in middle-class and blue-collar neighborhoods» |
+| Quem cai num golpe pelo Pix pode pedir a devolução pelo Mecanismo Especial de Devolução, em até 80 dias | Banco Central, «Guia de implementação dos procedimentos de devolução no Pix» (MED), bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf | «O participante pagador pode abrir uma Recuperação de Valores para transações que tenham ocorrido há no máximo 80 dias.» |
+
+**Fora do roteiro (não conferido):** o número «C$ 1.000 a mais, 2,4% mais falências» que circula na imprensa (não está em nenhum
+PDF do estudo); o «37% compram carro usado» (só numa resenha de leitor).
+
+**Conta do Tião (bíblia):** o décimo subindo de R$ 160 para R$ 280 em 144 meses, no piso de 0,5% ao mês (Lei 12.703, de 2012, ficha do 08): uns R$ 44.700. Fica «quarenta e quatro mil». Vida de R$ 2.240: 44.000 ÷ 2.240 ≈ 19,6 meses, «uns vinte meses, quase dois anos».

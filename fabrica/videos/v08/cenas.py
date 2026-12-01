@@ -23,6 +23,8 @@ CAPA_LETRAS = {"A": ("SAIA DA CORRIDA", "CORRIDA", "amarelo"), "B": ("O NÚMERO 
                "C": ("GANHOU AUMENTO E SUMIU", "SUMIU", "vermelho"), "D": ("R$ 1.000 MUDAM TUDO", "R$ 1.000", "verde")}
 VINHETA = 4  # a vinheta entra depois da fala 4 («Vamos começar?»)
 REELS_DE = 1
+REELS_TOPO = "Ganhou *R$ 1.400* de aumento...|e um ano depois pediu|*R$ 100* emprestado|ao porteiro!"  # 01/12: frase isca do Short do gancho
+REELS_EMOJI = "1f631"
 PUBLICA = "2026-12-01 18:00"
 PUBLICA_TXT = "terça, 01/12, às 18h (Brasília, 21h em Lisboa)"
 PRAZO = "segunda, 30/11, até as 22h de Brasília (o vídeo vai ao ar terça às 10h)"
@@ -250,3 +252,15 @@ L = {
       ("Seu Lourival", "M", rua("lourival", "P03"))],
  57: [("^", "M", fr("O bairro soube que o Tião tem *dinheiro*.", "E aí ficou estranho.")), ("esse próximo vídeo", "C", tiao("P2", 1))],
 }
+
+# 01/12: o 2.o Short (resumo de novela, fabrica/resumo.py). Os segundos sao do VIDEO-08.mp4 final.
+RESUMO_TOPO = "Ganhou *R$ 1.400* de aumento...|e um ano depois pediu|*R$ 100* emprestado|ao *PORTEIRO*!"
+RESUMO_EMOJI = "1f92f"
+RESUMO_TROCAS = {"mil e quatrocentos reais": "R$ 1.400", "cem reais": "R$ 100"}
+RESUMO = [[266.9, 46.2],           # a promoção e o pedido de R$ 100
+          [173.6, 180.3],          # a Sandra grita da picape
+          [226.3],                 # o Marcos volta sozinho ao meio-dia
+          [234.4, 585.4],          # a resposta e a conta que o deixa branco
+          [1129.7],                # a volta do condomínio antes do meio-dia
+          [1197.6],                # o bilhete embaixo do portão
+          [126.9, 1121.4]]                 # a varanda do Tião: corre para o canal

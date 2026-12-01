@@ -16,6 +16,7 @@ dur = lambda f: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_
 # 1. abre a voz (a senha fica só dentro do programa)
 for enc in [e for e in glob.glob(PASTA + "/**/parte-*.enc", recursive=True) if not e.endswith(".json.enc")]:
     n = re.search(r"parte-(\d+)\.enc", enc).group(1)
+    if os.path.exists(f"{PASTA}/p{n}.wav.r"): continue  # 01/12: ja aberta e acelerada (abrir de novo desfazia a aceleracao)
     subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000", "-in", enc, "-out", f"{PASTA}/p{n}.wav",
                     "-pass", "env:VOZ_SENHA"], check=True, env={**os.environ, "VOZ_SENHA": env["VOZ_SENHA"]})
 # 2. junta as falas com um respiro curto e põe as palavras no tempo (cada palavra pelo tamanho dela, dentro da sua fala)

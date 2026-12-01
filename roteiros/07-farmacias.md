@@ -209,7 +209,7 @@ Depois daquela semana, ela não entra mais em farmácia nenhuma sem uma lista. E
 
 [CENA: a Dona Cida entrando na farmácia de novo, firme, a bolsa no ombro, a receita na mão] [TRILHA: virada] [FECHA L4]
 
-Na quinta-feira, com a lista do governo na cabeça, a Dona Cida voltou à farmácia mais uma vez. Primeiro, pediu o preço do remédio sem o cê pê éfe. Depois, perguntou: "Moça, esse cadastro é para quê? Quem recebe os meus dados?" A moça ficou sem graça. E por último, ela pediu para sair do programa do laboratório. Na outra semana, foi a uma farmácia do Farmácia Popular, com a receita do posto. Saiu com o remédio de pressão, de graça.
+Na quinta-feira, com a lista do governo na cabeça, a Dona Cida voltou à farmácia mais uma vez. Primeiro, pediu o preço do remédio sem o cê pê éfe. Depois, perguntou ao rapaz do balcão: "Moço, esse cadastro é para quê? Quem recebe os meus dados?" O rapaz ficou sem graça. E por último, ela pediu para sair do programa do laboratório. Na outra semana, foi a uma farmácia do Farmácia Popular, com a receita do posto. Saiu com o remédio de pressão, de graça.
 
 [CENA: a Dona Cida saindo da farmácia sorrindo, a sacolinha erguida, o Tião acenando da calçada] [TEXTO: R$ 39,90 POR MÊS · R$ 478,80 POR ANO]
 
