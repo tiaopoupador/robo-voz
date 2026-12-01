@@ -68,28 +68,28 @@
   },
   {
    "nn": "07",
-   "quando": "2026-11-29 17:00",
+   "quando": "2026-11-30 18:00",
    "formato": "longo-imagens",
    "titulo": "Como as Farmácias Ganham Dinheiro? (Não É o Remédio)",
    "modelo": {
     "id": "JMDZ-934bpo",
     "canal": "@dinheirodescomplicadooficial"
    },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
+   "estado": "Ed 30/11: remarcado de dom 29/11 para seg 30/11 18h; agendado https://youtu.be/cD5CN4qOE2Y",
    "elenco": [
     "Tião"
    ]
   },
   {
    "nn": "08",
-   "quando": "2026-12-01 10:00",
+   "quando": "2026-12-01 18:00",
    "formato": "conversa",
    "titulo": "A Regra dos R$ 1.000 do Tião: o Número Que Te Tira da Corrida dos Ratos",
    "modelo": {
     "id": "RCb11-U7byA",
     "canal": "@CanalInvestidorSincero"
    },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
+   "estado": "Ed 01/12: remarcado das 10h para as 18h (faltavam as capas)",
    "elenco": [
     "Tião"
    ]

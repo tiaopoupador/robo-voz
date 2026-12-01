@@ -29,7 +29,11 @@ def blocos():
         cur.append(o)
         if re.search(r"[.!?]\W*$", o[2]) or len(cur) >= 12 or cur[-1][1] - cur[0][0] > 6: out.append(cur); cur = []
     if cur: out.append(cur)
-    return [(b[0][0], b[-1][1], " ".join(w[2] for w in b)) for b in out]
+    return [(b[0][0], b[-1][1], _sigla(" ".join(w[2] for w in b))) for b in out]
+# 01/12/2026: a sigla soletrada para a voz volta a ser sigla na legenda («cê pê éfe» -> CPF)
+def _sigla(t):
+    for fala, s in (("cê pê éfe", "CPF"), ("ésse u vê", "SUV"), ("í ene ésse ésse", "INSS")): t = re.sub(fala, s, t, flags=re.I)
+    return t
 
 def hms(t): h, r = divmod(t, 3600); m, s = divmod(r, 60); return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)) % 1000:03d}"
 def srt(cues, textos): return "\n".join(f"{i + 1}\n{hms(a)} --> {hms(b)}\n{t}\n" for i, ((a, b, _), t) in enumerate(zip(cues, textos)))

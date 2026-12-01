@@ -23,8 +23,8 @@ CAPA_LETRAS = {"A": ("SAIA DA CORRIDA", "CORRIDA", "amarelo"), "B": ("O NÚMERO 
                "C": ("GANHOU AUMENTO E SUMIU", "SUMIU", "vermelho"), "D": ("R$ 1.000 MUDAM TUDO", "R$ 1.000", "verde")}
 VINHETA = 4  # a vinheta entra depois da fala 4 («Vamos começar?»)
 REELS_DE = 1
-PUBLICA = "2026-12-01 10:00"
-PUBLICA_TXT = "terça, 01/12, às 10h (Brasília, 13h em Lisboa)"
+PUBLICA = "2026-12-01 18:00"
+PUBLICA_TXT = "terça, 01/12, às 18h (Brasília, 21h em Lisboa)"
 PRAZO = "segunda, 30/11, até as 22h de Brasília (o vídeo vai ao ar terça às 10h)"
 PRAZO_ISO = "2026-11-30T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (o homem tranquilo na varanda com o cafe, a esquerda; a rua cheia e apressada,

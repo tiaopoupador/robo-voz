@@ -129,10 +129,11 @@ export const Celular: React.FC<{ titulo?: string; linhas: { r: string; v: string
             {linhas.map((l, i) => {
               const e = m(t, 0.4 + i * 0.12), d = destaque.includes(i);
               return (
-                <div key={i} style={{ display: "flex", justifyContent: "space-between", padding: "16px 14px", borderRadius: 14, marginBottom: 6,
+                <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 18, padding: "16px 14px", borderRadius: 14, marginBottom: 6,
                   background: d ? `rgba(242,182,50,${acende * (1 - some)})` : "transparent", opacity: Math.min(1, e * 2) * (d ? 1 - 0.85 * some : 1), transform: `translateX(${(1 - e) * 60}px)` }}>
                   <span style={txt(34, COR.tinta, 600)}>{l.r}</span>
-                  <span style={{ ...txt(34, l.pos ? COR.verde : COR.vermelho), whiteSpace: "nowrap", flexShrink: 0 }}>{l.v}</span>
+                  {/* 01/12/2026: valor comprido («todo dia de pagamento») quebra a linha à direita, nunca sai da tela nem cola no rótulo */}
+                  <span style={{ ...txt(34, l.pos ? COR.verde : COR.vermelho), textAlign: "right", ...(l.v.length > 14 ? { maxWidth: "62%" } : { whiteSpace: "nowrap", flexShrink: 0 }) }}>{l.v}</span>
                 </div>
               );
             })}

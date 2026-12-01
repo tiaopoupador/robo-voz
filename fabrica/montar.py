@@ -106,6 +106,20 @@ def publica(nome):
 ALIN = alinhar(NN)
 for o in ALIN:  # na legenda o app e sempre FinMoovi
     o[2] = re.sub(r"Fin\s*M[óúuo]+vi", "FinMoovi", o[2], flags=re.I)
+# 01/12/2026: a sigla soletrada para a voz volta a ser sigla na tela (o 06, 07 e 08 mostraram «cê pê éfe na»).
+ESCRITA = [(("cê", "pê", "éfe"), "CPF"), (("ésse", "u", "vê"), "SUV"), (("í", "ene", "ésse", "ésse"), "INSS")]
+def _sigla(alin):
+    out = []; i = 0
+    while i < len(alin):
+        for fala, sigla in ESCRITA:
+            n = len(fala); bloco = alin[i:i + n]
+            if len(bloco) == n and all(re.sub(r"[^\wÀ-ú]", "", b[2]).lower() == f for b, f in zip(bloco, fala)):
+                fim = re.search(r"[^\wÀ-ú]+$", bloco[-1][2]); ini = re.match(r"^[^\wÀ-ú]+", bloco[0][2])
+                novo = list(bloco[0]); novo[1] = bloco[-1][1]; novo[2] = (ini.group() if ini else "") + sigla + (fim.group() if fim else "")
+                out.append(novo); i += n; break
+        else: out.append(alin[i]); i += 1
+    return out
+ALIN = _sigla(ALIN)
 # VINHETA no meio da voz (funil do Joba, canal-dark longo.md 20.3 e 21): VINHETA = <linha do "Vamos começar?"> no cenas.py.
 # Abre-se um buraco de VIN_DUR s na voz logo depois dessa fala e tudo o que vem depois anda para a frente.
 VIN = getattr(C, "VINHETA", None); VIN_DUR = 4.5; VIN_T = None
