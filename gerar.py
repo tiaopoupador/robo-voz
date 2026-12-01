@@ -42,6 +42,8 @@ def falado(texto):
             (r"\b([Ee]u) troco\b", r"\1 tróco"), (r"\b([Ff])ora\b", r"\1óra"),
             # 27/11: reticencias faziam a voz engasgar («Tião... isso aqui»): viram virgula (ou ponto no fim)
             (r"\s*(\.\.\.|…)\s*(?=[a-zà-ú])", ", "), (r"\s*(\.\.\.|…)", "."),
+            # Ed, 01/12/2026 (no 07): «diz spôiler e é spóiler»; «fala côpinho e o correto é cópinho»
+            (r"\b([Ss])poiler\b", r"\1póiler"), (r"\b([Cc])opinho(s?)\b", r"\1ópinho\2"),
             (r"\b([Mm])oro\b", r"\1óro"), (r"\b([Mm])ostro\b", r"\1óstro"), (r"\b([Nn])ível\b", r"\1ívio"), (r"\bsufoco\b", "sufôco")]
     for a, b in FALA: texto = re.sub(a, b, texto)
     return texto
@@ -91,6 +93,10 @@ def nota(wav, sr, texto, whisper):
     A, B = norm(texto.replace("Tchião", "Tião")), norm(ouviu)
     sim = difflib.SequenceMatcher(None, A, B).ratio(); d["sim"] = round(sim, 2)
     if sim < 0.82: return False, f"palavras nao batem ({sim:.2f})", d
+    # 01/12/2026 (Ed, no 07: «ainda tem algumas falas que se comem, desaparecem»): o parecido de 0,82 deixava passar palavra
+    # engolida. Agora nenhuma palavra de 4+ letras do texto pode sumir do que o Whisper ouviu (trocada por outra ainda passa).
+    comidas = [w for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, A, B).get_opcodes() if op == "delete" for w in A[i1:i2] if len(w) >= 4]
+    if comidas: d["comidas"] = comidas; return False, f"comeu palavras ({' '.join(comidas[:4])})", d
     # 09/11: numero tem de bater EXATO (a lei 13.175 saiu "3.175" e passou com 0,95 de parecido)
     na, nb = [w for w in A if w in NUMW], [w for w in B if w in NUMW]
     if na != nb: return False, f"numero diferente ({' '.join(na)} / {' '.join(nb)})", d
