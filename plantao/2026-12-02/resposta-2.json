@@ -1,0 +1,825 @@
+{
+ "shorts": [
+  {
+   "id": "01-fim-escala-6x1",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro"
+    ],
+    "trechos": [
+     "O fim da escala 6x1, que entrará em vigor em 16 de dezembro",
+     "Dois dias de descanso remunerado por semana, de preferência com um deles aos domingos",
+     "Jornada máxima de 42 horas semanais",
+     "Garantia de manutenção do salário, apesar da redução da carga horária",
+     "As horas trabalhadas além das 42 horas passarão a ser consideradas extras e deverão ser pagas com adicional de, no mínimo, 50%",
+     "Daqui a um ano, a jornada máxima sofrerá nova redução e passará para 40 horas semanais"
+    ]
+   },
+   "titulo_yt": "Fim da escala 6x1 vale dia 16: o que muda no seu salário? 🚨 #shorts",
+   "titulo_curto": "Fim da escala 6x1: o que muda no seu salário?",
+   "descricao_yt": "O fim da escala 6x1 entra em vigor em 16 de dezembro. O que muda no seu bolso e na sua folga, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 01/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #escala6x1 #trabalho #shorts",
+   "legenda": "O fim da escala 6x1 entra em vigor em 16 de dezembro. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (01/12/2026).\n\n#plantaodotiao #escala6x1 #trabalho #salario #seubolso",
+   "legenda_curta": "O fim da escala 6x1 entra em vigor em 16 de dezembro. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "escala 6x1",
+    "fim da escala 6x1",
+    "jornada de trabalho",
+    "salário",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O fim da escala seis por um começa a valer dia dezesseis de dezembro. Seu salário vai mudar?",
+     "tela": "O fim da escala 6x1 começa a valer dia 16 de dezembro. Seu salário vai mudar?"
+    },
+    {
+     "fala": "Calma, que o salário está garantido. A lei manda manter o salário, mesmo com a carga horária menor.",
+     "tela": "Calma, que o salário está garantido. A lei manda manter o salário, mesmo com a carga horária menor."
+    },
+    {
+     "fala": "Agora são dois dias de descanso remunerado por semana, de preferência com um deles no domingo.",
+     "tela": "Agora são 2 dias de descanso remunerado por semana, de preferência com um deles no domingo."
+    },
+    {
+     "fala": "A jornada máxima passa a ser de quarenta e duas horas por semana. E daqui a um ano cai para quarenta horas.",
+     "tela": "A jornada máxima passa a ser de 42 horas por semana. E daqui a um ano cai para 40 horas."
+    },
+    {
+     "fala": "Passou das quarenta e duas horas, é hora extra. E tem de ser paga com adicional de, no mínimo, cinquenta por cento.",
+     "tela": "Passou das 42 horas, é hora extra. E tem de ser paga com adicional de, no mínimo, 50%."
+    },
+    {
+     "fala": "Quem tem empregado, até doméstico, precisa atualizar os dados no eSocial até quinze de janeiro.",
+     "tela": "Quem tem empregado, até doméstico, precisa atualizar os dados no eSocial até 15 de janeiro."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que muda para o doméstico, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que muda para o doméstico, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Fim da *escala 6x1* vale dia 16",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 10,
+     "tipo": "numero",
+     "ate": 16,
+     "antes": "dia ",
+     "depois": " de dezembro",
+     "rotulo": "quando o fim da escala 6x1 entra em vigor",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "Seu *SALÁRIO* vai mudar?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 1,
+     "tipo": "lista",
+     "titulo": "O QUE A LEI GARANTE",
+     "itens": [
+      {
+       "t": "Salário mantido",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Carga horária menor",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 2,
+     "tipo": "cards",
+     "titulo": "O que você ganha",
+     "cards": [
+      {
+       "emoji": "🛌",
+       "t": "Descanso",
+       "valor": "2 dias",
+       "ok": true,
+       "linha": 2,
+       "palavra": 2
+      },
+      {
+       "emoji": "💵",
+       "t": "Folga paga",
+       "valor": "remunerada",
+       "ok": true,
+       "linha": 2,
+       "palavra": 5
+      },
+      {
+       "emoji": "☀️",
+       "t": "Domingo",
+       "valor": "de preferência",
+       "linha": 2,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "compara",
+     "titulo": "Jornada máxima por semana",
+     "de": "42 h",
+     "para": "40 h",
+     "rotuloDe": "agora",
+     "rotuloPara": "daqui a um ano",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Jornada máxima por semana",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "agora",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "em um ano",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Menos horas, mesmo salário!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 50,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "adicional mínimo da hora extra",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 5,
+     "palavra": 8,
+     "tipo": "manchete",
+     "texto": "Atualizar no *eSocial* até 15 de janeiro",
+     "emoji": "📋"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "E o doméstico? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 22,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-dolar-bolsa-petroleo",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas"
+    ],
+    "trechos": [
+     "O dólar voltou a subir nesta terça-feira (1º) e encerrou o dia acima de R$ 5,58",
+     "a bolsa brasileira recuou mais de 2% em um movimento de realização de lucros",
+     "Os preços do petróleo avançaram cerca de 5% em meio à escalada das tensões no Oriente Médio",
+     "Dólar à vista: R$ 5,586 (+0,29%); Ibovespa: 174.631,18 pontos (-2,08%); Petróleo tipo Brent: US$ 94,79 (+4,81%)"
+    ]
+   },
+   "titulo_yt": "Dólar sobe, bolsa cai 2% e petróleo dispara: e o seu bolso? 💵 #shorts",
+   "titulo_curto": "Dólar sobe, bolsa cai e petróleo dispara",
+   "descricao_yt": "O dólar voltou a subir, a bolsa caiu mais de 2% e o petróleo avançou cerca de 5%. O que isso pode mexer no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 01/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #dolar #petroleo #shorts",
+   "legenda": "O dólar voltou a subir, a bolsa caiu mais de 2% e o petróleo avançou cerca de 5%. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (01/12/2026).\n\n#plantaodotiao #dolar #petroleo #bolsa #seubolso",
+   "legenda_curta": "Dólar sobe, bolsa cai mais de 2% e petróleo avança cerca de 5%. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar",
+    "ibovespa",
+    "petróleo",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar voltou a subir, a bolsa caiu mais de dois por cento e o petróleo disparou. O que isso tem a ver com você?",
+     "tela": "O dólar voltou a subir, a bolsa caiu mais de 2% e o petróleo disparou. O que isso tem a ver com você?"
+    },
+    {
+     "fala": "O dólar fechou a cinco reais e cinquenta e oito. Parou a sequência de quedas.",
+     "tela": "O dólar fechou a R$ 5,58. Parou a sequência de quedas."
+    },
+    {
+     "fala": "A bolsa caiu dois vírgula zero oito por cento. É gente vendendo para pegar o lucro da alta da semana passada.",
+     "tela": "A bolsa caiu 2,08%. É gente vendendo para pegar o lucro da alta da semana passada."
+    },
+    {
+     "fala": "O petróleo subiu cerca de cinco por cento, com a tensão no Oriente Médio. O barril tipo Brent foi a noventa e quatro dólares.",
+     "tela": "O petróleo subiu cerca de 5%, com a tensão no Oriente Médio. O barril tipo Brent foi a US$ 94."
+    },
+    {
+     "fala": "Agora presta atenção: quando o petróleo sobe no mundo, o que costuma acontecer com o combustível que você compra?",
+     "tela": "Agora presta atenção: quando o petróleo sobe no mundo, o que costuma acontecer com o combustível que você compra?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como foi o primeiro discurso do futuro ministro da Fazenda, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como foi o primeiro discurso do futuro ministro da Fazenda, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Dólar sobe*, bolsa cai e petróleo dispara",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 2,
+     "antes": "- mais de ",
+     "depois": "%",
+     "rotulo": "queda da bolsa brasileira",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "O que isso muda no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 5.58,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "dólar no fechamento de terça-feira",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Como o mercado fechou",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Dólar",
+       "valor": "+ 0,29%",
+       "ok": false,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "emoji": "📉",
+       "t": "Bolsa",
+       "valor": "- 2,08%",
+       "ok": false,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "emoji": "🛢️",
+       "t": "Petróleo",
+       "valor": "+ 4,81%",
+       "ok": false,
+       "linha": 3,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 15,
+     "tipo": "grafico",
+     "titulo": "Variação no dia, em %",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "Dólar",
+       "valor": 0.29,
+       "txt": "+ 0,29%"
+      },
+      {
+       "rotulo": "Bolsa",
+       "valor": 2.08,
+       "txt": "- 2,08%"
+      },
+      {
+       "rotulo": "Petróleo",
+       "valor": 4.81,
+       "txt": "+ 4,81%"
+      }
+     ],
+     "destaque": 2,
+     "nota": "O petróleo subiu mais!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 10,
+     "tipo": "lista",
+     "titulo": "SE O PETRÓLEO SOBE...",
+     "itens": [
+      {
+       "t": "Combustível pode subir",
+       "ok": false,
+       "linha": 4,
+       "palavra": 10
+      },
+      {
+       "t": "Transporte pode encarecer",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 13,
+     "tipo": "pergunta",
+     "texto": "O discurso do futuro ministro? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 25,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-querosene-aviacao",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08"
+    ],
+    "trechos": [
+     "O preço do querosene de aviação (QAV) vendido pela Petrobras às distribuidoras está 0,8% mais alto, em média, a partir desta terça-feira (1º)",
+     "O preço médio do litro nas refinarias da companhia passa a ser R$ 6,742",
+     "Em novembro, o valor era R$ 6,690",
+     "Desde março, o preço do combustível subiu 87,7%",
+     "o litro do QAV era vendido pela Petrobras por R$ 3,592, em média",
+     "A explicação está na guerra no Oriente Médio, iniciada em 28 de fevereiro",
+     "Por contrato, o preço do combustível é reajustado sempre no dia 1º de cada mês"
+    ]
+   },
+   "titulo_yt": "Querosene de avião subiu 87,7%: a passagem vai ficar mais cara? ✈️ #shorts",
+   "titulo_curto": "Querosene de avião subiu 87,7%: e a passagem?",
+   "descricao_yt": "O querosene de aviação subiu 87,7% desde março. O que isso pode significar para quem quer viajar, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 01/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #querosene #passagemaerea #shorts",
+   "legenda": "O querosene de aviação subiu 87,7% desde março. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (01/12/2026).\n\n#plantaodotiao #querosene #aviacao #petrobras #seubolso",
+   "legenda_curta": "O querosene de aviação subiu 87,7% desde março. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "querosene de aviação",
+    "petrobras",
+    "passagem aérea",
+    "combustível",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O querosene de avião ficou oitenta e sete vírgula sete por cento mais caro desde março. E hoje teve reajuste de novo!",
+     "tela": "O querosene de avião ficou 87,7% mais caro desde março. E hoje teve reajuste de novo!"
+    },
+    {
+     "fala": "A Petrobras reajustou em zero vírgula oito por cento. O litro passou de seis reais e sessenta e nove para seis reais e setenta e quatro.",
+     "tela": "A Petrobras reajustou em 0,8%. O litro passou de R$ 6,690 para R$ 6,742."
+    },
+    {
+     "fala": "Parece pouco, mas em março o litro custava três reais e cinquenta e nove. Quase dobrou.",
+     "tela": "Parece pouco, mas em março o litro custava R$ 3,592. Quase dobrou."
+    },
+    {
+     "fala": "O motivo é a guerra no Oriente Médio, que começou em vinte e oito de fevereiro e bagunçou o petróleo no mundo todo.",
+     "tela": "O motivo é a guerra no Oriente Médio, que começou em 28 de fevereiro e bagunçou o petróleo no mundo todo."
+    },
+    {
+     "fala": "E o reajuste acontece sempre no dia primeiro de cada mês, por contrato.",
+     "tela": "E o reajuste acontece sempre no dia 1º de cada mês, por contrato."
+    },
+    {
+     "fala": "Agora, presta atenção: quando o combustível do avião quase dobra de preço, quem costuma pagar essa conta no fim?",
+     "tela": "Agora, presta atenção: quando o combustível do avião quase dobra de preço, quem costuma pagar essa conta no fim?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como o preço do querosene mudou desde março, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como o preço do querosene mudou desde março, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Querosene de avião* subiu demais",
+     "emoji": "✈️"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 87.7,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "alta do querosene de aviação desde março",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 19,
+     "tipo": "manchete",
+     "texto": "Hoje teve *reajuste* de novo!",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 0.8,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "reajuste da Petrobras nesta terça-feira",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 1,
+     "palavra": 11,
+     "tipo": "compara",
+     "titulo": "Preço do litro do querosene de aviação",
+     "de": "R$ 6,690",
+     "para": "R$ 6,742",
+     "rotuloDe": "em novembro",
+     "rotuloPara": "a partir de 1º de dezembro",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 5,
+     "tipo": "grafico",
+     "titulo": "Litro do querosene de aviação",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "março",
+       "valor": 3.592,
+       "txt": "R$ 3,592"
+      },
+      {
+       "rotulo": "novembro",
+       "valor": 6.69,
+       "txt": "R$ 6,690"
+      },
+      {
+       "rotulo": "dezembro",
+       "valor": 6.742,
+       "txt": "R$ 6,742"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Quase dobrou!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "manchete",
+     "texto": "A causa: *guerra* no Oriente Médio",
+     "emoji": "🌍"
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "Reajuste todo *dia 1º*, por contrato",
+     "emoji": "📆"
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Quem paga a conta?",
+     "cards": [
+      {
+       "emoji": "🛩️",
+       "t": "Companhias aéreas",
+       "valor": "combustível caro",
+       "ok": false,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "emoji": "🎫",
+       "t": "Você, na passagem?",
+       "valor": "pode vir",
+       "linha": 5,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "O preço desde março? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 23,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "04-cbs-nota-fiscal",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco"
+    ],
+    "trechos": [
+     "a participação de notas fiscais eletrônicas com destaque da CBS passou de 35,7% em maio para 45,14% em novembro",
+     "A poucas semanas do início da cobrança da CBS, previsto para janeiro de 2027, 62,11% dos fornecedores analisados ainda não tinham aderido ao novo modelo",
+     "O levantamento de novembro analisou 9,89 milhões de notas fiscais eletrônicas emitidas desde janeiro de 2026",
+     "de 35,8% para 37,89%"
+    ]
+   },
+   "titulo_yt": "CBS começa em janeiro e 62% das empresas não estão prontas 🧾 #shorts",
+   "titulo_curto": "CBS em janeiro: 62% das empresas não estão prontas",
+   "descricao_yt": "A cobrança da CBS está prevista para janeiro de 2027 e 62,11% dos fornecedores ainda não aderiram ao novo modelo. O que isso pode mexer no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da V360, 02/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #cbs #reformatributaria #shorts",
+   "legenda": "A cobrança da CBS está prevista para janeiro de 2027 e 62,11% dos fornecedores ainda não aderiram. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da V360 (02/12/2026).\n\n#plantaodotiao #cbs #reformatributaria #notafiscal #seubolso",
+   "legenda_curta": "A cobrança da CBS está prevista para janeiro de 2027 e 62,11% dos fornecedores ainda não aderiram. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "CBS",
+    "reforma tributária",
+    "nota fiscal",
+    "imposto",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Faltam poucas semanas para a cobrança da CBS, e sessenta e dois por cento das empresas ainda não aderiram. Sua nota fiscal vai mudar?",
+     "tela": "Faltam poucas semanas para a cobrança da CBS, e 62% das empresas ainda não aderiram. Sua nota fiscal vai mudar?"
+    },
+    {
+     "fala": "A CBS é a nova contribuição da reforma tributária. A cobrança está prevista para janeiro de dois mil e vinte e sete.",
+     "tela": "A CBS é a nova contribuição da reforma tributária. A cobrança está prevista para janeiro de 2027."
+    },
+    {
+     "fala": "Um levantamento olhou nove vírgula oito nove milhões de notas fiscais eletrônicas emitidas desde janeiro deste ano.",
+     "tela": "Um levantamento olhou 9,89 milhões de notas fiscais eletrônicas emitidas desde janeiro deste ano."
+    },
+    {
+     "fala": "As notas com a CBS destacada subiram de trinta e cinco vírgula sete por cento, em maio, para quarenta e cinco vírgula um quatro por cento, em novembro.",
+     "tela": "As notas com a CBS destacada subiram de 35,7%, em maio, para 45,14%, em novembro."
+    },
+    {
+     "fala": "Mas as empresas que emitiram ao menos uma nota assim subiram pouco: de trinta e cinco vírgula oito para trinta e sete vírgula oito nove por cento.",
+     "tela": "Mas as empresas que emitiram ao menos uma nota assim subiram pouco: de 35,8% para 37,89%."
+    },
+    {
+     "fala": "Ou seja, a maioria ainda não se adaptou. Quando o imposto muda e a empresa não está pronta, quem sofre com a confusão?",
+     "tela": "Ou seja, a maioria ainda não se adaptou. Quando o imposto muda e a empresa não está pronta, quem sofre com a confusão?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que é a CBS, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que é a CBS, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*CBS* começa em janeiro",
+     "emoji": "🧾"
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "numero",
+     "ate": 62,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "dos fornecedores ainda não aderiram à CBS",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 21,
+     "tipo": "manchete",
+     "texto": "Sua *nota fiscal* vai mudar?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Reforma tributária",
+     "cards": [
+      {
+       "emoji": "🧾",
+       "t": "CBS",
+       "valor": "nova cobrança",
+       "linha": 1,
+       "palavra": 1
+      },
+      {
+       "emoji": "📆",
+       "t": "Início",
+       "valor": "jan. de 2027",
+       "linha": 1,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 9.89,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de notas fiscais analisadas desde janeiro",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "compara",
+     "titulo": "Notas fiscais com a CBS destacada",
+     "de": "35,7%",
+     "para": "45,14%",
+     "rotuloDe": "em maio",
+     "rotuloPara": "em novembro",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "grafico",
+     "titulo": "Empresas com pelo menos 1 nota com CBS",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "maio",
+       "valor": 35.8,
+       "txt": "35,8%"
+      },
+      {
+       "rotulo": "novembro",
+       "valor": 37.89,
+       "txt": "37,89%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Subiu pouco!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 5,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "SITUAÇÃO DOS FORNECEDORES",
+     "itens": [
+      {
+       "t": "62% sem aderir",
+       "ok": false,
+       "linha": 5,
+       "palavra": 3
+      },
+      {
+       "t": "Poucas semanas para a cobrança",
+       "ok": false,
+       "linha": 5,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 6,
+     "tipo": "pergunta",
+     "texto": "O que é a CBS? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 20,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}

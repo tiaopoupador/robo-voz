@@ -1,0 +1,351 @@
+{
+ "data": "2026-12-02",
+ "texto": "plantao-2026-12-02.txt",
+ "tela": [
+  "O fim da escala 6x1 começa a valer dia 16 de dezembro. Seu salário vai mudar?",
+  "Calma, que o salário está garantido. A lei manda manter o salário, mesmo com a carga horária menor.",
+  "Agora são 2 dias de descanso remunerado por semana, de preferência com um deles no domingo.",
+  "A jornada máxima passa a ser de 42 horas por semana. E daqui a um ano cai para 40 horas.",
+  "Passou das 42 horas, é hora extra. E tem de ser paga com adicional de, no mínimo, 50%.",
+  "Quem tem empregado, até doméstico, precisa atualizar os dados no eSocial até 15 de janeiro.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber o que muda para o doméstico, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O dólar voltou a subir, a bolsa caiu mais de 2% e o petróleo disparou. O que isso tem a ver com você?",
+  "O dólar fechou a R$ 5,58. Parou a sequência de quedas.",
+  "A bolsa caiu 2,08%. É gente vendendo para pegar o lucro da alta da semana passada.",
+  "O petróleo subiu cerca de 5%, com a tensão no Oriente Médio. O barril tipo Brent foi a US$ 94.",
+  "Agora presta atenção: quando o petróleo sobe no mundo, o que costuma acontecer com o combustível que você compra?",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber como foi o primeiro discurso do futuro ministro da Fazenda, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-02/fontes.md",
+ "shorts": [
+  {
+   "id": "01-fim-escala-6x1",
+   "titulo": "Fim da escala 6x1 vale dia 16: o que muda no seu salário? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Fim da *escala 6x1* vale dia 16",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 10,
+     "tipo": "numero",
+     "ate": 16,
+     "antes": "dia ",
+     "depois": " de dezembro",
+     "rotulo": "quando o fim da escala 6x1 entra em vigor",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "Seu *SALÁRIO* vai mudar?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 1,
+     "tipo": "lista",
+     "titulo": "O QUE A LEI GARANTE",
+     "itens": [
+      {
+       "t": "Salário mantido",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Carga horária menor",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 2,
+     "tipo": "cards",
+     "titulo": "O que você ganha",
+     "cards": [
+      {
+       "emoji": "🛌",
+       "t": "Descanso",
+       "valor": "2 dias",
+       "ok": true,
+       "linha": 2,
+       "palavra": 2
+      },
+      {
+       "emoji": "💵",
+       "t": "Folga paga",
+       "valor": "remunerada",
+       "ok": true,
+       "linha": 2,
+       "palavra": 5
+      },
+      {
+       "emoji": "☀️",
+       "t": "Domingo",
+       "valor": "de preferência",
+       "linha": 2,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "compara",
+     "titulo": "Jornada máxima por semana",
+     "de": "42 h",
+     "para": "40 h",
+     "rotuloDe": "agora",
+     "rotuloPara": "daqui a um ano",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Jornada máxima por semana",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "agora",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "em um ano",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Menos horas, mesmo salário!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 50,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "adicional mínimo da hora extra",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 5,
+     "palavra": 8,
+     "tipo": "manchete",
+     "texto": "Atualizar no *eSocial* até 15 de janeiro",
+     "emoji": "📋"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "E o doméstico? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 22,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-dolar-bolsa-petroleo",
+   "titulo": "Dólar sobe, bolsa cai 2% e petróleo dispara: e o seu bolso? 💵 #shorts",
+   "linhas": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Dólar sobe*, bolsa cai e petróleo dispara",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 2,
+     "antes": "- mais de ",
+     "depois": "%",
+     "rotulo": "queda da bolsa brasileira",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "O que isso muda no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 5.58,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "dólar no fechamento de terça-feira",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Como o mercado fechou",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Dólar",
+       "valor": "+ 0,29%",
+       "ok": false,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "emoji": "📉",
+       "t": "Bolsa",
+       "valor": "- 2,08%",
+       "ok": false,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "emoji": "🛢️",
+       "t": "Petróleo",
+       "valor": "+ 4,81%",
+       "ok": false,
+       "linha": 3,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 15,
+     "tipo": "grafico",
+     "titulo": "Variação no dia, em %",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "Dólar",
+       "valor": 0.29,
+       "txt": "+ 0,29%"
+      },
+      {
+       "rotulo": "Bolsa",
+       "valor": 2.08,
+       "txt": "- 2,08%"
+      },
+      {
+       "rotulo": "Petróleo",
+       "valor": 4.81,
+       "txt": "+ 4,81%"
+      }
+     ],
+     "destaque": 2,
+     "nota": "O petróleo subiu mais!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 10,
+     "tipo": "lista",
+     "titulo": "SE O PETRÓLEO SOBE...",
+     "itens": [
+      {
+       "t": "Combustível pode subir",
+       "ok": false,
+       "linha": 4,
+       "palavra": 10
+      },
+      {
+       "t": "Transporte pode encarecer",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 13,
+     "tipo": "pergunta",
+     "texto": "O discurso do futuro ministro? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 25,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
