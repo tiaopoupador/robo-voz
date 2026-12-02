@@ -69,8 +69,8 @@ CAPA_TEXTO = "DESCONTO DE FARMÁCIA É ISCA"
 # plano, clientes a esquerda, atendente esperta no caixa a direita, fundo azul de planta tecnica, titulo grande no alto, setas).
 CAPA_LETRAS = {"A": ("DESCONTO DE FARMÁCIA É ISCA", "ISCA", "vermelho"), "B": ("SEU CPF TEM PREÇO", "PREÇO", "amarelo"),
                "C": ("O REMÉDIO É O DE MENOS", "DE MENOS", "vermelho"), "D": ("ELES SABEM O SEU REMÉDIO", "SABEM", "amarelo")}
-PUBLICA = "2026-11-30 18:00"
-PUBLICA_TXT = "segunda, 30/11, às 18h (Brasília, 21h em Lisboa)"
+PUBLICA = "2026-12-02 15:00"  # 02/12: o 07 refeito sobe como video novo (Ed), o antigo fica privado
+PUBLICA_TXT = "quarta, 02/12, às 15h (Brasília, 18h em Lisboa)"
 PRAZO = "sábado, 28/11, até as 20h (o vídeo vai ao ar domingo às 17h)"
 PRAZO_ISO = "2026-11-28T20:00:00-03:00"
 CAPA = (_C, "Same composition as a classic 'how businesses make money' thumbnail. Bright BLUE blueprint background with thin white technical lines. "
