@@ -1,0 +1,30 @@
+[
+ {
+  "id": "plantao-01-fim-escala-6x1",
+  "quando": "2026-12-02T08:01:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/oaS3_0a4x5c",
+   "instagram-story": "agendado 08:05",
+   "facebook-story": "agendado 08:08",
+   "instagram": "agendado 08:03",
+   "facebook": "agendado 08:06",
+   "zernio-tiktok": "agendado 08:10",
+   "pinterest": "agendado 08:14",
+   "bluesky": "agendado 08:18"
+  }
+ },
+ {
+  "id": "plantao-02-dolar-bolsa-petroleo",
+  "quando": "2026-12-02T12:00:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/ZDG5a4VYvc4",
+   "instagram-story": "agendado 12:04",
+   "facebook-story": "agendado 12:07",
+   "instagram": "agendado 12:02",
+   "facebook": "agendado 12:05",
+   "zernio-tiktok": "agendado 12:09",
+   "pinterest": "agendado 12:13",
+   "bluesky": "agendado 12:17"
+  }
+ }
+]
