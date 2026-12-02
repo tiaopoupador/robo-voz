@@ -44,6 +44,9 @@ def falado(texto):
             (r"\s*(\.\.\.|…)\s*(?=[a-zà-ú])", ", "), (r"\s*(\.\.\.|…)", "."),
             # Ed, 01/12/2026 (no 07): «diz spôiler e é spóiler»; «fala côpinho e o correto é cópinho»
             (r"\b([Ss])poiler\b", r"\1póiler"), (r"\b([Cc])opinho(s?)\b", r"\1ópinho\2"),
+            # Ed, 02/12/2026 (no 08): apêrto, ródinha, vêrem, aceléram, sózinha
+            (r"\b([Aa])perto(s?)\b", r"\1pêrto\2"), (r"\b([Rr])odinha(s?)\b", r"\1ódinha\2"), (r"\b([Vv])erem\b", r"\1êrem"),
+            (r"\b([Aa])celeram\b", r"\1celéram"), (r"\b([Ss])ozinh([oa]s?)\b", r"\1ózinh\2"),
             (r"\b([Mm])oro\b", r"\1óro"), (r"\b([Mm])ostro\b", r"\1óstro"), (r"\b([Nn])ível\b", r"\1ívio"), (r"\bsufoco\b", "sufôco")]
     for a, b in FALA: texto = re.sub(a, b, texto)
     return texto
