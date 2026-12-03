@@ -78,7 +78,7 @@ elif ACAO == "traduzir":
                     if m and 1 <= int(m.group(1)) <= n and int(m.group(1)) not in por: por[int(m.group(1))] = m.group(2).strip()
                 if len(por) == n: return _R, {"titulo": "", "descricao": "", "linhas": [por[i] for i in range(1, n + 1)]}
             else:
-                t = re.search(r"TITULO:\s*(.+)", r); d = re.search(r"DESCRICAO:\s*\n(.*?)(?:\nFIM\b|$)", r, re.S)
+                t = re.search(r"TITULO:\s*(.+)", r); d = re.search(r"(?:DESCRI[CÇ][AÃ]O|DESCRIPCI[OÓ]N|DESCRIPTION):\s*\n(.*?)(?:\n(?:FIM|FIN|END)\b|$)", r, re.S)  # 02/12: o gratis traduz o marcador
                 orig_t = re.search(r"TÍTULO:\n(.+)", msg)
                 if t and d and (not orig_t or len(t.group(1).strip()) >= 0.6 * len(orig_t.group(1))):  # titulo cortado = de novo
                     return _R, {"titulo": t.group(1).strip(), "descricao": d.group(1).strip(), "linhas": []}
