@@ -33,7 +33,7 @@ def views(ids, tok):
     return out
 
 # 1. os vídeos longos que o grupo ainda não recebeu (do mais novo para o mais velho)
-if os.path.isdir(f"{P}/capas"):   # no PC: refaz a lista a partir do que foi publicado
+if glob.glob(f"{P}/capas/video-*/publicado.json"):   # no PC: refaz a lista a partir do que foi publicado
     from fabrica import divulgar
     lista = []
     for f in sorted(glob.glob(f"{P}/capas/video-*/publicado.json"), reverse=True):
@@ -69,7 +69,7 @@ for d in range(7):
     if (quer_longo and li < len(longos)) or ni >= len(noticias):
         if li < len(longos): ordem.append(longos[li]); li += 1
     elif ni < len(noticias): ordem.append(noticias[ni]); ni += 1
-if not ordem: sys.exit("nada novo para o grupo esta semana")
+if not ordem: print("nada novo para o grupo esta semana"); sys.exit(0)
 passos, md = [], []
 for k, x in enumerate(ordem):
     dia = INI + dt.timedelta(days=k)
@@ -86,7 +86,7 @@ for k, x in enumerate(ordem):
                    "links": [{"rotulo": "👥 Abrir o nosso grupo", "url": GRUPO}]})
     md += [f"## {quando} · {x['nome']} ({vis.get(x['id'], 0)} views)", post + fecho, ""]
 print("\n".join(md))
-if ENSAIO: sys.exit("(ensaio: nada enviado)")
+if ENSAIO: print("(ensaio: nada enviado)"); sys.exit(0)
 from fabrica import team
 r = team.mandar({"chave_unica": f"tiao-grupo-{INI.isoformat()}", "tipo": "grupo-da-semana", "projeto": "Tião Poupador",
                  "titulo": f"Grupo do Facebook: 7 posts de {INI:%d/%m} a {INI + dt.timedelta(days=6):%d/%m} (agendar de uma vez)",
