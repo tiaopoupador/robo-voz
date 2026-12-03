@@ -86,7 +86,8 @@ Aponte cada lugar onde a história falha:
 12. BÍBLIA (o dono do canal, 27/11/2026: «o tiao foi zuado pelo marcos e pela sandra do carro q ele tem... vc entende que do jeito
    que estamos indo nao vamos conseguir manter consistencia?»; sempre GRAVE): a BÍBLIA DO TIÃO vem no fim deste pedido. Aponte todo
    fato que a contradiz (salário, carro, casa, família, quem deve o quê a quem, o que cada um já fez).
-13. EPISÓDIO ANTERIOR (o dono do canal, 27/11/2026; grave): a fala [0] começa com "No episódio anterior" e resume o anterior em
+13. EPISÓDIO ANTERIOR (o dono do canal, 27/11/2026, mudado a 03/12; grave): o vídeo ABRE pelo gancho; numa das 2 falas logo depois do
+   "Vamos começar?" vem "No episódio anterior", que resume o anterior em
    poucas frases, com o que importa para entender ESTE vídeo. Toda menção ao anterior no meio do vídeo (uma linha, um bilhete, uma
    dívida) diz O QUÊ, para quem chegou agora («a linha do extrato que deixou a Valéria» sem explicar = grave).
 14. PROFUNDIDADE (o dono do canal, 27/11/2026: «mais ensinamentos, mais leis, (...) relatos de livros, (...) um estudo de»): aponte o

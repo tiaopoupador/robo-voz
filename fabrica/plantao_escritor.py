@@ -102,8 +102,23 @@ def textos_da_tela(x):
     if isinstance(x, bool): return []
     if isinstance(x, (int, float)): return [f"{x:,.2f}".rstrip("0").rstrip(".").replace(",", "X").replace(".", ",").replace("X", ".")]
     return [str(x)]
+# 03/12/2026 (Ed: «o que podemos fazer pra que ele mostre isso ainda mais?» / «pode»): o título começa pelo que o povo DIGITA no
+# YouTube (autocompletar, grátis). Os Shorts que mais deram views (dólar, Pluxee, 13º do INSS) começavam pelo termo buscado.
+# Só na 1.ª volta: na 2.ª, um título fraco não tira o Short do dia.
+from fabrica.regras_titulo import busca_youtube
+VOLTA = 1
+HISTORIA = re.compile(r"^(ela|ele|eles|elas|você|voce|seu|sua|o|a|os|as|um|uma|quem|por|como|esse|essa|isso|meu|minha|eu|nós|todo|toda)\b", re.I)
+def termo_buscado(t):
+    """None se o título começa por um ASSUNTO (dólar, Pluxee, 13º do INSS); senão, o que o povo busca sobre o tema, para sugerir"""
+    t = t.replace("#shorts", "").strip()
+    if not HISTORIA.match(t): return None
+    pal = [w for w in re.findall(r"[0-9A-Za-zÀ-ÿº%$]+", t) if len(w) > 3 and not HISTORIA.match(w)][:2]
+    return busca_youtube(" ".join(pal).lower())[:6] if pal else []
+
 def conferir(sh):
     erros = []; falas = sh.get("falas", [])
+    if VOLTA == 1 and (sug := termo_buscado(sh.get("titulo_yt", ""))) is not None:
+        erros.append(f"o começo do título ninguém busca no YouTube; comece o titulo_yt por um termo que o povo digita, como: {sug}")
     base = " ".join(fontes.get(u, {}).get("texto", "") + " " + fontes.get(u, {}).get("titulo", "") for u in sh.get("fonte", {}).get("urls", []))
     if not base.strip(): erros.append("a fonte não é nenhuma das URLs da Agência Brasil que mandei")
     pal = sum(len(f["fala"].split()) for f in falas)
@@ -152,6 +167,7 @@ if ruins and RECONFERIR and os.path.exists(f"{P}/plantao/{DIA}/resposta-2.json")
         else: bons.append((sh, []))
     ruins = []
 if ruins:   # uma volta só, com os erros
+    VOLTA = 2
     print("  voltando ao Claude:", {s.get("id"): e for s, e in ruins})
     fix, g2 = pedir(msg + "\n\nVocê já escreveu estes Shorts, mas o conferidor achou erros. Devolva SÓ estes, corrigidos, no mesmo formato {\"shorts\":[...]}:\n"
                     + json.dumps([{"short": s, "erros": e} for s, e in ruins], ensure_ascii=False))

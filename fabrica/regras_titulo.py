@@ -56,6 +56,11 @@ def revisar(cli, itens, voltas=3):
 def busca_youtube(q):
     """20/11/2026: o que o povo digita no YouTube a partir de q (autocompletar, gratis, sem chave). O 1o da lista e o termo mais buscado."""
     import urllib.parse, urllib.request
-    u = "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=pt-BR&q=" + urllib.parse.quote(q)
-    try: return json.loads(urllib.request.urlopen(u, timeout=20).read().decode("latin-1"))[1]
+    # 03/12: gl=BR (sem ele vinham buscas de Portugal) e utf-8 (o latin-1 estragava os acentos: «dÃ³lar»)
+    u = "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=pt-BR&gl=BR&q=" + urllib.parse.quote(q)
+    try: raw = urllib.request.urlopen(u, timeout=20).read()
     except Exception: return []
+    try: return json.loads(raw.decode("utf-8"))[1]
+    except Exception:
+        try: return json.loads(raw.decode("latin-1"))[1]
+        except Exception: return []

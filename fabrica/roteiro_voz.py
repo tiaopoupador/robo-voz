@@ -49,8 +49,16 @@ for i, f in enumerate(falas):
     if re.match(r'^["“«]', f): avisos.append(f"fala {i}: comeca com a frase de um personagem sem dizer quem fala (ex.: «A Valéria levantou os olhos: ...»)")
     if len(f) > 650: avisos.append(f"fala {i}: {len(f)} letras, passa de uns 40 s: partir em duas")
 # 27/11 (Ed: «Quero que daqui pra frente todo video inicie tipo: E no episódio anterior... ai fala de um resumo»)
-if int(NN) >= 6 and not re.match(r"(E )?no episódio anterior", falas[0], re.I):
+# 03/12 (Ed: «o que podemos fazer pra que ele mostre isso ainda mais?» / «pode»): do 10 em diante o vídeo ABRE pelo gancho
+# (quem chega pela 1.ª vez não cai no meio de uma história que não viu) e o «No episódio anterior» vem logo depois do «Vamos começar?».
+_ep = lambda f: re.match(r"(E )?no episódio anterior", f, re.I)
+if 6 <= int(NN) < 10 and not _ep(falas[0]):
     raise SystemExit("ERRO: a fala 0 tem de comecar com «No episódio anterior» e resumir o video anterior (Ed, 27/11)")
+if int(NN) >= 10:
+    if _ep(falas[0]): raise SystemExit("ERRO: do 10 em diante a fala 0 é o GANCHO; o «No episódio anterior» vai logo depois do «Vamos começar?» (Ed, 03/12)")
+    _vc = next((i for i, f in enumerate(falas) if re.search(r"vamos começar\?", f, re.I)), None)
+    if _vc is None or not any(_ep(f) for f in falas[_vc + 1:_vc + 3]):
+        raise SystemExit("ERRO: falta o «No episódio anterior» numa das 2 falas logo depois do «Vamos começar?» (Ed, 03/12)")
 for a in avisos: print("AVISO", a)
 if not avisos: print("fala de gente: nenhum aviso")
 
