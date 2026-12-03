@@ -1,0 +1,39 @@
+name: grupo do Facebook, pacote da semana (Apexi Team)
+# 03/12/2026 (Ed: «no team e em compartilhar em grupos»): toda quinta 12:07 UTC = 9h07 de Brasília, 7 posts para o grupo
+# «Finanças do Dia a Dia: Dicas Para Economizar Dinheiro» (sexta a quinta, 19h), cada um com o texto para os grupos dos outros.
+# Grátis: sem IA (o texto sai do roteiro e da legenda já aprovados). A Meta não deixa robô postar em grupo: o Ed agenda no grupo.
+on:
+  schedule:
+    - cron: '7 12 * * 4'
+  workflow_dispatch:
+    inputs:
+      ensaio:
+        description: "ensaio (mostra, nao manda)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+jobs:
+  grupo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: montar e mandar ao Team
+        env:
+          YT_ID: ${{ secrets.YT_ID }}
+          YT_SEGREDO: ${{ secrets.YT_SEGREDO }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+          APEXI_TEAM_CHAVE: ${{ secrets.APEXI_TEAM_CHAVE }}
+        run: |
+          A=""; [ "${{ inputs.ensaio }}" = "true" ] && A="--ensaio"
+          python fabrica/grupo_semana.py $A
+      - name: guardar o que ja foi para o grupo
+        if: ${{ inputs.ensaio != true }}
+        run: |
+          git config user.name "robo-tiao"; git config user.email "robo@users.noreply.github.com"
+          git add redes/grupo-facebook/ja-postados.json
+          git diff --cached --quiet || (git commit -m "grupo: posts da semana enviados ao Team" && git pull --rebase && git push)

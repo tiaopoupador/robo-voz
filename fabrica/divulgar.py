@@ -42,8 +42,9 @@ def textos(NN):
             f"══ 1) GRUPO DO FACEBOOK (copie daqui até o fim do bloco) ══\n\n{face}\n\n"
             f"══ 2) WHATSAPP (mais curto) ══\n\n{zap}\n")
 
-for NN in sys.argv[1:]:
-    out = f"{P}/capas/video-{NN}/DIVULGAR.txt"
-    open(out, "w", encoding="utf-8").write(textos(NN))
-    from fabrica import drive
-    print(f"{NN}: {drive.guardar(NN, out)}")
+if __name__ == "__main__":
+  for NN in sys.argv[1:]:
+      out = f"{P}/capas/video-{NN}/DIVULGAR.txt"
+      open(out, "w", encoding="utf-8").write(textos(NN))
+      from fabrica import drive
+      print(f"{NN}: {drive.guardar(NN, out)}")

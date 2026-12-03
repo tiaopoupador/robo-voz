@@ -88,6 +88,7 @@ if publicado:
     try:
         r = subprocess.run([sys.executable, f"{P}/fabrica/divulgar.py", NN], capture_output=True, text=True, encoding="utf-8", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
         lk = r.stdout.strip().split(": ", 1)[-1]
+        subprocess.run([sys.executable, f"{P}/fabrica/grupo_semana.py", "--so-longos"], capture_output=True, env={**os.environ, "PYTHONIOENCODING": "utf-8"})  # o grupo do Facebook já conhece o vídeo novo
         if lk.startswith("http"): txt.append(f"\n## 📣 Texto para os grupos (Facebook e WhatsApp)\n{lk}\nCole nas primeiras horas depois que o vídeo for ao ar.")
     except Exception as e: print("divulgar falhou:", e)
 correio.enviar(f"Tião Poupador · vídeo {NN}: " + ("agendado ✅" if publicado else ("falta a capa ⚠️" if not capas else "montado")), "\n".join(txt))
