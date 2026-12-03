@@ -4,6 +4,8 @@
 # Plano: pesquisa/PLANO-REELS-DO-GANCHO.md. No cenas.py: REELS_TOPO (a frase isca) e REELS_EMOJI (código do emoji).
 # Uso: python fabrica/reels.py 05 [--sem-drive]
 import importlib, json, os, sys
+if "--mesmo-assim" not in sys.argv:  # Ed, 03/12/2026: «só quero diminuir e excluir esse short do gancho»
+    raise SystemExit("PARADO: o Short do gancho saiu (Ed, 03/12). De cada longo sai só o RESUMO (fabrica/resumo.py).")
 P = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + "/.."); sys.path.insert(0, P)
 from fabrica import vertical
 NN = sys.argv[1]
