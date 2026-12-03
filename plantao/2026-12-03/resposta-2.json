@@ -1,0 +1,812 @@
+{
+ "shorts": [
+  {
+   "id": "01-fgts-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores"
+    ],
+    "trechos": [
+     "A Caixa Econômica Federal divulgou o calendário do saque-aniversário do FGTS 2027.",
+     "O saque-aniversário permite retirar anualmente uma parcela do FGTS, de acordo com o mês de nascimento do trabalhador.",
+     "Em 2027, os pagamentos começam em 4 de janeiro, para os nascidos no primeiro mês do ano, e seguem até fevereiro de 2028.",
+     "O prazo para retirar o dinheiro começa no primeiro dia útil do mês de aniversário e termina no último dia útil do segundo mês seguinte.",
+     "Janeiro: 4/1 a 31/3/2027;",
+     "Julho:  1º/7 a 30/9/2027;"
+    ]
+   },
+   "titulo_yt": "Saque-aniversário FGTS 2027: sua data já saiu, confere! 💰 #shorts",
+   "titulo_curto": "Saque-aniversário FGTS 2027: sua data já saiu",
+   "descricao_yt": "A Caixa divulgou o calendário do saque-aniversário do FGTS 2027. Veja como funciona o prazo, sem enrolação.\n\nIsso vai ajudar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Caixa Econômica Federal, 02/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #fgts #saqueaniversario #shorts",
+   "legenda": "A Caixa divulgou o calendário do saque-aniversário do FGTS 2027. Isso vai ajudar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (02/12/2026).\n\n#plantaodotiao #fgts #saqueaniversario #seubolso",
+   "legenda_curta": "A Caixa divulgou o calendário do saque-aniversário do FGTS 2027. Isso vai ajudar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "fgts",
+    "saque-aniversário",
+    "caixa",
+    "calendário fgts 2027",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Caixa divulgou o calendário do saque-aniversário do FGTS de dois mil e vinte e sete. E a pergunta é: qual é o seu mês para sacar?",
+     "tela": "A Caixa divulgou o calendário do saque-aniversário do FGTS de 2027. E a pergunta é: qual é o seu mês para sacar?"
+    },
+    {
+     "fala": "Funciona assim: todo ano você pode retirar uma parcela do seu FGTS, de acordo com o seu mês de nascimento.",
+     "tela": "Funciona assim: todo ano você pode retirar uma parcela do seu FGTS, de acordo com o seu mês de nascimento."
+    },
+    {
+     "fala": "Os pagamentos começam no dia quatro de janeiro, para quem nasceu em janeiro, e seguem até fevereiro de dois mil e vinte e oito.",
+     "tela": "Os pagamentos começam no dia 4 de janeiro, para quem nasceu em janeiro, e seguem até fevereiro de 2028."
+    },
+    {
+     "fala": "O prazo começa no primeiro dia útil do mês do seu aniversário e termina no último dia útil do segundo mês seguinte.",
+     "tela": "O prazo começa no primeiro dia útil do mês do seu aniversário e termina no último dia útil do segundo mês seguinte."
+    },
+    {
+     "fala": "Quem nasceu em julho, por exemplo, pode sacar de primeiro de julho até trinta de setembro de dois mil e vinte e sete.",
+     "tela": "Quem nasceu em julho, por exemplo, pode sacar de 1º de julho até 30 de setembro de 2027."
+    },
+    {
+     "fala": "Esse dinheiro cai na hora certa pra você? Comenta SIM ou NÃO!",
+     "tela": "Esse dinheiro cai na hora certa pra você? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o calendário dos outros meses, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o calendário dos outros meses, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Saiu o calendário do *FGTS 2027*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Sacar o FGTS em *2027*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Qual é o *SEU MÊS* para sacar?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Como o saque-aniversário funciona",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Uma vez por ano",
+       "valor": "todo ano",
+       "ok": true,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "emoji": "💰",
+       "t": "Uma parcela do saldo",
+       "valor": "só parte",
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "emoji": "🎂",
+       "t": "Mês de nascimento",
+       "valor": "define a data",
+       "linha": 1,
+       "palavra": 16
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 5,
+     "tipo": "compara",
+     "titulo": "Do primeiro ao último pagamento",
+     "de": "4 jan",
+     "para": "fev 2028",
+     "rotuloDe": "nascidos em janeiro",
+     "rotuloPara": "fim do calendário",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O PRAZO PARA SACAR",
+     "itens": [
+      {
+       "t": "Começa: 1º dia útil do mês",
+       "ok": true,
+       "linha": 3,
+       "palavra": 2
+      },
+      {
+       "t": "Termina: último dia útil",
+       "ok": false,
+       "linha": 3,
+       "palavra": 11
+      },
+      {
+       "t": "Dois meses depois do aniversário",
+       "ok": true,
+       "linha": 3,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Prazo de quem nasceu em julho",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "começa",
+       "valor": 1,
+       "txt": "1º jul"
+      },
+      {
+       "rotulo": "acaba",
+       "valor": 3,
+       "txt": "30 set"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Três meses de prazo!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 10,
+     "tipo": "manchete",
+     "texto": "Nasceu em *julho*? Vai até setembro",
+     "emoji": "📆"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Esse dinheiro cai na hora certa pra você?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "Calendário dos outros meses? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-pib-recuo",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda"
+    ],
+    "trechos": [
+     "A economia brasileira recuou 0,4% no terceiro trimestre de 2026 na comparação com o trimestre anterior.",
+     "É a primeira queda na comparação entre trimestres seguidos, desde junho de 2021.",
+     "No acumulado de quatro trimestres, o PIB teve expansão de 2%.",
+     "De acordo com o instituto, o PIB chega a R$ 3,5 trilhões.",
+     "O boletim Focus da última segunda-feira (30), sondagem semanal do Banco Central (BC) com agentes do mercado financeiro, projeta que o PIB terminará 2026 com crescimento de 1,7%.",
+     "manteve em 1,9% a previsão de crescimento do Produto Interno Bruto (PIB) brasileiro em 2026, mas passou a considerar um viés de baixa para a estimativa."
+    ]
+   },
+   "titulo_yt": "A economia do Brasil encolheu: o que isso muda no seu bolso? 📉 #shorts",
+   "titulo_curto": "Economia do Brasil recuou: e o seu bolso?",
+   "descricao_yt": "O PIB brasileiro recuou 0,4% no terceiro trimestre. Sem opinião de partido: só o que os números dizem.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE e do Ministério da Fazenda, 02/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #pib #economia #shorts",
+   "legenda": "A economia brasileira recuou 0,4% no terceiro trimestre. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (02/12/2026).\n\n#plantaodotiao #pib #economia #seubolso",
+   "legenda_curta": "A economia brasileira recuou 0,4% no terceiro trimestre. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "pib",
+    "ibge",
+    "economia brasileira",
+    "recessão",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A economia do Brasil encolheu zero vírgula quatro por cento no terceiro trimestre. E a pergunta é: isso vai pesar no seu bolso?",
+     "tela": "A economia do Brasil encolheu 0,4% no terceiro trimestre. E a pergunta é: isso vai pesar no seu bolso?"
+    },
+    {
+     "fala": "O IBGE mostrou que é a primeira queda entre trimestres seguidos desde junho de dois mil e vinte e um.",
+     "tela": "O IBGE mostrou que é a primeira queda entre trimestres seguidos desde junho de 2021."
+    },
+    {
+     "fala": "Mas olha o outro lado: nos últimos quatro trimestres, o PIB ainda cresceu dois por cento.",
+     "tela": "Mas olha o outro lado: nos últimos quatro trimestres, o PIB ainda cresceu 2%."
+    },
+    {
+     "fala": "O Ministério da Fazenda manteve a previsão de crescimento deste ano em um vírgula nove por cento, mas avisa que o risco é de queda.",
+     "tela": "O Ministério da Fazenda manteve a previsão de crescimento deste ano em 1,9%, mas avisa que o risco é de queda."
+    },
+    {
+     "fala": "Já o Focus, a pesquisa semanal do Banco Central com o mercado, prevê um vírgula sete por cento.",
+     "tela": "Já o Focus, a pesquisa semanal do Banco Central com o mercado, prevê 1,7%."
+    },
+    {
+     "fala": "Quando a economia anda mais devagar, você sente primeiro no quê: emprego, salário ou preço?",
+     "tela": "Quando a economia anda mais devagar, você sente primeiro no quê: emprego, salário ou preço?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como a economia foi em dois mil e vinte e cinco, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como a economia foi em 2025, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A economia do Brasil *encolheu*",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 0.4,
+     "antes": "- ",
+     "depois": "%",
+     "rotulo": "queda do PIB no 3º trimestre de 2026",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 17,
+     "tipo": "manchete",
+     "texto": "Isso vai pesar no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 5,
+     "tipo": "manchete",
+     "texto": "Primeira queda desde *2021*",
+     "emoji": "⚠️"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "PIB do Brasil",
+     "de": "- 0,4%",
+     "para": "+ 2%",
+     "rotuloDe": "3º trimestre de 2026",
+     "rotuloPara": "últimos 4 trimestres",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Previsão de crescimento em 2026",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "Fazenda",
+       "valor": 1.9,
+       "txt": "1,9%"
+      },
+      {
+       "rotulo": "Focus",
+       "valor": 1.7,
+       "txt": "1,7%"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Fazenda vê risco de queda",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "QUEM FALA O QUÊ",
+     "itens": [
+      {
+       "t": "IBGE: queda de 0,4%",
+       "ok": false,
+       "linha": 1,
+       "palavra": 0
+      },
+      {
+       "t": "Fazenda: mantém 1,9%",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Focus: prevê 1,7%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 7,
+     "tipo": "cards",
+     "titulo": "Você sente primeiro no quê?",
+     "cards": [
+      {
+       "emoji": "💼",
+       "t": "Emprego",
+       "valor": "vaga",
+       "linha": 5,
+       "palavra": 11
+      },
+      {
+       "emoji": "💵",
+       "t": "Salário",
+       "valor": "renda",
+       "linha": 5,
+       "palavra": 13
+      },
+      {
+       "emoji": "🛒",
+       "t": "Preço",
+       "valor": "mercado",
+       "linha": 5,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como foi a economia em 2025? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-previdencia-idade-minima",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney"
+    ],
+    "trechos": [
+     "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que os serviços prestados pelo Instituto Nacional do Seguro Social (INSS) devem continuar passando por ajustes para melhoraria da eficiência do sistema.",
+     "Ele lembrou, no entanto, que o presidente Luiz Inácio Lula da Silva já descartou mudanças na idade mínima para aposentadoria.",
+     "voltados principalmente à gestão, redução de filas e melhoria dos serviços prestados à população",
+     "\"Reforma na Previdência Social eu faço todos os dias.\""
+    ]
+   },
+   "titulo_yt": "Aposentadoria aos 67? O que o ministro disse sobre a idade mínima 🚨 #shorts",
+   "titulo_curto": "Idade mínima da aposentadoria vai mudar?",
+   "descricao_yt": "O ministro da Previdência falou sobre a idade mínima para se aposentar. Sem opinião de partido: só o que foi dito.\n\nIsso mexe no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 02/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #aposentadoria #inss #shorts",
+   "legenda": "O ministro da Previdência falou sobre a idade mínima da aposentadoria. Isso mexe no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (02/12/2026).\n\n#plantaodotiao #aposentadoria #inss #seubolso",
+   "legenda_curta": "O ministro da Previdência falou sobre a idade mínima da aposentadoria. Isso mexe no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "aposentadoria",
+    "inss",
+    "idade mínima",
+    "previdência",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O ministro da Previdência falou hoje sobre a idade mínima para se aposentar. E a pergunta é: ela vai mudar?",
+     "tela": "O ministro da Previdência falou hoje sobre a idade mínima para se aposentar. E a pergunta é: ela vai mudar?"
+    },
+    {
+     "fala": "Wolney Queiroz disse que o presidente Lula já descartou mudanças na idade mínima para aposentadoria.",
+     "tela": "Wolney Queiroz disse que o presidente Lula já descartou mudanças na idade mínima para aposentadoria."
+    },
+    {
+     "fala": "Mas ele também avisou que o INSS vai continuar passando por ajustes para melhorar a eficiência do sistema.",
+     "tela": "Mas ele também avisou que o INSS vai continuar passando por ajustes para melhorar a eficiência do sistema."
+    },
+    {
+     "fala": "Esses ajustes são voltados principalmente à gestão, à redução de filas e à melhoria dos serviços para a população.",
+     "tela": "Esses ajustes são voltados principalmente à gestão, à redução de filas e à melhoria dos serviços para a população."
+    },
+    {
+     "fala": "E ele resumiu assim: reforma na Previdência Social, eu faço todos os dias.",
+     "tela": "E ele resumiu assim: reforma na Previdência Social, eu faço todos os dias."
+    },
+    {
+     "fala": "Você acredita que a idade mínima fica como está?",
+     "tela": "Você acredita que a idade mínima fica como está?"
+    },
+    {
+     "fala": "Isso mexe no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que ele disse dos regimes dos servidores, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso mexe no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que ele disse dos regimes dos servidores, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A *idade mínima* da aposentadoria vai mudar?",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 16,
+     "tipo": "manchete",
+     "texto": "O ministro respondeu *hoje*",
+     "emoji": "🎙️"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE FOI DITO SOBRE A IDADE MÍNIMA",
+     "itens": [
+      {
+       "t": "Dito pelo ministro Wolney",
+       "ok": true,
+       "linha": 1,
+       "palavra": 0
+      },
+      {
+       "t": "Lula descartou mudança",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Idade mínima segue igual",
+       "ok": true,
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Idade mínima x INSS",
+     "de": "sem mudança",
+     "para": "com ajustes",
+     "rotuloDe": "idade mínima",
+     "rotuloPara": "serviços do INSS",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Os ajustes do INSS miram",
+     "cards": [
+      {
+       "emoji": "🗂️",
+       "t": "Gestão",
+       "valor": "mais eficiência",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "emoji": "⏳",
+       "t": "Filas",
+       "valor": "reduzir",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🤝",
+       "t": "Serviços",
+       "valor": "melhorar",
+       "ok": true,
+       "linha": 3,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "\"Reforma na Previdência, *eu faço todos os dias*\"",
+     "emoji": "💬"
+    },
+    {
+     "linha": 4,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "O que o ministro garantiu",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "idade mínima",
+       "valor": 0,
+       "txt": "sem mudança"
+      },
+      {
+       "rotulo": "ajustes no INSS",
+       "valor": 3,
+       "txt": "continuam"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Idade mínima fica!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você acredita que a idade mínima fica?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 12,
+     "tipo": "pergunta",
+     "texto": "E os regimes dos servidores? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "04-reforma-tributaria-sem-multa",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita"
+    ],
+    "trechos": [
+     "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027.",
+     "A regulamentação vale até 31 de dezembro do próximo ano",
+     "2027 marca o início da cobrança efetiva da CBS, que substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins)",
+     "que entrarão em vigor em 1º de janeiro, caso não haja adiamentos"
+    ]
+   },
+   "titulo_yt": "Reforma tributária começa em janeiro: o que a Receita decidiu hoje 🧾 #shorts",
+   "titulo_curto": "Reforma tributária: erro de boa-fé não terá multa",
+   "descricao_yt": "A Receita regulamentou o que acontece com erros de boa-fé na reforma tributária de 2027. Sem opinião de partido: só o que foi publicado.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Receita Federal, 02/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #reformatributaria #impostos #shorts",
+   "legenda": "A Receita regulamentou erros de boa-fé na reforma tributária de 2027. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (02/12/2026).\n\n#plantaodotiao #reformatributaria #impostos #seubolso",
+   "legenda_curta": "A Receita regulamentou erros de boa-fé na reforma tributária de 2027. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "reforma tributária",
+    "receita federal",
+    "ibs",
+    "cbs",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Receita Federal decidiu hoje: erro de boa-fé na reforma tributária não vai ter multa em dois mil e vinte e sete. O que isso quer dizer?",
+     "tela": "A Receita Federal decidiu hoje: erro de boa-fé na reforma tributária não vai ter multa em 2027. O que isso quer dizer?"
+    },
+    {
+     "fala": "Em dois mil e vinte e sete começa a cobrança de verdade da CBS, que vai substituir o PIS e a Cofins.",
+     "tela": "Em 2027 começa a cobrança de verdade da CBS, que vai substituir o PIS e a Cofins."
+    },
+    {
+     "fala": "Entra também o IBS, e as duas novidades valem a partir de primeiro de janeiro, se não houver adiamento.",
+     "tela": "Entra também o IBS, e as duas novidades valem a partir de 1º de janeiro, se não houver adiamento."
+    },
+    {
+     "fala": "Para as empresas não serem punidas por dúvida razoável na interpretação das regras, a Receita criou um programa de conformidade.",
+     "tela": "Para as empresas não serem punidas por dúvida razoável na interpretação das regras, a Receita criou um programa de conformidade."
+    },
+    {
+     "fala": "A proteção vale até trinta e um de dezembro do ano que vem.",
+     "tela": "A proteção vale até 31 de dezembro do ano que vem."
+    },
+    {
+     "fala": "Agora pensa: com imposto novo começando, quem você acha que vai sentir primeiro: a empresa ou o consumidor?",
+     "tela": "Agora pensa: com imposto novo começando, quem você acha que vai sentir primeiro: a empresa ou o consumidor?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que muda do PIS e da Cofins, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que muda do PIS e da Cofins, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Erro de boa-fé: *sem multa* em 2027",
+     "emoji": "🧾"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "O que isso quer *dizer*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "O imposto que sai e o que entra",
+     "de": "PIS e Cofins",
+     "para": "CBS",
+     "rotuloDe": "hoje",
+     "rotuloPara": "a partir de 2027",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Os dois impostos novos",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "CBS",
+       "valor": "cobrança real",
+       "linha": 1,
+       "palavra": 7
+      },
+      {
+       "emoji": "🏙️",
+       "t": "IBS",
+       "valor": "também entra",
+       "linha": 2,
+       "palavra": 2
+      },
+      {
+       "emoji": "📆",
+       "t": "1º de janeiro",
+       "valor": "início",
+       "linha": 2,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "A PROTEÇÃO DA RECEITA",
+     "itens": [
+      {
+       "t": "Erro de boa-fé: sem multa",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Dúvida na interpretação das regras",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "t": "Programa de conformidade",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "manchete",
+     "texto": "Proteção vale até *31 de dezembro*",
+     "emoji": "🛡️"
+    },
+    {
+     "linha": 5,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Quem sente primeiro: a empresa ou o consumidor?",
+     "opcoes": [
+      "EMPRESA",
+      "EU"
+     ],
+     "emoji": "🛒"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que muda do PIS e da Cofins? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

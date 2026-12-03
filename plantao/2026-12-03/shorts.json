@@ -1,0 +1,490 @@
+{
+ "data": "2026-12-03",
+ "texto": "plantao-2026-12-03.txt",
+ "tela": [
+  "A Caixa divulgou o calendário do saque-aniversário do FGTS de 2027. E a pergunta é: qual é o seu mês para sacar?",
+  "Funciona assim: todo ano você pode retirar uma parcela do seu FGTS, de acordo com o seu mês de nascimento.",
+  "Os pagamentos começam no dia 4 de janeiro, para quem nasceu em janeiro, e seguem até fevereiro de 2028.",
+  "O prazo começa no primeiro dia útil do mês do seu aniversário e termina no último dia útil do segundo mês seguinte.",
+  "Quem nasceu em julho, por exemplo, pode sacar de 1º de julho até 30 de setembro de 2027.",
+  "Esse dinheiro cai na hora certa pra você? Comenta SIM ou NÃO!",
+  "E se quiser saber o calendário dos outros meses, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O ministro da Previdência falou hoje sobre a idade mínima para se aposentar. E a pergunta é: ela vai mudar?",
+  "Wolney Queiroz disse que o presidente Lula já descartou mudanças na idade mínima para aposentadoria.",
+  "Mas ele também avisou que o INSS vai continuar passando por ajustes para melhorar a eficiência do sistema.",
+  "Esses ajustes são voltados principalmente à gestão, à redução de filas e à melhoria dos serviços para a população.",
+  "E ele resumiu assim: reforma na Previdência Social, eu faço todos os dias.",
+  "Você acredita que a idade mínima fica como está?",
+  "Isso mexe no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que ele disse dos regimes dos servidores, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "A Receita Federal decidiu hoje: erro de boa-fé na reforma tributária não vai ter multa em 2027. O que isso quer dizer?",
+  "Em 2027 começa a cobrança de verdade da CBS, que vai substituir o PIS e a Cofins.",
+  "Entra também o IBS, e as duas novidades valem a partir de 1º de janeiro, se não houver adiamento.",
+  "Para as empresas não serem punidas por dúvida razoável na interpretação das regras, a Receita criou um programa de conformidade.",
+  "A proteção vale até 31 de dezembro do ano que vem.",
+  "Agora pensa: com imposto novo começando, quem você acha que vai sentir primeiro: a empresa ou o consumidor?",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que muda do PIS e da Cofins, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-03/fontes.md",
+ "shorts": [
+  {
+   "id": "01-fgts-2027",
+   "titulo": "Saque-aniversário FGTS 2027: sua data já saiu, confere! 💰 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Saiu o calendário do *FGTS 2027*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Sacar o FGTS em *2027*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Qual é o *SEU MÊS* para sacar?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Como o saque-aniversário funciona",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Uma vez por ano",
+       "valor": "todo ano",
+       "ok": true,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "emoji": "💰",
+       "t": "Uma parcela do saldo",
+       "valor": "só parte",
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "emoji": "🎂",
+       "t": "Mês de nascimento",
+       "valor": "define a data",
+       "linha": 1,
+       "palavra": 16
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 5,
+     "tipo": "compara",
+     "titulo": "Do primeiro ao último pagamento",
+     "de": "4 jan",
+     "para": "fev 2028",
+     "rotuloDe": "nascidos em janeiro",
+     "rotuloPara": "fim do calendário",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O PRAZO PARA SACAR",
+     "itens": [
+      {
+       "t": "Começa: 1º dia útil do mês",
+       "ok": true,
+       "linha": 3,
+       "palavra": 2
+      },
+      {
+       "t": "Termina: último dia útil",
+       "ok": false,
+       "linha": 3,
+       "palavra": 11
+      },
+      {
+       "t": "Dois meses depois do aniversário",
+       "ok": true,
+       "linha": 3,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Prazo de quem nasceu em julho",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "começa",
+       "valor": 1,
+       "txt": "1º jul"
+      },
+      {
+       "rotulo": "acaba",
+       "valor": 3,
+       "txt": "30 set"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Três meses de prazo!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 10,
+     "tipo": "manchete",
+     "texto": "Nasceu em *julho*? Vai até setembro",
+     "emoji": "📆"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Esse dinheiro cai na hora certa pra você?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "Calendário dos outros meses? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-previdencia-idade-minima",
+   "titulo": "Aposentadoria aos 67? O que o ministro disse sobre a idade mínima 🚨 #shorts",
+   "linhas": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A *idade mínima* da aposentadoria vai mudar?",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 16,
+     "tipo": "manchete",
+     "texto": "O ministro respondeu *hoje*",
+     "emoji": "🎙️"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE FOI DITO SOBRE A IDADE MÍNIMA",
+     "itens": [
+      {
+       "t": "Dito pelo ministro Wolney",
+       "ok": true,
+       "linha": 1,
+       "palavra": 0
+      },
+      {
+       "t": "Lula descartou mudança",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Idade mínima segue igual",
+       "ok": true,
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Idade mínima x INSS",
+     "de": "sem mudança",
+     "para": "com ajustes",
+     "rotuloDe": "idade mínima",
+     "rotuloPara": "serviços do INSS",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Os ajustes do INSS miram",
+     "cards": [
+      {
+       "emoji": "🗂️",
+       "t": "Gestão",
+       "valor": "mais eficiência",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "emoji": "⏳",
+       "t": "Filas",
+       "valor": "reduzir",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🤝",
+       "t": "Serviços",
+       "valor": "melhorar",
+       "ok": true,
+       "linha": 3,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "\"Reforma na Previdência, *eu faço todos os dias*\"",
+     "emoji": "💬"
+    },
+    {
+     "linha": 4,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "O que o ministro garantiu",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "idade mínima",
+       "valor": 0,
+       "txt": "sem mudança"
+      },
+      {
+       "rotulo": "ajustes no INSS",
+       "valor": 3,
+       "txt": "continuam"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Idade mínima fica!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você acredita que a idade mínima fica?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 12,
+     "tipo": "pergunta",
+     "texto": "E os regimes dos servidores? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "03-reforma-tributaria-sem-multa",
+   "titulo": "Reforma tributária começa em janeiro: o que a Receita decidiu hoje 🧾 #shorts",
+   "linhas": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Erro de boa-fé: *sem multa* em 2027",
+     "emoji": "🧾"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "O que isso quer *dizer*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "O imposto que sai e o que entra",
+     "de": "PIS e Cofins",
+     "para": "CBS",
+     "rotuloDe": "hoje",
+     "rotuloPara": "a partir de 2027",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Os dois impostos novos",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "CBS",
+       "valor": "cobrança real",
+       "linha": 1,
+       "palavra": 7
+      },
+      {
+       "emoji": "🏙️",
+       "t": "IBS",
+       "valor": "também entra",
+       "linha": 2,
+       "palavra": 2
+      },
+      {
+       "emoji": "📆",
+       "t": "1º de janeiro",
+       "valor": "início",
+       "linha": 2,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "A PROTEÇÃO DA RECEITA",
+     "itens": [
+      {
+       "t": "Erro de boa-fé: sem multa",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Dúvida na interpretação das regras",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "t": "Programa de conformidade",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "manchete",
+     "texto": "Proteção vale até *31 de dezembro*",
+     "emoji": "🛡️"
+    },
+    {
+     "linha": 5,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Quem sente primeiro: a empresa ou o consumidor?",
+     "opcoes": [
+      "EMPRESA",
+      "EU"
+     ],
+     "emoji": "🛒"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que muda do PIS e da Cofins? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
