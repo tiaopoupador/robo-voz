@@ -83,5 +83,12 @@ try:  # o resultado vira recado na tarefa do Apexi Team; com o video agendado, a
     rec += f"Suas imagens que entraram: {len(mont.get('do_ed', []))}. Faltaram (entrou a do robô): {len(mont.get('plano_b', []))}."
     print("Team:", team.recado(NN, rec, fechar=bool(publicado)))
 except Exception as e: print("Team: recado falhou:", e)
+# 03/12 (Ed: «pode»): o texto para os grupos do Facebook e do WhatsApp sai junto, para colar nas primeiras horas
+if publicado:
+    try:
+        r = subprocess.run([sys.executable, f"{P}/fabrica/divulgar.py", NN], capture_output=True, text=True, encoding="utf-8", env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+        lk = r.stdout.strip().split(": ", 1)[-1]
+        if lk.startswith("http"): txt.append(f"\n## 📣 Texto para os grupos (Facebook e WhatsApp)\n{lk}\nCole nas primeiras horas depois que o vídeo for ao ar.")
+    except Exception as e: print("divulgar falhou:", e)
 correio.enviar(f"Tião Poupador · vídeo {NN}: " + ("agendado ✅" if publicado else ("falta a capa ⚠️" if not capas else "montado")), "\n".join(txt))
 print("\n".join(txt))
