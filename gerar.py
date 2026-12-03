@@ -47,6 +47,8 @@ def falado(texto):
             # Ed, 02/12/2026 (no 08): apêrto, ródinha, vêrem, aceléram, sózinha
             (r"\b([Aa])perto(s?)\b", r"\1pêrto\2"), (r"\b([Rr])odinha(s?)\b", r"\1ódinha\2"), (r"\b([Vv])erem\b", r"\1êrem"),
             (r"\b([Aa])celeram\b", r"\1celéram"), (r"\b([Ss])ozinh([oa]s?)\b", r"\1ózinh\2"),
+            # Ed, 03/12/2026: «disse gôsto e o correto é gósto» (o verbo; o sabor continua gôsto); «fala jgtrix e o correto é FGTS»
+            (r"\b([Ee]u(?: não| também| sempre| até)?) gosto\b", r"\1 gósto"), (r"\bFGTS\b", "éfe gê tê ésse"),
             (r"\b([Mm])oro\b", r"\1óro"), (r"\b([Mm])ostro\b", r"\1óstro"), (r"\b([Nn])ível\b", r"\1ívio"), (r"\bsufoco\b", "sufôco")]
     for a, b in FALA: texto = re.sub(a, b, texto)
     return texto
