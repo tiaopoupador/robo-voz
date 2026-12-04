@@ -1,0 +1,783 @@
+{
+ "shorts": [
+  {
+   "id": "01-bolsa-familia-dia-10",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro"
+    ],
+    "trechos": [
+     "O governo federal vai antecipar e unificar os pagamentos do Bolsa Família no próximo dia 10.",
+     "todas as famílias beneficiárias do programa poderão movimentar os valores referentes ao pagamento do mês a partir da próxima quinta-feira (10), independentemente do final do Número de Identificação Social (NIS)",
+     "A mudança não altera os valores dos benefícios nem gera impacto orçamentário adicional.",
+     "O calendário anterior previa o pagamento de dezembro escalonado em três dias: 10, 11 e 14."
+    ]
+   },
+   "titulo_yt": "Bolsa Família de dezembro: todo mundo recebe no dia 10? 🚨 #shorts",
+   "titulo_curto": "Bolsa Família: pagamento unificado no dia 10",
+   "descricao_yt": "O governo antecipou e unificou o pagamento do Bolsa Família de dezembro para o dia 10. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai ajudar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Secretaria de Comunicação Social, 03/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #bolsafamilia #economia #shorts",
+   "legenda": "O governo antecipou e unificou o Bolsa Família de dezembro para o dia 10. Isso vai ajudar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (03/12/2026).\n\n#plantaodotiao #bolsafamilia #economia #seubolso",
+   "legenda_curta": "O Bolsa Família de dezembro vai cair no dia 10 para todo mundo. Isso vai ajudar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "bolsa família",
+    "pagamento antecipado",
+    "dezembro",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Bolsa Família de dezembro vai cair no dia dez para todas as famílias, de uma vez só. Mas por que o governo mudou a data?",
+     "tela": "O Bolsa Família de dezembro vai cair no dia 10 para todas as famílias, de uma vez só. Mas por que o governo mudou a data?"
+    },
+    {
+     "fala": "Antes, o pagamento de dezembro era escalonado em três dias: dez, onze e catorze.",
+     "tela": "Antes, o pagamento de dezembro era escalonado em três dias: 10, 11 e 14."
+    },
+    {
+     "fala": "Agora acabou a fila por final de NIS. Na quinta-feira, dia dez, todo mundo já pode movimentar o dinheiro do mês.",
+     "tela": "Agora acabou a fila por final de NIS. Na quinta-feira, dia 10, todo mundo já pode movimentar o dinheiro do mês."
+    },
+    {
+     "fala": "O motivo, segundo o governo, é reduzir os efeitos do El Niño entre as famílias mais vulneráveis.",
+     "tela": "O motivo, segundo o governo, é reduzir os efeitos do El Niño entre as famílias mais vulneráveis."
+    },
+    {
+     "fala": "E o valor? Continua o mesmo. A mudança não altera os valores e não gera gasto extra. Só muda a data.",
+     "tela": "E o valor? Continua o mesmo. A mudança não altera os valores e não gera gasto extra. Só muda a data."
+    },
+    {
+     "fala": "Isso vai ajudar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai ajudar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como era o calendário antigo, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como era o calendário antigo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Bolsa Família* cai dia 10 para todos",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 10,
+     "antes": "dia ",
+     "depois": " de dezembro",
+     "rotulo": "pagamento unificado para todas as famílias",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Por que a data *mudou*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Antes: pagamento em 3 dias",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "dia 10",
+       "valor": 10,
+       "txt": "dia 10"
+      },
+      {
+       "rotulo": "dia 11",
+       "valor": 11,
+       "txt": "dia 11"
+      },
+      {
+       "rotulo": "dia 14",
+       "valor": 14,
+       "txt": "dia 14"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Três dias de espera!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 1,
+     "tipo": "compara",
+     "titulo": "Calendário do Bolsa Família",
+     "de": "10, 11 e 14",
+     "para": "só dia 10",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "Motivo: efeitos do *El Niño*",
+     "emoji": "🌦️"
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "O QUE MUDA",
+     "itens": [
+      {
+       "t": "Valor do benefício",
+       "ok": true,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Gasto extra do governo",
+       "ok": true,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "t": "Data do pagamento",
+       "ok": false,
+       "linha": 4,
+       "palavra": 20
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai ajudar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como era o calendário antigo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-caixa-saldos-esquecidos",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos"
+    ],
+    "trechos": [
+     "O novo aplicativo da Caixa Econômica Federal tem surpreendido usuários ao exibir saldos de contas e benefícios que muitos clientes não lembravam que possuíam.",
+     "em alguns casos de milhares de reais",
+     "os valores apresentados pertencem aos próprios clientes e já estavam disponíveis em suas contas",
+     "não se trata de uma funcionalidade especial para liberar dinheiro esquecido",
+     "Entre os possíveis recursos estão saldos de contas-correntes, poupanças e contas vinculadas a benefícios sociais, como abono salarial e seguro-desemprego.",
+     "O Novo App Caixa está disponível gratuitamente para celulares Android e iOS."
+    ]
+   },
+   "titulo_yt": "App da Caixa mostra dinheiro esquecido? Veja antes de cair em golpe 💰 #shorts",
+   "titulo_curto": "App da Caixa mostra saldo esquecido: é verdade?",
+   "descricao_yt": "O novo app da Caixa está mostrando saldos que muita gente nem lembrava. O que é verdade e o que é exagero, sem opinião de partido: só a conta.\n\nVocê vai conferir o seu? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 03/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #caixa #dinheiroesquecido #shorts",
+   "legenda": "O novo app da Caixa está mostrando saldos esquecidos. Você vai conferir o seu?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (03/12/2026).\n\n#plantaodotiao #caixa #dinheiroesquecido #seubolso",
+   "legenda_curta": "O novo app da Caixa está mostrando saldos que muita gente esqueceu. Você vai conferir o seu? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "caixa",
+    "aplicativo caixa",
+    "dinheiro esquecido",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O novo aplicativo da Caixa está mostrando dinheiro que muita gente nem lembrava que tinha, às vezes milhares de reais. Será que tem algum no seu nome?",
+     "tela": "O novo aplicativo da Caixa está mostrando dinheiro que muita gente nem lembrava que tinha, às vezes milhares de reais. Será que tem algum no seu nome?"
+    },
+    {
+     "fala": "Calma, que não é dinheiro novo. A própria Caixa explica que os valores são dos clientes e já estavam nas contas deles.",
+     "tela": "Calma, que não é dinheiro novo. A própria Caixa explica que os valores são dos clientes e já estavam nas contas deles."
+    },
+    {
+     "fala": "Ou seja, não existe função especial para liberar dinheiro esquecido. O app só reúne tudo num lugar só.",
+     "tela": "Ou seja, não existe função especial para liberar dinheiro esquecido. O app só reúne tudo num lugar só."
+    },
+    {
+     "fala": "Pode aparecer saldo de conta-corrente, de poupança e de contas ligadas a benefícios, como abono salarial e seguro-desemprego.",
+     "tela": "Pode aparecer saldo de conta-corrente, de poupança e de contas ligadas a benefícios, como abono salarial e seguro-desemprego."
+    },
+    {
+     "fala": "O app é de graça, para Android e iOS. Baixe só nas lojas oficiais e confira se o desenvolvedor é a Caixa Econômica Federal.",
+     "tela": "O app é de graça, para Android e iOS. Baixe só nas lojas oficiais e confira se o desenvolvedor é a Caixa Econômica Federal."
+    },
+    {
+     "fala": "Você vai conferir o seu? Comenta SIM ou NÃO!",
+     "tela": "Você vai conferir o seu? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o passo a passo para consultar, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o passo a passo para consultar, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "App da *Caixa* mostra saldo esquecido",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 16,
+     "tipo": "manchete",
+     "texto": "Às vezes *milhares de reais*",
+     "emoji": "😮"
+    },
+    {
+     "linha": 0,
+     "palavra": 22,
+     "tipo": "manchete",
+     "texto": "Tem algum no *seu nome*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "De quem é o dinheiro?",
+     "cards": [
+      {
+       "emoji": "🙋",
+       "t": "Seu",
+       "valor": "já era seu",
+       "ok": true,
+       "linha": 1,
+       "palavra": 10
+      },
+      {
+       "emoji": "🏦",
+       "t": "Nas contas",
+       "valor": "já estava lá",
+       "linha": 1,
+       "palavra": 18
+      },
+      {
+       "emoji": "🎁",
+       "t": "Dinheiro novo",
+       "valor": "não é",
+       "ok": false,
+       "linha": 1,
+       "palavra": 4
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "O que o app faz",
+     "de": "libera dinheiro",
+     "para": "só reúne tudo",
+     "rotuloDe": "não faz isso",
+     "rotuloPara": "é o que faz",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "O QUE PODE APARECER",
+     "itens": [
+      {
+       "t": "Conta-corrente",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Poupança",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Abono salarial",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      },
+      {
+       "t": "Seguro-desemprego",
+       "ok": true,
+       "linha": 3,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Como baixar com segurança",
+     "cards": [
+      {
+       "emoji": "🆓",
+       "t": "Preço",
+       "valor": "de graça",
+       "ok": true,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "emoji": "📲",
+       "t": "Onde",
+       "valor": "lojas oficiais",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "✅",
+       "t": "Desenvolvedor",
+       "valor": "Caixa",
+       "ok": true,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você vai conferir o seu?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quer o passo a passo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 17,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-dolar-passagens-aereas",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes"
+    ],
+    "trechos": [
+     "O dólar à vista encerrou a sessão com alta de 1,77%, cotado a R$ 5,686, na máxima do dia. A divisa sobe 3,10% na semana e 3,46% em 2026.",
+     "Dólar comercial: R$ 5,6864 (+1,77%)",
+     "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
+     "O objetivo é reduzir o impacto do preço do querosene de aviação no custo dos voos e, consequentemente, contribuir para a redução no preço das passagens.",
+     "A primeira é a abertura de uma linha de crédito de até R$ 3 bilhões para capital de giro.",
+     "Essas linhas serão operadas pelo Banco do Brasil com garantia da União."
+    ]
+   },
+   "titulo_yt": "Dólar a R$ 5,68 e ajuda às aéreas: a passagem vai baixar? ✈️ #shorts",
+   "titulo_curto": "Dólar dispara e governo ajuda aéreas: e a passagem?",
+   "descricao_yt": "O dólar fechou a R$ 5,68 e o governo liberou R$ 3 bilhões para as companhias aéreas. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nA passagem vai ficar mais barata? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 03/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #dolar #passagemaerea #shorts",
+   "legenda": "O dólar fechou a R$ 5,68 e o governo liberou até R$ 3 bilhões para as aéreas. A passagem vai ficar mais barata?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (03/12/2026).\n\n#plantaodotiao #dolar #passagemaerea #seubolso",
+   "legenda_curta": "O dólar disparou para R$ 5,68 e o governo liberou até R$ 3 bilhões para as aéreas. A passagem vai baixar? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar",
+    "passagem aérea",
+    "querosene de aviação",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar disparou e fechou ontem a cinco reais e sessenta e oito. No mesmo dia, o governo liberou ajuda para as aéreas. A sua passagem vai baixar?",
+     "tela": "O dólar disparou e fechou ontem a R$ 5,68. No mesmo dia, o governo liberou ajuda para as aéreas. A sua passagem vai baixar?"
+    },
+    {
+     "fala": "Primeiro o dólar. Subiu um vírgula setenta e sete por cento num dia só e já sobe três vírgula quarenta e seis por cento em dois mil e vinte e seis.",
+     "tela": "Primeiro o dólar. Subiu 1,77% num dia só e já sobe 3,46% em 2026."
+    },
+    {
+     "fala": "Agora a ajuda: uma linha de crédito de até três bilhões de reais para as aéreas, pelo Banco do Brasil, com garantia da União.",
+     "tela": "Agora a ajuda: uma linha de crédito de até R$ 3 bilhões para as aéreas, pelo Banco do Brasil, com garantia da União."
+    },
+    {
+     "fala": "O objetivo é aliviar o preço do querosene de aviação no custo dos voos e, assim, ajudar a baixar o preço das passagens.",
+     "tela": "O objetivo é aliviar o preço do querosene de aviação no custo dos voos e, assim, ajudar a baixar o preço das passagens."
+    },
+    {
+     "fala": "Mas atenção: é uma meta. O texto fala em contribuir para a redução, não em garantir passagem mais barata.",
+     "tela": "Mas atenção: é uma meta. O texto fala em contribuir para a redução, não em garantir passagem mais barata."
+    },
+    {
+     "fala": "A passagem vai ficar mais barata? Comenta SIM ou NÃO!",
+     "tela": "A passagem vai ficar mais barata? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber as outras medidas para as aéreas, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber as outras medidas para as aéreas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Dólar* dispara e governo ajuda *aéreas*",
+     "emoji": "✈️"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 5.68,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "dólar fechou assim na quinta-feira",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 0,
+     "palavra": 22,
+     "tipo": "manchete",
+     "texto": "A sua *passagem* vai baixar?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "compara",
+     "titulo": "Dólar: quanto subiu",
+     "de": "+1,77%",
+     "para": "+3,46%",
+     "rotuloDe": "num dia",
+     "rotuloPara": "em 2026",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 3,
+     "antes": "até R$ ",
+     "depois": " bi",
+     "rotulo": "crédito para as companhias aéreas",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Ajuda ao setor aéreo",
+     "cards": [
+      {
+       "emoji": "⛽",
+       "t": "Querosene",
+       "valor": "custo alto",
+       "ok": false,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "✈️",
+       "t": "Voos",
+       "valor": "custo menor",
+       "ok": true,
+       "linha": 3,
+       "palavra": 11
+      },
+      {
+       "emoji": "🎫",
+       "t": "Passagem",
+       "valor": "meta: baixar",
+       "linha": 3,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "O QUE O TEXTO DIZ",
+     "itens": [
+      {
+       "t": "Contribuir para reduzir",
+       "ok": true,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "t": "Garantir passagem barata",
+       "ok": false,
+       "linha": 4,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "A passagem vai ficar mais barata?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quais outras medidas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "04-decimo-terceiro-quem-tem-direito",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario"
+    ],
+    "trechos": [
+     "O décimo terceiro salário, também conhecido como gratificação natalina, é um direito assegurado aos trabalhadores urbanos, rurais e domésticos.",
+     "O trabalhador que esteve empregado durante todo o ano tem direito ao décimo terceiro salário integral. Aquele que foi contratado ao longo do ano recebe o valor proporcional aos meses trabalhados.",
+     "a cada mês trabalhado, o empregado tem direito a receber 1/12 (um doze avos) de um salário",
+     "Períodos iguais ou superiores a 15 dias no mesmo mês são considerados como um mês completo.",
+     "um trabalhador contratado em 10 de maio de 2026, que permaneça trabalhando até o final do ano, receberá 8/12 (oito doze avos)"
+    ]
+   },
+   "titulo_yt": "Décimo terceiro: contratado em maio recebe quanto? 💰 #shorts",
+   "titulo_curto": "Décimo terceiro: quanto você recebe?",
+   "descricao_yt": "Quem tem direito ao décimo terceiro e como o valor é calculado: contratado em 10 de maio recebe oito doze avos. Sem opinião de partido: só a conta.\n\nVocê sabia disso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 03/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #decimoterceiro #economia #shorts",
+   "legenda": "Quem tem direito ao décimo terceiro e como o valor é calculado. Contratado em 10 de maio recebe 8/12. Você sabia disso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (03/12/2026).\n\n#plantaodotiao #decimoterceiro #economia #seubolso",
+   "legenda_curta": "Quem tem direito ao décimo terceiro e quanto recebe quem entrou no meio do ano. Você sabia? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "décimo terceiro",
+    "gratificação natalina",
+    "direitos do trabalhador",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Se você foi contratado no meio do ano, o seu décimo terceiro não vem inteiro. Mas quanto ele vem, exatamente?",
+     "tela": "Se você foi contratado no meio do ano, o seu décimo terceiro não vem inteiro. Mas quanto ele vem, exatamente?"
+    },
+    {
+     "fala": "Primeiro, quem tem direito: trabalhadores urbanos, rurais e domésticos. Todo mundo que trabalha de carteira tem esse direito.",
+     "tela": "Primeiro, quem tem direito: trabalhadores urbanos, rurais e domésticos. Todo mundo que trabalha de carteira tem esse direito."
+    },
+    {
+     "fala": "Quem esteve empregado o ano inteiro recebe o valor integral. Quem foi contratado ao longo do ano recebe proporcional aos meses trabalhados.",
+     "tela": "Quem esteve empregado o ano inteiro recebe o valor integral. Quem foi contratado ao longo do ano recebe proporcional aos meses trabalhados."
+    },
+    {
+     "fala": "A conta é simples: cada mês trabalhado vale um doze avos do salário. E quinze dias ou mais no mesmo mês contam como mês completo.",
+     "tela": "A conta é simples: cada mês trabalhado vale 1/12 do salário. E 15 dias ou mais no mesmo mês contam como mês completo."
+    },
+    {
+     "fala": "Quem foi contratado em dez de maio e fica até dezembro recebe oito doze avos do salário.",
+     "tela": "Quem foi contratado em 10 de maio e fica até dezembro recebe 8/12 do salário."
+    },
+    {
+     "fala": "Você sabia dessa conta? Comenta SIM ou NÃO!",
+     "tela": "Você sabia dessa conta? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber se as faltas atrapalham o cálculo, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber se as faltas atrapalham o cálculo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Contratado no meio do ano? *Décimo terceiro não vem inteiro*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Quanto você *recebe*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "QUEM TEM DIREITO",
+     "itens": [
+      {
+       "t": "Trabalhadores urbanos",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "t": "Trabalhadores rurais",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Trabalhadores domésticos",
+       "ok": true,
+       "linha": 1,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Valor do décimo terceiro",
+     "de": "ano inteiro",
+     "para": "proporcional",
+     "rotuloDe": "valor integral",
+     "rotuloPara": "contratado no ano",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 12,
+     "antes": "1/",
+     "depois": " do salário",
+     "rotulo": "é quanto vale cada mês trabalhado",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 15,
+     "tipo": "cards",
+     "titulo": "Regra dos 15 dias",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "15 dias ou mais",
+       "valor": "mês completo",
+       "ok": true,
+       "linha": 3,
+       "palavra": 15
+      },
+      {
+       "emoji": "📆",
+       "t": "Menos de 15",
+       "valor": "não conta",
+       "ok": false,
+       "linha": 3,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "grafico",
+     "titulo": "Quanto do salário cada um recebe",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "ano inteiro",
+       "valor": 12,
+       "txt": "12/12"
+      },
+      {
+       "rotulo": "entrou em 10/mai",
+       "valor": 8,
+       "txt": "8/12"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Oito doze avos!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você sabia dessa conta?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Faltas atrapalham? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

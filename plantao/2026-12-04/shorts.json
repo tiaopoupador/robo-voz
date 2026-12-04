@@ -1,0 +1,638 @@
+{
+ "data": "2026-12-04",
+ "texto": "plantao-2026-12-04.txt",
+ "tela": [
+  "O Bolsa Família de dezembro vai cair no dia 10 para todas as famílias, de uma vez só. Mas por que o governo mudou a data?",
+  "Antes, o pagamento de dezembro era escalonado em três dias: 10, 11 e 14.",
+  "Agora acabou a fila por final de NIS. Na quinta-feira, dia 10, todo mundo já pode movimentar o dinheiro do mês.",
+  "O motivo, segundo o governo, é reduzir os efeitos do El Niño entre as famílias mais vulneráveis.",
+  "E o valor? Continua o mesmo. A mudança não altera os valores e não gera gasto extra. Só muda a data.",
+  "Isso vai ajudar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber como era o calendário antigo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O novo aplicativo da Caixa está mostrando dinheiro que muita gente nem lembrava que tinha, às vezes milhares de reais. Será que tem algum no seu nome?",
+  "Calma, que não é dinheiro novo. A própria Caixa explica que os valores são dos clientes e já estavam nas contas deles.",
+  "Ou seja, não existe função especial para liberar dinheiro esquecido. O app só reúne tudo num lugar só.",
+  "Pode aparecer saldo de conta-corrente, de poupança e de contas ligadas a benefícios, como abono salarial e seguro-desemprego.",
+  "O app é de graça, para Android e iOS. Baixe só nas lojas oficiais e confira se o desenvolvedor é a Caixa Econômica Federal.",
+  "Você vai conferir o seu? Comenta SIM ou NÃO!",
+  "E se quiser saber o passo a passo para consultar, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O dólar disparou e fechou ontem a R$ 5,68. No mesmo dia, o governo liberou ajuda para as aéreas. A sua passagem vai baixar?",
+  "Primeiro o dólar. Subiu 1,77% num dia só e já sobe 3,46% em 2026.",
+  "Agora a ajuda: uma linha de crédito de até R$ 3 bilhões para as aéreas, pelo Banco do Brasil, com garantia da União.",
+  "O objetivo é aliviar o preço do querosene de aviação no custo dos voos e, assim, ajudar a baixar o preço das passagens.",
+  "Mas atenção: é uma meta. O texto fala em contribuir para a redução, não em garantir passagem mais barata.",
+  "A passagem vai ficar mais barata? Comenta SIM ou NÃO!",
+  "E se quiser saber as outras medidas para as aéreas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "Se você foi contratado no meio do ano, o seu décimo terceiro não vem inteiro. Mas quanto ele vem, exatamente?",
+  "Primeiro, quem tem direito: trabalhadores urbanos, rurais e domésticos. Todo mundo que trabalha de carteira tem esse direito.",
+  "Quem esteve empregado o ano inteiro recebe o valor integral. Quem foi contratado ao longo do ano recebe proporcional aos meses trabalhados.",
+  "A conta é simples: cada mês trabalhado vale 1/12 do salário. E 15 dias ou mais no mesmo mês contam como mês completo.",
+  "Quem foi contratado em 10 de maio e fica até dezembro recebe 8/12 do salário.",
+  "Você sabia dessa conta? Comenta SIM ou NÃO!",
+  "E se quiser saber se as faltas atrapalham o cálculo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-04/fontes.md",
+ "shorts": [
+  {
+   "id": "01-bolsa-familia-dia-10",
+   "titulo": "Bolsa Família de dezembro: todo mundo recebe no dia 10? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Bolsa Família* cai dia 10 para todos",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 10,
+     "antes": "dia ",
+     "depois": " de dezembro",
+     "rotulo": "pagamento unificado para todas as famílias",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Por que a data *mudou*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Antes: pagamento em 3 dias",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "dia 10",
+       "valor": 10,
+       "txt": "dia 10"
+      },
+      {
+       "rotulo": "dia 11",
+       "valor": 11,
+       "txt": "dia 11"
+      },
+      {
+       "rotulo": "dia 14",
+       "valor": 14,
+       "txt": "dia 14"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Três dias de espera!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 1,
+     "tipo": "compara",
+     "titulo": "Calendário do Bolsa Família",
+     "de": "10, 11 e 14",
+     "para": "só dia 10",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "Motivo: efeitos do *El Niño*",
+     "emoji": "🌦️"
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "O QUE MUDA",
+     "itens": [
+      {
+       "t": "Valor do benefício",
+       "ok": true,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Gasto extra do governo",
+       "ok": true,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "t": "Data do pagamento",
+       "ok": false,
+       "linha": 4,
+       "palavra": 20
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai ajudar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como era o calendário antigo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-caixa-saldos-esquecidos",
+   "titulo": "App da Caixa mostra dinheiro esquecido? Veja antes de cair em golpe 💰 #shorts",
+   "linhas": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "App da *Caixa* mostra saldo esquecido",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 16,
+     "tipo": "manchete",
+     "texto": "Às vezes *milhares de reais*",
+     "emoji": "😮"
+    },
+    {
+     "linha": 0,
+     "palavra": 22,
+     "tipo": "manchete",
+     "texto": "Tem algum no *seu nome*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "De quem é o dinheiro?",
+     "cards": [
+      {
+       "emoji": "🙋",
+       "t": "Seu",
+       "valor": "já era seu",
+       "ok": true,
+       "linha": 1,
+       "palavra": 10
+      },
+      {
+       "emoji": "🏦",
+       "t": "Nas contas",
+       "valor": "já estava lá",
+       "linha": 1,
+       "palavra": 18
+      },
+      {
+       "emoji": "🎁",
+       "t": "Dinheiro novo",
+       "valor": "não é",
+       "ok": false,
+       "linha": 1,
+       "palavra": 4
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "O que o app faz",
+     "de": "libera dinheiro",
+     "para": "só reúne tudo",
+     "rotuloDe": "não faz isso",
+     "rotuloPara": "é o que faz",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "O QUE PODE APARECER",
+     "itens": [
+      {
+       "t": "Conta-corrente",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Poupança",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Abono salarial",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      },
+      {
+       "t": "Seguro-desemprego",
+       "ok": true,
+       "linha": 3,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Como baixar com segurança",
+     "cards": [
+      {
+       "emoji": "🆓",
+       "t": "Preço",
+       "valor": "de graça",
+       "ok": true,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "emoji": "📲",
+       "t": "Onde",
+       "valor": "lojas oficiais",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "✅",
+       "t": "Desenvolvedor",
+       "valor": "Caixa",
+       "ok": true,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você vai conferir o seu?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quer o passo a passo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 17,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "03-dolar-passagens-aereas",
+   "titulo": "Dólar a R$ 5,68 e ajuda às aéreas: a passagem vai baixar? ✈️ #shorts",
+   "linhas": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Dólar* dispara e governo ajuda *aéreas*",
+     "emoji": "✈️"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 5.68,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "dólar fechou assim na quinta-feira",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 0,
+     "palavra": 22,
+     "tipo": "manchete",
+     "texto": "A sua *passagem* vai baixar?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "compara",
+     "titulo": "Dólar: quanto subiu",
+     "de": "+1,77%",
+     "para": "+3,46%",
+     "rotuloDe": "num dia",
+     "rotuloPara": "em 2026",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 3,
+     "antes": "até R$ ",
+     "depois": " bi",
+     "rotulo": "crédito para as companhias aéreas",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Ajuda ao setor aéreo",
+     "cards": [
+      {
+       "emoji": "⛽",
+       "t": "Querosene",
+       "valor": "custo alto",
+       "ok": false,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "✈️",
+       "t": "Voos",
+       "valor": "custo menor",
+       "ok": true,
+       "linha": 3,
+       "palavra": 11
+      },
+      {
+       "emoji": "🎫",
+       "t": "Passagem",
+       "valor": "meta: baixar",
+       "linha": 3,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "O QUE O TEXTO DIZ",
+     "itens": [
+      {
+       "t": "Contribuir para reduzir",
+       "ok": true,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "t": "Garantir passagem barata",
+       "ok": false,
+       "linha": 4,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "A passagem vai ficar mais barata?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quais outras medidas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "04-decimo-terceiro-quem-tem-direi",
+   "titulo": "Décimo terceiro: contratado em maio recebe quanto? 💰 #shorts",
+   "linhas": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Contratado no meio do ano? *Décimo terceiro não vem inteiro*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Quanto você *recebe*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "QUEM TEM DIREITO",
+     "itens": [
+      {
+       "t": "Trabalhadores urbanos",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "t": "Trabalhadores rurais",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Trabalhadores domésticos",
+       "ok": true,
+       "linha": 1,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Valor do décimo terceiro",
+     "de": "ano inteiro",
+     "para": "proporcional",
+     "rotuloDe": "valor integral",
+     "rotuloPara": "contratado no ano",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 12,
+     "antes": "1/",
+     "depois": " do salário",
+     "rotulo": "é quanto vale cada mês trabalhado",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 15,
+     "tipo": "cards",
+     "titulo": "Regra dos 15 dias",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "15 dias ou mais",
+       "valor": "mês completo",
+       "ok": true,
+       "linha": 3,
+       "palavra": 15
+      },
+      {
+       "emoji": "📆",
+       "t": "Menos de 15",
+       "valor": "não conta",
+       "ok": false,
+       "linha": 3,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "grafico",
+     "titulo": "Quanto do salário cada um recebe",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "ano inteiro",
+       "valor": 12,
+       "txt": "12/12"
+      },
+      {
+       "rotulo": "entrou em 10/mai",
+       "valor": 8,
+       "txt": "8/12"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Oito doze avos!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você sabia dessa conta?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Faltas atrapalham? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
