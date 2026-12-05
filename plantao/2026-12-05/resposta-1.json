@@ -1,0 +1,819 @@
+{
+ "shorts": [
+  {
+   "id": "01-pobreza-ibge",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica"
+    ],
+    "trechos": [
+     "O percentual de pessoas consideradas pobres no Brasil caiu para 24,8% em 2025, o menor índice da série histórica, iniciada em 2012.",
+     "No ano passado, havia 52,8 milhões de pobres no Brasil, 3,4 milhões a menos do que em 2024.",
+     "US$ 3,00 = R$ 279 mensais per capita em 2025 e US$ 8,30 = R$ 773 mensais per capita em 2025.",
+     "Não houve redução significativa da extrema pobreza, que se manteve em 4,6% da população (9,7 milhões de pessoas).",
+     "levando o percentual de 4,6% para 11% em 2025",
+     "com a proporção de pobres passando de 24,8% para 30,1%, em 2025"
+    ]
+   },
+   "titulo_yt": "Pobreza no Brasil cai ao menor nível: e o seu bolso? 📉 #shorts",
+   "titulo_curto": "Pobreza no Brasil cai ao menor nível já medido",
+   "descricao_yt": "O IBGE mostrou que a pobreza no Brasil caiu para o menor nível da série histórica. O que isso quer dizer na vida real, sem opinião de partido: só a conta.\n\nVocê sentiu isso no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #pobreza #ibge #shorts",
+   "legenda": "O IBGE mostrou que a pobreza no Brasil caiu para o menor nível da série histórica. Você sentiu isso no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE (04/12/2026).\n\n#plantaodotiao #economia #pobreza #ibge #seubolso",
+   "legenda_curta": "O IBGE mostrou que a pobreza no Brasil caiu para o menor nível da série histórica. Você sentiu isso no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "pobreza",
+    "ibge",
+    "economia",
+    "bolsa família",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A pobreza no Brasil caiu para vinte e quatro vírgula oito por cento, o menor número desde dois mil e doze. Mas o que isso muda no seu bolso?",
+     "tela": "A pobreza no Brasil caiu para 24,8%, o menor número desde 2012. Mas o que isso muda no seu bolso?"
+    },
+    {
+     "fala": "É o que o IBGE divulgou ontem. Em dois mil e vinte e cinco, eram cinquenta e dois milhões e oitocentos mil pobres. Três milhões e quatrocentos mil a menos que em dois mil e vinte e quatro.",
+     "tela": "É o que o IBGE divulgou ontem. Em 2025, eram 52,8 milhões de pobres. 3,4 milhões a menos que em 2024."
+    },
+    {
+     "fala": "Para o IBGE, pobre é quem vive com menos de setecentos e setenta e três reais por mês. E a extrema pobreza fica abaixo de duzentos e setenta e nove reais.",
+     "tela": "Para o IBGE, pobre é quem vive com menos de R$ 773 por mês. E a extrema pobreza fica abaixo de R$ 279."
+    },
+    {
+     "fala": "Só que tem um porém: a extrema pobreza não caiu de verdade. Ficou em quatro vírgula seis por cento, nove milhões e setecentas mil pessoas.",
+     "tela": "Só que tem um porém: a extrema pobreza não caiu de verdade. Ficou em 4,6%, 9,7 milhões de pessoas."
+    },
+    {
+     "fala": "E os programas sociais pesam muito. Sem eles, a extrema pobreza iria de quatro vírgula seis para onze por cento. E a pobreza, de vinte e quatro vírgula oito para trinta vírgula um.",
+     "tela": "E os programas sociais pesam muito. Sem eles, a extrema pobreza iria de 4,6% para 11%. E a pobreza, de 24,8% para 30,1%."
+    },
+    {
+     "fala": "Você sentiu isso no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Você sentiu isso no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que são esses valores por pessoa, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que são esses valores por pessoa, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A *pobreza* no Brasil caiu",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 24.8,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "da população era pobre em 2025",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 21,
+     "tipo": "manchete",
+     "texto": "E o que isso muda no *SEU BOLSO*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 52.8,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de pobres no Brasil em 2025",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 1,
+     "palavra": 20,
+     "tipo": "compara",
+     "titulo": "Pessoas pobres no Brasil",
+     "de": "56,2 mi",
+     "para": "52,8 mi",
+     "rotuloDe": "2024",
+     "rotuloPara": "2025",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "lista",
+     "titulo": "LINHA DE POBREZA POR PESSOA",
+     "itens": [
+      {
+       "t": "Pobreza: até R$ 773/mês",
+       "ok": false,
+       "linha": 2,
+       "palavra": 11
+      },
+      {
+       "t": "Extrema pobreza: até R$ 279/mês",
+       "ok": false,
+       "linha": 2,
+       "palavra": 22
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "O que caiu e o que ficou?",
+     "cards": [
+      {
+       "emoji": "📉",
+       "t": "Pobreza",
+       "valor": "24,8%",
+       "ok": true,
+       "linha": 0,
+       "palavra": 7
+      },
+      {
+       "emoji": "⚠️",
+       "t": "Extrema pobreza",
+       "valor": "4,6%",
+       "ok": false,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "emoji": "👥",
+       "t": "Pessoas na extrema",
+       "valor": "9,7 mi",
+       "linha": 3,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Extrema pobreza: com e sem programas sociais",
+     "barras": [
+      {
+       "rotulo": "com programas",
+       "valor": 4.6,
+       "txt": "4,6%"
+      },
+      {
+       "rotulo": "sem programas",
+       "valor": 11,
+       "txt": "11%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Mais que o dobro!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 20,
+     "tipo": "compara",
+     "titulo": "Pobreza com e sem programas sociais",
+     "de": "24,8%",
+     "para": "30,1%",
+     "rotuloDe": "com programas",
+     "rotuloPara": "sem programas",
+     "ruim": true
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você sentiu isso no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "O que são esses valores por pessoa? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 17,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-dolar-5-70",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana"
+    ],
+    "trechos": [
+     "O mercado financeiro brasileiro encerrou esta sexta-feira (4) com dólar acima de R$ 5,70 e bolsa em queda pelo quarto pregão consecutivo.",
+     "acumulou valorização de 3,5% na semana",
+     "O Ibovespa recuou 0,25%, fechando próximo dos 170,3 mil pontos.",
+     "O dólar comercial fechou em alta de 0,39%, cotado em R$ 5,708, e completou cinco pregões consecutivos de valorização.",
+     "No ano, a alta chegou a aproximadamente 4%.",
+     "A cautela dos investidores em relação à política fiscal brasileira continuou pressionando o câmbio.",
+     "petróleo WTI (janeiro): US$ 83,15 (-1,43%); petróleo Brent (fevereiro): US$ 91,63 (-1,41%)"
+    ]
+   },
+   "titulo_yt": "Dólar passa de R$ 5,70: por que ele sobe e o que pesa? 💵 #shorts",
+   "titulo_curto": "Dólar acima de R$ 5,70: o que isso pesa no bolso?",
+   "descricao_yt": "O dólar fechou acima de R$ 5,70 e subiu 3,5% na semana. O que está por trás disso e o que pode pesar no seu bolso, sem opinião de partido: só a conta.\n\nO dólar pesa no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #dolar #economia #shorts",
+   "legenda": "O dólar fechou acima de R$ 5,70 e subiu 3,5% na semana. O dólar pesa no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (04/12/2026).\n\n#plantaodotiao #dolar #economia #bolsa #seubolso",
+   "legenda_curta": "O dólar fechou acima de R$ 5,70 e subiu 3,5% na semana. O dólar pesa no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar",
+    "ibovespa",
+    "câmbio",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar passou de cinco reais e setenta e subiu três vírgula cinco por cento só nesta semana. Por que ele não para de subir?",
+     "tela": "O dólar passou de R$ 5,70 e subiu 3,5% só nesta semana. Por que ele não para de subir?"
+    },
+    {
+     "fala": "Sexta-feira ele fechou a cinco reais e setenta centavos. Foi o quinto dia seguido de alta. No ano, já subiu quase quatro por cento.",
+     "tela": "Sexta-feira ele fechou a R$ 5,70. Foi o quinto dia seguido de alta. No ano, já subiu quase 4%."
+    },
+    {
+     "fala": "A bolsa foi no sentido contrário. O Ibovespa caiu zero vírgula vinte e cinco por cento, o quarto dia seguido de queda, perto de cento e setenta mil pontos.",
+     "tela": "A bolsa foi no sentido contrário. O Ibovespa caiu 0,25%, o quarto dia seguido de queda, perto de 170 mil pontos."
+    },
+    {
+     "fala": "E por que sobe? A Agência Brasil conta que os investidores estão cautelosos com a política fiscal do país. Por isso, o dólar sofre pressão.",
+     "tela": "E por que sobe? A Agência Brasil conta que os investidores estão cautelosos com a política fiscal do país. Por isso, o dólar sofre pressão."
+    },
+    {
+     "fala": "E o petróleo, que mexe com a gasolina, fechou em queda. O Brent ficou em noventa e um dólares, com baixa de um vírgula quarenta e um por cento.",
+     "tela": "E o petróleo, que mexe com a gasolina, fechou em queda. O Brent ficou em US$ 91, com baixa de 1,41%."
+    },
+    {
+     "fala": "O dólar pesa no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "O dólar pesa no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber por que a bolsa caiu quatro dias seguidos, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber por que a bolsa caiu quatro dias seguidos, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O *dólar* passou de R$ 5,70",
+     "emoji": "💵"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 3.5,
+     "antes": "+",
+     "depois": "%",
+     "rotulo": "de alta do dólar na semana",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Por que ele *não para* de subir?",
+     "emoji": "📈"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Dólar fechou sexta-feira em",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Dólar",
+       "valor": "R$ 5,70",
+       "ok": false,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "emoji": "📅",
+       "t": "Dias seguidos de alta",
+       "valor": "5",
+       "ok": false,
+       "linha": 1,
+       "palavra": 11
+      },
+      {
+       "emoji": "🗓️",
+       "t": "Alta no ano",
+       "valor": "quase 4%",
+       "ok": false,
+       "linha": 1,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 5,
+     "tipo": "compara",
+     "titulo": "Quem foi para onde na sexta",
+     "de": "+0,39%",
+     "para": "-0,25%",
+     "rotuloDe": "dólar",
+     "rotuloPara": "Ibovespa",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 20,
+     "tipo": "numero",
+     "ate": 170,
+     "antes": "",
+     "depois": " mil pts",
+     "rotulo": "onde o Ibovespa fechou",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 7,
+     "tipo": "lista",
+     "titulo": "O QUE PRESSIONA O DÓLAR",
+     "itens": [
+      {
+       "t": "Cautela com a política fiscal",
+       "ok": false,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "t": "Investidores mais cautelosos",
+       "ok": false,
+       "linha": 3,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Petróleo Brent: variação no dia",
+     "barras": [
+      {
+       "rotulo": "Brent",
+       "valor": 1.41,
+       "txt": "-1,41%"
+      },
+      {
+       "rotulo": "WTI",
+       "valor": 1.43,
+       "txt": "-1,43%"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Petróleo em queda",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "O dólar pesa no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Por que a bolsa caiu 4 dias? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 21,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-cibercrime-golpes",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro"
+    ],
+    "trechos": [
+     "Os crimes digitais provocaram perdas de até R$ 57,8 bilhões à economia brasileira em 12 meses, considerando os prejuízos sofridos por empresas e consumidores.",
+     "Do total estimado, até R$ 45,8 bilhões correspondem às perdas de organizações brasileiras, e R$ 16,2 bilhões ao que os brasileiros deixaram de consumir por golpes virtuais.",
+     "Golpes digitais reduziram consumo em R$ 16,2 bilhões em 12 meses",
+     "os ataques comprometem a produção, o consumo, a geração de empregos e a renda no país",
+     "Como têm origens metodológicas distintas, os valores não devem ser somados como uma única estimativa consolidada."
+    ]
+   },
+   "titulo_yt": "Golpe digital: R$ 57,8 bilhões de prejuízo. Quem paga? 🚨 #shorts",
+   "titulo_curto": "Golpes digitais já custam até R$ 57,8 bilhões",
+   "descricao_yt": "Os golpes digitais custaram até R$ 57,8 bilhões à economia do Brasil em 12 meses. Entenda o que isso quer dizer para o seu bolso, sem opinião de partido: só a conta.\n\nVocê já viu alguém cair em golpe digital? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Instituto Nacional de Combate ao Cibercrime e Terrorismo, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #golpedigital #economia #shorts",
+   "legenda": "Os golpes digitais custaram até R$ 57,8 bilhões à economia do Brasil em 12 meses. Você já viu alguém cair em golpe?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do INCC (04/12/2026).\n\n#plantaodotiao #golpedigital #cibercrime #economia #seubolso",
+   "legenda_curta": "Os golpes digitais custaram até R$ 57,8 bilhões à economia do Brasil em 12 meses. Você já viu alguém cair em golpe? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "golpe digital",
+    "cibercrime",
+    "economia",
+    "golpe pix",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Os golpes digitais custaram até cinquenta e sete vírgula oito bilhões de reais à economia do Brasil em doze meses. Quem paga essa conta?",
+     "tela": "Os golpes digitais custaram até R$ 57,8 bilhões à economia do Brasil em 12 meses. Quem paga essa conta?"
+    },
+    {
+     "fala": "É o que mostra um estudo do Instituto Nacional de Combate ao Cibercrime e Terrorismo, divulgado nesta sexta-feira.",
+     "tela": "É o que mostra um estudo do Instituto Nacional de Combate ao Cibercrime e Terrorismo, divulgado nesta sexta-feira."
+    },
+    {
+     "fala": "Até quarenta e cinco vírgula oito bilhões são prejuízo das empresas brasileiras. E dezesseis vírgula dois bilhões é o que os brasileiros deixaram de gastar por causa de golpe.",
+     "tela": "Até R$ 45,8 bilhões são prejuízo das empresas brasileiras. E R$ 16,2 bilhões é o que os brasileiros deixaram de gastar por causa de golpe."
+    },
+    {
+     "fala": "Aviso do estudo: esses dois valores vêm de métodos diferentes e não devem ser somados.",
+     "tela": "Aviso do estudo: esses dois valores vêm de métodos diferentes e não devem ser somados."
+    },
+    {
+     "fala": "E o estrago passa do prejuízo direto. Segundo o estudo, os ataques atrapalham a produção, o consumo, os empregos e a renda no país.",
+     "tela": "E o estrago passa do prejuízo direto. Segundo o estudo, os ataques atrapalham a produção, o consumo, os empregos e a renda no país."
+    },
+    {
+     "fala": "Você já viu alguém cair em golpe digital? Comenta SIM ou NÃO!",
+     "tela": "Você já viu alguém cair em golpe digital? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que o estudo diz sobre as empresas, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que o estudo diz sobre as empresas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Golpe digital custou *R$ 57,8 bi*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 57.8,
+     "antes": "até R$ ",
+     "depois": " bi",
+     "rotulo": "de prejuízo em 12 meses",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Quem paga essa *conta*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "QUEM FEZ O ESTUDO",
+     "itens": [
+      {
+       "t": "Instituto de Combate ao Cibercrime",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Divulgado na sexta-feira",
+       "ok": true,
+       "linha": 1,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Prejuízo por golpe digital (R$ bi)",
+     "barras": [
+      {
+       "rotulo": "empresas",
+       "valor": 45.8,
+       "txt": "até R$ 45,8 bi"
+      },
+      {
+       "rotulo": "consumo",
+       "valor": 16.2,
+       "txt": "R$ 16,2 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Gente que deixou de gastar!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Atenção: *não* some os dois valores!",
+     "emoji": "⚠️"
+    },
+    {
+     "linha": 4,
+     "palavra": 11,
+     "tipo": "cards",
+     "titulo": "O que os golpes atingem",
+     "cards": [
+      {
+       "emoji": "🏭",
+       "t": "Produção",
+       "valor": "atrapalha",
+       "ok": false,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "emoji": "🛒",
+       "t": "Consumo",
+       "valor": "cai",
+       "ok": false,
+       "linha": 4,
+       "palavra": 15
+      },
+      {
+       "emoji": "💼",
+       "t": "Empregos e renda",
+       "valor": "sofrem",
+       "ok": false,
+       "linha": 4,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já viu alguém cair em golpe?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "O que o estudo diz das empresas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 18,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "04-escala-6x1-regimes-especiais",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais"
+    ],
+    "trechos": [
+     "Portaria do Ministério do Trabalho e Emprego publicada nesta quinta-feira (3) no Diário Oficial da União estabelece regras para atividades consideradas regimes especiais após a promulgação da emenda à Constituição que acabou com a escala 6x1 e instituiu dois dias de folga semanais remunerados.",
+     "telefonistas; operadores de teleatendimento ou telemarketing; trabalhadores em minas de subsolo; artistas e técnicos em espetáculos de diversões; radialistas e jornalistas; trabalhadores em serviços auxiliares de transporte aéreo",
+     "a média de duração de trabalho não ultrapasse o limite constitucional de 42 horas",
+     "A duração habitual do trabalho dessas categorias poderá, excepcionalmente, ser compensada mediante convenção ou acordo coletivo de trabalho"
+    ]
+   },
+   "titulo_yt": "Fim da escala 6x1: categorias com regra diferente 🚨 #shorts",
+   "titulo_curto": "Fim da 6x1: quem tem regra especial na jornada?",
+   "descricao_yt": "O governo publicou as regras para as categorias com jornada especial depois do fim da escala 6x1. Veja se a sua profissão está na lista, sem opinião de partido: só a conta.\n\nSua profissão está na lista? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Trabalho e Emprego, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #escala6x1 #trabalho #shorts",
+   "legenda": "O governo publicou as regras para as categorias com jornada especial depois do fim da escala 6x1. Sua profissão está na lista?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Trabalho e Emprego (04/12/2026).\n\n#plantaodotiao #escala6x1 #trabalho #jornada #seubolso",
+   "legenda_curta": "O governo publicou as regras para as categorias com jornada especial depois do fim da escala 6x1. Sua profissão está na lista? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "escala 6x1",
+    "jornada de trabalho",
+    "folga",
+    "trabalho",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Saiu uma portaria nova depois do fim da escala seis por um. Ela diz que algumas profissões têm regra diferente. A sua está na lista?",
+     "tela": "Saiu uma portaria nova depois do fim da escala 6x1. Ela diz que algumas profissões têm regra diferente. A sua está na lista?"
+    },
+    {
+     "fala": "A portaria do Ministério do Trabalho saiu quinta-feira no Diário Oficial da União. Ela vale para as atividades chamadas de regimes especiais.",
+     "tela": "A portaria do Ministério do Trabalho saiu quinta-feira no Diário Oficial da União. Ela vale para as atividades chamadas de regimes especiais."
+    },
+    {
+     "fala": "Entram telefonistas, operadores de teleatendimento e de telemarketing e trabalhadores de minas de subsolo. Também artistas e técnicos de espetáculos, radialistas, jornalistas e auxiliares do transporte aéreo.",
+     "tela": "Entram telefonistas, operadores de teleatendimento e de telemarketing e trabalhadores de minas de subsolo. Também artistas e técnicos de espetáculos, radialistas, jornalistas e auxiliares do transporte aéreo."
+    },
+    {
+     "fala": "Para essas categorias, a compensação de horário pode ser combinada por convenção ou acordo coletivo, e tem de garantir o controle dos riscos do trabalho.",
+     "tela": "Para essas categorias, a compensação de horário pode ser combinada por convenção ou acordo coletivo, e tem de garantir o controle dos riscos do trabalho."
+    },
+    {
+     "fala": "Mas tem um limite: a média da jornada não pode passar de quarenta e duas horas por semana, o teto da Constituição.",
+     "tela": "Mas tem um limite: a média da jornada não pode passar de 42 horas por semana, o teto da Constituição."
+    },
+    {
+     "fala": "Sua profissão está na lista? Comenta SIM ou NÃO!",
+     "tela": "Sua profissão está na lista? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que muda nas pausas e intervalos dessas categorias, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que muda nas pausas e intervalos dessas categorias, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Saiu regra nova depois do *fim da 6x1*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "A *SUA* profissão está na lista?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "Quem fez e onde saiu",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Ministério do Trabalho",
+       "valor": "portaria",
+       "linha": 1,
+       "palavra": 5
+      },
+      {
+       "emoji": "📰",
+       "t": "Diário Oficial",
+       "valor": "quinta-feira",
+       "linha": 1,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 1,
+     "tipo": "lista",
+     "titulo": "REGIMES ESPECIAIS",
+     "itens": [
+      {
+       "t": "Telefonistas",
+       "ok": true,
+       "linha": 2,
+       "palavra": 1
+      },
+      {
+       "t": "Teleatendimento e telemarketing",
+       "ok": true,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "t": "Minas de subsolo",
+       "ok": true,
+       "linha": 2,
+       "palavra": 10
+      },
+      {
+       "t": "Artistas, radialistas, jornalistas",
+       "ok": true,
+       "linha": 2,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Como a compensação funciona",
+     "cards": [
+      {
+       "emoji": "🤝",
+       "t": "Acordo coletivo",
+       "valor": "pode combinar",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "emoji": "🦺",
+       "t": "Riscos do trabalho",
+       "valor": "controle",
+       "ok": true,
+       "linha": 3,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Média da jornada por semana",
+     "de": "até 42h",
+     "para": "acima de 42h",
+     "rotuloDe": "pode",
+     "rotuloPara": "não pode",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 42,
+     "antes": "",
+     "depois": "h",
+     "rotulo": "teto da média de jornada por semana",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Sua profissão está na lista?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "O que muda nas pausas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}

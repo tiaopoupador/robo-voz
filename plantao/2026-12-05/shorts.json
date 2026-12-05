@@ -1,0 +1,484 @@
+{
+ "data": "2026-12-05",
+ "texto": "plantao-2026-12-05.txt",
+ "tela": [
+  "Os golpes digitais custaram até R$ 57,8 bilhões à economia do Brasil em 12 meses. Quem paga essa conta?",
+  "É o que mostra um estudo do Instituto Nacional de Combate ao Cibercrime e Terrorismo, divulgado nesta sexta-feira.",
+  "Até R$ 45,8 bilhões são prejuízo das empresas brasileiras. E R$ 16,2 bilhões é o que os brasileiros deixaram de gastar por causa de golpe.",
+  "Aviso do estudo: esses dois valores vêm de métodos diferentes e não devem ser somados.",
+  "E o estrago passa do prejuízo direto. Segundo o estudo, os ataques atrapalham a produção, o consumo, os empregos e a renda no país.",
+  "Você já viu alguém cair em golpe digital? Comenta SIM ou NÃO!",
+  "E se quiser saber o que o estudo diz sobre as empresas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "Saiu uma portaria nova depois do fim da escala 6x1. Ela diz que algumas profissões têm regra diferente. A sua está na lista?",
+  "A portaria do Ministério do Trabalho saiu quinta-feira no Diário Oficial da União. Ela vale para as atividades chamadas de regimes especiais.",
+  "Entram telefonistas, operadores de teleatendimento e de telemarketing e trabalhadores de minas de subsolo. Também artistas e técnicos de espetáculos, radialistas, jornalistas e auxiliares do transporte aéreo.",
+  "Para essas categorias, a compensação de horário pode ser combinada por convenção ou acordo coletivo, e tem de garantir o controle dos riscos do trabalho.",
+  "Mas tem um limite: a média da jornada não pode passar de 42 horas por semana, o teto da Constituição.",
+  "Sua profissão está na lista? Comenta SIM ou NÃO!",
+  "E se quiser saber o que muda nas pausas e intervalos dessas categorias, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O dólar passou de R$ 5,70 e subiu 3,5% só nesta semana. Por que ele não para de subir?",
+  "Sexta-feira ele fechou a R$ 5,70. Foi o quinto dia seguido de alta. No ano, já subiu quase 4%.",
+  "A bolsa foi no sentido contrário. O Ibovespa caiu 0,25%, o quarto dia seguido de queda.",
+  "E por que sobe? A Agência Brasil conta que os investidores estão cautelosos com a política fiscal do país. Por isso, o dólar sofre pressão.",
+  "E o petróleo, que mexe com a gasolina, fechou em queda. O Brent teve baixa de 1,41%.",
+  "O dólar pesa no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber por que a bolsa caiu quatro dias seguidos, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-05/fontes.md",
+ "shorts": [
+  {
+   "id": "01-cibercrime-golpes",
+   "titulo": "Golpe digital: R$ 57,8 bilhões de prejuízo. Quem paga? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Golpe digital custou *R$ 57,8 bi*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 57.8,
+     "antes": "até R$ ",
+     "depois": " bi",
+     "rotulo": "de prejuízo em 12 meses",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Quem paga essa *conta*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "QUEM FEZ O ESTUDO",
+     "itens": [
+      {
+       "t": "Instituto de Combate ao Cibercrime",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Divulgado na sexta-feira",
+       "ok": true,
+       "linha": 1,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Prejuízo por golpe digital (R$ bi)",
+     "barras": [
+      {
+       "rotulo": "empresas",
+       "valor": 45.8,
+       "txt": "até R$ 45,8 bi"
+      },
+      {
+       "rotulo": "consumo",
+       "valor": 16.2,
+       "txt": "R$ 16,2 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Gente que deixou de gastar!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Atenção: *não* some os dois valores!",
+     "emoji": "⚠️"
+    },
+    {
+     "linha": 4,
+     "palavra": 11,
+     "tipo": "cards",
+     "titulo": "O que os golpes atingem",
+     "cards": [
+      {
+       "emoji": "🏭",
+       "t": "Produção",
+       "valor": "atrapalha",
+       "ok": false,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "emoji": "🛒",
+       "t": "Consumo",
+       "valor": "cai",
+       "ok": false,
+       "linha": 4,
+       "palavra": 15
+      },
+      {
+       "emoji": "💼",
+       "t": "Empregos e renda",
+       "valor": "sofrem",
+       "ok": false,
+       "linha": 4,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já viu alguém cair em golpe?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "O que o estudo diz das empresas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 18,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-escala-6x1-regimes-especiais",
+   "titulo": "Fim da escala 6x1: categorias com regra diferente 🚨 #shorts",
+   "linhas": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Saiu regra nova depois do *fim da 6x1*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "A *SUA* profissão está na lista?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "Quem fez e onde saiu",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Ministério do Trabalho",
+       "valor": "portaria",
+       "linha": 1,
+       "palavra": 5
+      },
+      {
+       "emoji": "📰",
+       "t": "Diário Oficial",
+       "valor": "quinta-feira",
+       "linha": 1,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 1,
+     "tipo": "lista",
+     "titulo": "REGIMES ESPECIAIS",
+     "itens": [
+      {
+       "t": "Telefonistas",
+       "ok": true,
+       "linha": 2,
+       "palavra": 1
+      },
+      {
+       "t": "Teleatendimento e telemarketing",
+       "ok": true,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "t": "Minas de subsolo",
+       "ok": true,
+       "linha": 2,
+       "palavra": 10
+      },
+      {
+       "t": "Artistas, radialistas, jornalistas",
+       "ok": true,
+       "linha": 2,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Como a compensação funciona",
+     "cards": [
+      {
+       "emoji": "🤝",
+       "t": "Acordo coletivo",
+       "valor": "pode combinar",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "emoji": "🦺",
+       "t": "Riscos do trabalho",
+       "valor": "controle",
+       "ok": true,
+       "linha": 3,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Média da jornada por semana",
+     "de": "até 42h",
+     "para": "acima de 42h",
+     "rotuloDe": "pode",
+     "rotuloPara": "não pode",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 42,
+     "antes": "",
+     "depois": "h",
+     "rotulo": "teto da média de jornada por semana",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Sua profissão está na lista?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "O que muda nas pausas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "03-dolar-5-70",
+   "titulo": "Dólar passa de R$ 5,70: por que ele sobe e o que pesa? 💵 #shorts",
+   "linhas": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O *dólar* passou de R$ 5,70",
+     "emoji": "💵"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 3.5,
+     "antes": "+",
+     "depois": "%",
+     "rotulo": "de alta do dólar na semana",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Por que ele *não para* de subir?",
+     "emoji": "📈"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Dólar fechou sexta-feira em",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Dólar",
+       "valor": "R$ 5,70",
+       "ok": false,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "emoji": "📅",
+       "t": "Dias seguidos de alta",
+       "valor": "5",
+       "ok": false,
+       "linha": 1,
+       "palavra": 11
+      },
+      {
+       "emoji": "🗓️",
+       "t": "Alta no ano",
+       "valor": "quase 4%",
+       "ok": false,
+       "linha": 1,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 5,
+     "tipo": "compara",
+     "titulo": "Quem foi para onde na sexta",
+     "de": "+0,39%",
+     "para": "-0,25%",
+     "rotuloDe": "dólar",
+     "rotuloPara": "Ibovespa",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 7,
+     "tipo": "lista",
+     "titulo": "O QUE PRESSIONA O DÓLAR",
+     "itens": [
+      {
+       "t": "Cautela com a política fiscal",
+       "ok": false,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "t": "Investidores mais cautelosos",
+       "ok": false,
+       "linha": 3,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Petróleo: variação no dia",
+     "barras": [
+      {
+       "rotulo": "Brent",
+       "valor": 1.41,
+       "txt": "-1,41%"
+      },
+      {
+       "rotulo": "WTI",
+       "valor": 1.43,
+       "txt": "-1,43%"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Petróleo em queda",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "O dólar pesa no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Por que a bolsa caiu 4 dias? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 21,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
