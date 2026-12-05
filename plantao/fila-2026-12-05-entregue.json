@@ -1,0 +1,44 @@
+[
+ {
+  "id": "plantao-01-cibercrime-golpes",
+  "quando": "2026-12-05T14:29:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/IMnU1qosY98",
+   "instagram-story": "agendado 14:33",
+   "facebook-story": "agendado 14:36",
+   "instagram": "agendado 14:31",
+   "facebook": "agendado 14:34",
+   "zernio-tiktok": "agendado 14:38",
+   "pinterest": "agendado 14:42",
+   "bluesky": "agendado 14:46"
+  }
+ },
+ {
+  "id": "plantao-02-escala-6x1-regimes-especiais",
+  "quando": "2026-12-05T14:30:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/WZEoGGaIykQ",
+   "instagram-story": "agendado 14:34",
+   "facebook-story": "agendado 14:37",
+   "instagram": "agendado 14:32",
+   "facebook": "agendado 14:35",
+   "zernio-tiktok": "agendado 14:39",
+   "pinterest": "agendado 14:43",
+   "bluesky": "agendado 14:47"
+  }
+ },
+ {
+  "id": "plantao-03-dolar-5-70",
+  "quando": "2026-12-05T18:30:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/cS1WetRf9qs",
+   "instagram-story": "agendado 18:34",
+   "facebook-story": "agendado 18:37",
+   "instagram": "agendado 18:32",
+   "facebook": "agendado 18:35",
+   "zernio-tiktok": "agendado 18:39",
+   "pinterest": "agendado 18:43",
+   "bluesky": "agendado 18:47"
+  }
+ }
+]
