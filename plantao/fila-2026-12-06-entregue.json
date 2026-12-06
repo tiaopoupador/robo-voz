@@ -1,0 +1,44 @@
+[
+ {
+  "id": "plantao-01-fim-6x1-jornadas",
+  "quando": "2026-12-06T14:32:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/MC_ZkAjRKHg",
+   "instagram-story": "agendado 14:36",
+   "facebook-story": "agendado 14:39",
+   "instagram": "agendado 14:34",
+   "facebook": "agendado 14:37",
+   "zernio-tiktok": "agendado 14:41",
+   "pinterest": "agendado 14:45",
+   "bluesky": "agendado 14:49"
+  }
+ },
+ {
+  "id": "plantao-02-balanca-comercial",
+  "quando": "2026-12-06T14:33:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/Oy5nyT4MGY8",
+   "instagram-story": "agendado 14:37",
+   "facebook-story": "agendado 14:40",
+   "instagram": "agendado 14:35",
+   "facebook": "agendado 14:38",
+   "zernio-tiktok": "agendado 14:42",
+   "pinterest": "agendado 14:46",
+   "bluesky": "agendado 14:50"
+  }
+ },
+ {
+  "id": "plantao-03-pobreza-ibge",
+  "quando": "2026-12-06T18:30:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/twxIUGzx2gM",
+   "instagram-story": "agendado 18:34",
+   "facebook-story": "agendado 18:37",
+   "instagram": "agendado 18:32",
+   "facebook": "agendado 18:35",
+   "zernio-tiktok": "agendado 18:39",
+   "pinterest": "agendado 18:43",
+   "bluesky": "agendado 18:47"
+  }
+ }
+]
