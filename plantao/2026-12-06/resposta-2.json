@@ -1,0 +1,350 @@
+{
+ "shorts": [
+  {
+   "id": "01-dolar-semana",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana"
+    ],
+    "trechos": [
+     "O mercado financeiro brasileiro encerrou esta sexta-feira (4) com dólar acima de R$ 5,70",
+     "acumulou valorização de 3,5% na semana",
+     "dólar à vista: R$ 5,7084 (+0,39%)",
+     "A cautela dos investidores em relação à política fiscal brasileira continuou pressionando o câmbio."
+    ]
+   },
+   "titulo_yt": "Dólar acima de R$ 5,70 e 3,5% em uma semana: pesa no bolso? 💵 #shorts",
+   "titulo_curto": "Dólar sobe 3,5% na semana: pesa no bolso?",
+   "descricao_yt": "O dólar fechou a semana acima de R$ 5,70, com alta de 3,5%. O que isso significa para o seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do mercado financeiro, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #dolar #economia #shorts",
+   "legenda": "O dólar fechou a semana acima de R$ 5,70, com alta de 3,5%. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (04/12/2026).\n\n#plantaodotiao #dolar #economia #cambio #seubolso",
+   "legenda_curta": "O dólar fechou a semana acima de R$ 5,70, com alta de 3,5%. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar",
+    "câmbio",
+    "economia",
+    "bolsa de valores",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar passou de cinco reais e setenta e subiu três e meio por cento numa semana só. E isso pode mexer no seu bolso.",
+     "tela": "O dólar passou de R$ 5,70 e subiu 3,5% numa semana só. E isso pode mexer no seu bolso."
+    },
+    {
+     "fala": "Na sexta-feira, ele fechou a cinco reais e setenta centavos. Foi o quinto dia seguido de alta.",
+     "tela": "Na sexta-feira, ele fechou a R$ 5,70. Foi o quinto dia seguido de alta."
+    },
+    {
+     "fala": "E a bolsa caiu pelo quarto dia seguido: zero vírgula vinte e cinco por cento, perto de cento e setenta mil pontos.",
+     "tela": "E a bolsa caiu pelo quarto dia seguido: 0,25%, perto de 170 mil pontos."
+    },
+    {
+     "fala": "E por que o dólar sobe? Os investidores estão desconfiados da política fiscal do Brasil e esperam novas medidas de ajuste das contas.",
+     "tela": "E por que o dólar sobe? Os investidores estão desconfiados da política fiscal do Brasil e esperam novas medidas de ajuste das contas."
+    },
+    {
+     "fala": "Presta atenção: o que a gente compra lá de fora fica mais caro quando o dólar sobe. Aí a conta pode chegar no seu bolso.",
+     "tela": "Presta atenção: o que a gente compra lá de fora fica mais caro quando o dólar sobe. Aí a conta pode chegar no seu bolso."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que o mercado espera do ajuste das contas, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que o mercado espera do ajuste das contas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O *dólar* passou de R$ 5,70",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 3.5,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "alta do dólar na semana",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 20,
+     "tipo": "manchete",
+     "texto": "Isso pode mexer no *SEU BOLSO*",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 5.7084,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "dólar na sexta-feira",
+     "cor": "vermelho",
+     "casas": 4
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Bolsa: queda de 0,25% no dia",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "fechamento",
+       "valor": 170,
+       "txt": "170 mil pts"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Quarta queda seguida",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "POR QUE O DÓLAR SOBE",
+     "itens": [
+      {
+       "t": "Dúvida sobre as contas do governo",
+       "ok": false,
+       "linha": 3,
+       "palavra": 7
+      },
+      {
+       "t": "Mercado espera novo ajuste",
+       "ok": false,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quando o dólar sobe",
+     "cards": [
+      {
+       "emoji": "✈️",
+       "t": "O que vem de fora",
+       "valor": "mais caro",
+       "ok": false,
+       "linha": 4,
+       "palavra": 5
+      },
+      {
+       "emoji": "🛒",
+       "t": "Seu bolso",
+       "valor": "pode sentir",
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 3,
+     "tipo": "pergunta",
+     "texto": "O que o mercado espera? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 19,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-pobreza-ibge",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica"
+    ],
+    "trechos": [
+     "O percentual de pessoas consideradas pobres no Brasil caiu para 24,8% em 2025, o menor índice da série histórica, iniciada em 2012.",
+     "No ano passado, havia 52,8 milhões de pobres no Brasil, 3,4 milhões a menos do que em 2024.",
+     "US$ 8,30 = R$ 773 mensais per capita em 2025",
+     "a proporção de pobres passando de 24,8% para 30,1%, em 2025"
+    ]
+   },
+   "titulo_yt": "Pobreza no Brasil cai ao menor nível: 3,4 milhões a menos 📉 #shorts",
+   "titulo_curto": "Pobreza cai ao menor nível: o que o IBGE mostra",
+   "descricao_yt": "O IBGE mostrou que a pobreza no Brasil caiu para 24,8%, o menor nível desde 2012. O que isso diz sobre o bolso, sem opinião de partido: só a conta.\n\nVocê sente isso no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #ibge #pobreza #shorts",
+   "legenda": "O IBGE mostrou que a pobreza no Brasil caiu para 24,8% em 2025, o menor nível da série. Você sente isso no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE (04/12/2026).\n\n#plantaodotiao #ibge #pobreza #economia #seubolso",
+   "legenda_curta": "O IBGE mostrou que a pobreza no Brasil caiu para 24,8% em 2025, o menor nível da série. Você sente isso no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "IBGE",
+    "pobreza",
+    "renda",
+    "programas sociais",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A pobreza no Brasil caiu para o menor nível da história da pesquisa do IBGE: vinte e quatro vírgula oito por cento. E você, sentiu isso no bolso?",
+     "tela": "A pobreza no Brasil caiu para o menor nível da história da pesquisa do IBGE: 24,8%. E você, sentiu isso no bolso?"
+    },
+    {
+     "fala": "São cinquenta e dois milhões e oitocentas mil pessoas pobres em dois mil e vinte e cinco. Três milhões e quatrocentas mil a menos do que em dois mil e vinte e quatro.",
+     "tela": "São 52,8 milhões de pessoas pobres em 2025. 3,4 milhões a menos do que em 2024."
+    },
+    {
+     "fala": "Mas a extrema pobreza não caiu de forma significativa: ficou em quatro vírgula seis por cento, perto de nove milhões e setecentas mil pessoas.",
+     "tela": "Mas a extrema pobreza não caiu de forma significativa: ficou em 4,6%, perto de 9,7 milhões de pessoas."
+    },
+    {
+     "fala": "E o IBGE calculou o efeito dos programas sociais: sem eles, a pobreza iria de vinte e quatro vírgula oito para trinta vírgula um por cento.",
+     "tela": "E o IBGE calculou o efeito dos programas sociais: sem eles, a pobreza iria de 24,8% para 30,1%."
+    },
+    {
+     "fala": "Quer dizer: sem os benefícios, a extrema pobreza seria onze por cento, e não quatro vírgula seis.",
+     "tela": "Quer dizer: sem os benefícios, a extrema pobreza seria 11%, e não 4,6%."
+    },
+    {
+     "fala": "Você sente essa melhora no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Você sente essa melhora no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quanto o IBGE considera pobreza por mês, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quanto o IBGE considera pobreza por mês, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A *pobreza* caiu ao menor nível",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 24.8,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "da população pobre em 2025",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 22,
+     "tipo": "manchete",
+     "texto": "Você sentiu no *SEU BOLSO*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 52.8,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de pessoas pobres em 2025",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Extrema pobreza em 2025",
+     "cards": [
+      {
+       "emoji": "📊",
+       "t": "Da população",
+       "valor": "4,6%",
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "emoji": "👥",
+       "t": "Pessoas",
+       "valor": "9,7 mi",
+       "linha": 2,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "compara",
+     "titulo": "Pobreza sem programas sociais",
+     "de": "24,8%",
+     "para": "30,1%",
+     "rotuloDe": "com benefícios",
+     "rotuloPara": "sem benefícios",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Extrema pobreza sem benefícios",
+     "de": "4,6%",
+     "para": "11%",
+     "rotuloDe": "com benefícios",
+     "rotuloPara": "sem benefícios",
+     "ruim": true
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você sente essa melhora no bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 3,
+     "tipo": "pergunta",
+     "texto": "Quanto é pobreza por mês? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "data": "2026-12-06",
+ "texto": "plantao-2026-12-06.txt",
+ "tela": [
+  "Saiu uma portaria no Diário Oficial com regras para 6 profissões depois do fim da escala 6x1. Será que a sua está na lista?",
+  "São 6 grupos: telefonistas, teleatendimento e telemarketing, mineiros de subsolo, artistas e técnicos de espetáculos, radialistas e jornalistas, e serviços de apoio ao transporte aéreo.",
+  "A jornada deles pode ser compensada por convenção ou acordo coletivo, mas a média não pode passar de 42 horas por semana.",
+  "E o repouso semanal de 2 dias continua garantido, como manda a nova regra.",
+  "Também precisam ser preservadas as pausas e os intervalos de cada atividade, e os riscos do trabalho têm de continuar controlados.",
+  "Seu trabalho está nessa lista? Comenta SIM ou NÃO!",
+  "E se quiser saber como funciona o acordo coletivo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O Brasil vendeu para o mundo US$ 35 bilhões em novembro, 24% a mais. Mas o que isso tem a ver com você?",
+  "Quando a gente vende mais do que compra, sobra dinheiro. O saldo foi de US$ 7,66 bilhões.",
+  "É 33% a mais do que em novembro do ano passado, e o segundo melhor novembro desde 1989.",
+  "O Brasil também comprou mais de fora: US$ 27,37 bilhões, 22% a mais.",
+  "O que puxou foram os preços do petróleo, dos combustíveis, dos cereais e do milho. Ou seja, o que o Brasil vende ficou mais valioso.",
+  "Isso chega no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber o que o Brasil mais vendeu, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "A pobreza no Brasil caiu para o menor nível da história da pesquisa do IBGE: 24,8%. E você, sentiu isso no bolso?",
+  "São 52,8 milhões de pessoas pobres em 2025. 3,4 milhões a menos do que em 2024.",
+  "Mas a extrema pobreza não caiu de forma significativa: ficou em 4,6%, perto de 9,7 milhões de pessoas.",
+  "E o IBGE calculou o efeito dos programas sociais: sem eles, a pobreza iria de 24,8% para 30,1%.",
+  "Quer dizer: sem os benefícios, a extrema pobreza seria 11%, e não 4,6%.",
+  "Você sente essa melhora no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber quanto o IBGE considera pobreza por mês, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-06/fontes.md",
+ "shorts": [
+  {
+   "id": "01-fim-6x1-jornadas",
+   "titulo": "Fim da escala 6x1: portaria muda a jornada de 6 profissões 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Portaria muda a *jornada* de 6 profissões",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 6,
+     "antes": "",
+     "depois": " profissões",
+     "rotulo": "com regra especial depois do fim da 6x1",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 17,
+     "tipo": "manchete",
+     "texto": "A *SUA* está na lista?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Quem tem regra especial",
+     "cards": [
+      {
+       "emoji": "📞",
+       "t": "Telemarketing",
+       "valor": "regra própria",
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "emoji": "⛏️",
+       "t": "Mineiros",
+       "valor": "regra própria",
+       "linha": 1,
+       "palavra": 10
+      },
+      {
+       "emoji": "🎙️",
+       "t": "Radialistas",
+       "valor": "regra própria",
+       "linha": 1,
+       "palavra": 18
+      },
+      {
+       "emoji": "✈️",
+       "t": "Apoio aéreo",
+       "valor": "regra própria",
+       "linha": 1,
+       "palavra": 24
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 13,
+     "tipo": "compara",
+     "titulo": "Média semanal de trabalho",
+     "de": "6x1",
+     "para": "até 42 h",
+     "rotuloDe": "antes",
+     "rotuloPara": "limite da média",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "CONTINUA GARANTIDO",
+     "itens": [
+      {
+       "t": "Dois dias de repouso",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Regra da nova emenda",
+       "ok": true,
+       "linha": 3,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "TEM DE SER PRESERVADO",
+     "itens": [
+      {
+       "t": "Pausas e intervalos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "t": "Controle dos riscos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Seu trabalho está nessa lista?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Como funciona o acordo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-balanca-comercial",
+   "titulo": "Brasil vendeu US$ 35 bilhões lá fora em novembro: e o seu bolso? 💵 #shorts",
+   "linhas": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O Brasil *vendeu* US$ 35 bilhões",
+     "emoji": "🚢"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 35,
+     "antes": "US$ ",
+     "depois": " bi",
+     "rotulo": "exportações em novembro",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 19,
+     "tipo": "manchete",
+     "texto": "E o que isso tem a ver com *VOCÊ*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 7.66,
+     "antes": "US$ ",
+     "depois": " bi",
+     "rotulo": "saldo de novembro",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Saldo da balança em novembro",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "2025",
+       "valor": 5.76,
+       "txt": "US$ 5,76 bi"
+      },
+      {
+       "rotulo": "2026",
+       "valor": 7.66,
+       "txt": "US$ 7,66 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "33% a mais!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Importações em novembro",
+     "de": "US$ 27,37 bi",
+     "para": "+ 22%",
+     "rotuloDe": "Brasil comprou",
+     "rotuloPara": "sobre 2025",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 7,
+     "tipo": "cards",
+     "titulo": "O que puxou o resultado",
+     "cards": [
+      {
+       "emoji": "🛢️",
+       "t": "Petróleo",
+       "valor": "preço subiu",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "⛽",
+       "t": "Combustíveis",
+       "valor": "preço subiu",
+       "ok": true,
+       "linha": 4,
+       "palavra": 11
+      },
+      {
+       "emoji": "🌽",
+       "t": "Milho e cereais",
+       "valor": "preço subiu",
+       "ok": true,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso chega no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "O que o Brasil mais vendeu? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 19,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "03-pobreza-ibge",
+   "titulo": "Pobreza no Brasil cai ao menor nível: 3,4 milhões a menos 📉 #shorts",
+   "linhas": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A *pobreza* caiu ao menor nível",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 24.8,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "da população pobre em 2025",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 22,
+     "tipo": "manchete",
+     "texto": "Você sentiu no *SEU BOLSO*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 52.8,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de pessoas pobres em 2025",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Extrema pobreza em 2025",
+     "cards": [
+      {
+       "emoji": "📊",
+       "t": "Da população",
+       "valor": "4,6%",
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "emoji": "👥",
+       "t": "Pessoas",
+       "valor": "9,7 mi",
+       "linha": 2,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "compara",
+     "titulo": "Pobreza sem programas sociais",
+     "de": "24,8%",
+     "para": "30,1%",
+     "rotuloDe": "com benefícios",
+     "rotuloPara": "sem benefícios",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Extrema pobreza sem benefícios",
+     "de": "4,6%",
+     "para": "11%",
+     "rotuloDe": "com benefícios",
+     "rotuloPara": "sem benefícios",
+     "ruim": true
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você sente essa melhora no bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 3,
+     "tipo": "pergunta",
+     "texto": "Quanto é pobreza por mês? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

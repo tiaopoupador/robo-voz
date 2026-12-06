@@ -1,0 +1,732 @@
+{
+ "shorts": [
+  {
+   "id": "01-dolar-semana",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana"
+    ],
+    "trechos": [
+     "O mercado financeiro brasileiro encerrou esta sexta-feira (4) com dólar acima de R$ 5,70",
+     "acumulou valorização de 3,5% na semana",
+     "dólar à vista: R$ 5,7084 (+0,39%)",
+     "A cautela dos investidores em relação à política fiscal brasileira continuou pressionando o câmbio."
+    ]
+   },
+   "titulo_yt": "Dólar acima de R$ 5,70 e 3,5% em uma semana: pesa no bolso? 💵 #shorts",
+   "titulo_curto": "Dólar sobe 3,5% na semana: pesa no bolso?",
+   "descricao_yt": "O dólar fechou a semana acima de R$ 5,70, com alta de 3,5%. O que isso significa para o seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do mercado financeiro, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #dolar #economia #shorts",
+   "legenda": "O dólar fechou a semana acima de R$ 5,70, com alta de 3,5%. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (04/12/2026).\n\n#plantaodotiao #dolar #economia #cambio #seubolso",
+   "legenda_curta": "O dólar fechou a semana acima de R$ 5,70, com alta de 3,5%. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar",
+    "câmbio",
+    "economia",
+    "bolsa de valores",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar passou de cinco reais e setenta e subiu três e meio por cento numa semana só. E isso pode mexer no seu bolso.",
+     "tela": "O dólar passou de R$ 5,70 e subiu 3,5% numa semana só. E isso pode mexer no seu bolso."
+    },
+    {
+     "fala": "Na sexta-feira, ele fechou a cinco reais e setenta centavos. Foi o quinto dia seguido de alta.",
+     "tela": "Na sexta-feira, ele fechou a R$ 5,70. Foi o quinto dia seguido de alta."
+    },
+    {
+     "fala": "E a bolsa caiu pelo quarto dia seguido: zero vírgula vinte e cinco por cento, perto de cento e setenta mil pontos.",
+     "tela": "E a bolsa caiu pelo quarto dia seguido: 0,25%, perto de 170 mil pontos."
+    },
+    {
+     "fala": "E por que o dólar sobe? Os investidores estão desconfiados da política fiscal do Brasil e esperam novas medidas de ajuste das contas.",
+     "tela": "E por que o dólar sobe? Os investidores estão desconfiados da política fiscal do Brasil e esperam novas medidas de ajuste das contas."
+    },
+    {
+     "fala": "Presta atenção: o que a gente compra lá de fora fica mais caro quando o dólar sobe. Aí a conta pode chegar no seu bolso.",
+     "tela": "Presta atenção: o que a gente compra lá de fora fica mais caro quando o dólar sobe. Aí a conta pode chegar no seu bolso."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que o mercado espera do ajuste das contas, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que o mercado espera do ajuste das contas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O *dólar* passou de R$ 5,70",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 3.5,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "alta do dólar na semana",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 20,
+     "tipo": "manchete",
+     "texto": "Isso pode mexer no *SEU BOLSO*",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 5.7,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "dólar na sexta-feira",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Bolsa: queda de 0,25% no dia",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "fechamento",
+       "valor": 170,
+       "txt": "170 mil pts"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Quarta queda seguida",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "POR QUE O DÓLAR SOBE",
+     "itens": [
+      {
+       "t": "Dúvida sobre as contas do governo",
+       "ok": false,
+       "linha": 3,
+       "palavra": 7
+      },
+      {
+       "t": "Mercado espera novo ajuste",
+       "ok": false,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quando o dólar sobe",
+     "cards": [
+      {
+       "emoji": "✈️",
+       "t": "O que vem de fora",
+       "valor": "mais caro",
+       "ok": false,
+       "linha": 4,
+       "palavra": 5
+      },
+      {
+       "emoji": "🛒",
+       "t": "Seu bolso",
+       "valor": "pode sentir",
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 3,
+     "tipo": "pergunta",
+     "texto": "O que o mercado espera? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 19,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-fim-6x1-jornadas",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais"
+    ],
+    "trechos": [
+     "Portaria do Ministério do Trabalho e Emprego publicada nesta quinta-feira (3) no Diário Oficial da União estabelece regras para atividades consideradas regimes especiais",
+     "telefonistas; operadores de teleatendimento ou telemarketing; trabalhadores em minas de subsolo; artistas e técnicos em espetáculos de diversões; radialistas e jornalistas; trabalhadores em serviços auxiliares de transporte aéreo",
+     "a média de duração de trabalho não ultrapasse o limite constitucional de 42 horas"
+    ]
+   },
+   "titulo_yt": "Fim da escala 6x1: portaria muda a jornada de 6 profissões 🚨 #shorts",
+   "titulo_curto": "Fim da 6x1: a portaria que muda 6 jornadas",
+   "descricao_yt": "Portaria do Ministério do Trabalho define regras para jornadas especiais depois do fim da escala 6x1. Seu trabalho está na lista? Sem opinião de partido: só a conta.\n\nSeu trabalho está nessa lista? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #escala6x1 #trabalho #shorts",
+   "legenda": "Portaria do Ministério do Trabalho define regras para jornadas especiais depois do fim da escala 6x1. Seu trabalho está nessa lista?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (04/12/2026).\n\n#plantaodotiao #escala6x1 #trabalho #jornada #seubolso",
+   "legenda_curta": "Portaria do Ministério do Trabalho define regras para jornadas especiais depois do fim da escala 6x1. Seu trabalho está nessa lista? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "escala 6x1",
+    "jornada de trabalho",
+    "portaria",
+    "trabalhador",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Saiu uma portaria no Diário Oficial com regras para seis profissões depois do fim da escala seis por um. Será que a sua está na lista?",
+     "tela": "Saiu uma portaria no Diário Oficial com regras para 6 profissões depois do fim da escala 6x1. Será que a sua está na lista?"
+    },
+    {
+     "fala": "São seis grupos: telefonistas, teleatendimento e telemarketing, mineiros de subsolo, artistas e técnicos de espetáculos, radialistas e jornalistas, e serviços de apoio ao transporte aéreo.",
+     "tela": "São 6 grupos: telefonistas, teleatendimento e telemarketing, mineiros de subsolo, artistas e técnicos de espetáculos, radialistas e jornalistas, e serviços de apoio ao transporte aéreo."
+    },
+    {
+     "fala": "A jornada deles pode ser compensada por convenção ou acordo coletivo, mas a média não pode passar de quarenta e duas horas por semana.",
+     "tela": "A jornada deles pode ser compensada por convenção ou acordo coletivo, mas a média não pode passar de 42 horas por semana."
+    },
+    {
+     "fala": "E o repouso semanal de dois dias continua garantido, como manda a nova regra.",
+     "tela": "E o repouso semanal de 2 dias continua garantido, como manda a nova regra."
+    },
+    {
+     "fala": "Também precisam ser preservadas as pausas e os intervalos de cada atividade, e os riscos do trabalho têm de continuar controlados.",
+     "tela": "Também precisam ser preservadas as pausas e os intervalos de cada atividade, e os riscos do trabalho têm de continuar controlados."
+    },
+    {
+     "fala": "Seu trabalho está nessa lista? Comenta SIM ou NÃO!",
+     "tela": "Seu trabalho está nessa lista? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como funciona o acordo coletivo, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como funciona o acordo coletivo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Portaria muda a *jornada* de 6 profissões",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 6,
+     "antes": "",
+     "depois": " profissões",
+     "rotulo": "com regra especial depois do fim da 6x1",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 17,
+     "tipo": "manchete",
+     "texto": "A *SUA* está na lista?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Quem tem regra especial",
+     "cards": [
+      {
+       "emoji": "📞",
+       "t": "Telemarketing",
+       "valor": "regra própria",
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "emoji": "⛏️",
+       "t": "Mineiros",
+       "valor": "regra própria",
+       "linha": 1,
+       "palavra": 10
+      },
+      {
+       "emoji": "🎙️",
+       "t": "Radialistas",
+       "valor": "regra própria",
+       "linha": 1,
+       "palavra": 18
+      },
+      {
+       "emoji": "✈️",
+       "t": "Apoio aéreo",
+       "valor": "regra própria",
+       "linha": 1,
+       "palavra": 24
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 13,
+     "tipo": "compara",
+     "titulo": "Média semanal de trabalho",
+     "de": "6x1",
+     "para": "até 42 h",
+     "rotuloDe": "antes",
+     "rotuloPara": "limite da média",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "CONTINUA GARANTIDO",
+     "itens": [
+      {
+       "t": "Dois dias de repouso",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Regra da nova emenda",
+       "ok": true,
+       "linha": 3,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "TEM DE SER PRESERVADO",
+     "itens": [
+      {
+       "t": "Pausas e intervalos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "t": "Controle dos riscos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Seu trabalho está nessa lista?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Como funciona o acordo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-pobreza-ibge",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica"
+    ],
+    "trechos": [
+     "O percentual de pessoas consideradas pobres no Brasil caiu para 24,8% em 2025, o menor índice da série histórica, iniciada em 2012.",
+     "No ano passado, havia 52,8 milhões de pobres no Brasil, 3,4 milhões a menos do que em 2024.",
+     "US$ 8,30 = R$ 773 mensais per capita em 2025",
+     "a proporção de pobres passando de 24,8% para 30,1%, em 2025"
+    ]
+   },
+   "titulo_yt": "Pobreza no Brasil cai ao menor nível: 3,4 milhões a menos 📉 #shorts",
+   "titulo_curto": "Pobreza cai ao menor nível: o que o IBGE mostra",
+   "descricao_yt": "O IBGE mostrou que a pobreza no Brasil caiu para 24,8%, o menor nível desde 2012. O que isso diz sobre o bolso, sem opinião de partido: só a conta.\n\nVocê sente isso no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #ibge #pobreza #shorts",
+   "legenda": "O IBGE mostrou que a pobreza no Brasil caiu para 24,8% em 2025, o menor nível da série. Você sente isso no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE (04/12/2026).\n\n#plantaodotiao #ibge #pobreza #economia #seubolso",
+   "legenda_curta": "O IBGE mostrou que a pobreza no Brasil caiu para 24,8% em 2025, o menor nível da série. Você sente isso no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "IBGE",
+    "pobreza",
+    "renda",
+    "programas sociais",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A pobreza no Brasil caiu para o menor nível da história da pesquisa do IBGE: vinte e quatro vírgula oito por cento. E você, sentiu isso no bolso?",
+     "tela": "A pobreza no Brasil caiu para o menor nível da história da pesquisa do IBGE: 24,8%. E você, sentiu isso no bolso?"
+    },
+    {
+     "fala": "São cinquenta e dois milhões e oitocentas mil pessoas pobres em dois mil e vinte e cinco. Três milhões e quatrocentas mil a menos do que em dois mil e vinte e quatro.",
+     "tela": "São 52,8 milhões de pessoas pobres em 2025. 3,4 milhões a menos do que em 2024."
+    },
+    {
+     "fala": "Mas a extrema pobreza não caiu de forma significativa: ficou em quatro vírgula seis por cento, perto de nove milhões e setecentas mil pessoas.",
+     "tela": "Mas a extrema pobreza não caiu de forma significativa: ficou em 4,6%, perto de 9,7 milhões de pessoas."
+    },
+    {
+     "fala": "E o IBGE calculou o efeito dos programas sociais: sem eles, a pobreza iria de vinte e quatro vírgula oito para trinta vírgula um por cento.",
+     "tela": "E o IBGE calculou o efeito dos programas sociais: sem eles, a pobreza iria de 24,8% para 30,1%."
+    },
+    {
+     "fala": "Quer dizer: sem os benefícios, a extrema pobreza seria onze por cento, e não quatro vírgula seis.",
+     "tela": "Quer dizer: sem os benefícios, a extrema pobreza seria 11%, e não 4,6%."
+    },
+    {
+     "fala": "Você sente essa melhora no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Você sente essa melhora no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quanto o IBGE considera pobreza por mês, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quanto o IBGE considera pobreza por mês, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A *pobreza* caiu ao menor nível",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 24.8,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "da população pobre em 2025",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 22,
+     "tipo": "manchete",
+     "texto": "Você sentiu no *SEU BOLSO*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 8,
+     "tipo": "grafico",
+     "titulo": "Pessoas pobres no Brasil",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "2024",
+       "valor": 56.2,
+       "txt": "56,2 mi"
+      },
+      {
+       "rotulo": "2025",
+       "valor": 52.8,
+       "txt": "52,8 mi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "3,4 milhões a menos!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Extrema pobreza no Brasil",
+     "de": "4,6%",
+     "para": "4,6%",
+     "rotuloDe": "2024",
+     "rotuloPara": "2025",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "compara",
+     "titulo": "Pobreza sem programas sociais",
+     "de": "24,8%",
+     "para": "30,1%",
+     "rotuloDe": "com benefícios",
+     "rotuloPara": "sem benefícios",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Extrema pobreza sem benefícios",
+     "de": "4,6%",
+     "para": "11%",
+     "rotuloDe": "com benefícios",
+     "rotuloPara": "sem benefícios",
+     "ruim": true
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você sente essa melhora no bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 3,
+     "tipo": "pergunta",
+     "texto": "Quanto é pobreza por mês? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 20,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "04-balanca-comercial",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro"
+    ],
+    "trechos": [
+     "A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro, 33% a mais do que o verificado no mesmo mês de 2025 (US$ 5,76 bilhões).",
+     "exportações: US$ 35,04 bilhões (+24,4%)",
+     "importações: US$ 27,37 bilhões (+22,2%)",
+     "Os preços do petróleo, dos combustíveis, de cereais e do milho contribuíram para o resultado."
+    ]
+   },
+   "titulo_yt": "Brasil vendeu US$ 35 bilhões lá fora em novembro: e o seu bolso? 💵 #shorts",
+   "titulo_curto": "Exportações sobem 24%: o que isso muda pra você?",
+   "descricao_yt": "A balança comercial teve o segundo maior saldo para um mês de novembro. O que isso significa na vida de gente comum, sem opinião de partido: só a conta.\n\nIsso chega no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Desenvolvimento, Indústria, Comércio e Serviços, 04/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #balancacomercial #economia #shorts",
+   "legenda": "A balança comercial teve superávit de US$ 7,66 bilhões em novembro, o segundo maior para o mês. Isso chega no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do MDIC (04/12/2026).\n\n#plantaodotiao #balancacomercial #economia #exportacoes #seubolso",
+   "legenda_curta": "A balança comercial teve superávit de US$ 7,66 bilhões em novembro, o segundo maior para o mês. Isso chega no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "balança comercial",
+    "exportações",
+    "economia",
+    "petróleo",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Brasil vendeu para o mundo trinta e cinco bilhões de dólares em novembro, vinte e quatro por cento a mais. Mas o que isso tem a ver com você?",
+     "tela": "O Brasil vendeu para o mundo US$ 35 bilhões em novembro, 24% a mais. Mas o que isso tem a ver com você?"
+    },
+    {
+     "fala": "Quando a gente vende mais do que compra, sobra dinheiro. O saldo foi de sete vírgula sessenta e seis bilhões de dólares.",
+     "tela": "Quando a gente vende mais do que compra, sobra dinheiro. O saldo foi de US$ 7,66 bilhões."
+    },
+    {
+     "fala": "É trinta e três por cento a mais do que em novembro do ano passado, e o segundo melhor novembro desde mil novecentos e oitenta e nove.",
+     "tela": "É 33% a mais do que em novembro do ano passado, e o segundo melhor novembro desde 1989."
+    },
+    {
+     "fala": "O Brasil também comprou mais de fora: vinte e sete vírgula trinta e sete bilhões de dólares, vinte e dois por cento a mais.",
+     "tela": "O Brasil também comprou mais de fora: US$ 27,37 bilhões, 22% a mais."
+    },
+    {
+     "fala": "O que puxou foram os preços do petróleo, dos combustíveis, dos cereais e do milho. Ou seja, o que o Brasil vende ficou mais valioso.",
+     "tela": "O que puxou foram os preços do petróleo, dos combustíveis, dos cereais e do milho. Ou seja, o que o Brasil vende ficou mais valioso."
+    },
+    {
+     "fala": "Isso chega no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso chega no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que o Brasil mais vendeu, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que o Brasil mais vendeu, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O Brasil *vendeu* US$ 35 bilhões",
+     "emoji": "🚢"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 35,
+     "antes": "US$ ",
+     "depois": " bi",
+     "rotulo": "exportações em novembro",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 19,
+     "tipo": "manchete",
+     "texto": "E o que isso tem a ver com *VOCÊ*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 7.66,
+     "antes": "US$ ",
+     "depois": " bi",
+     "rotulo": "saldo de novembro",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Saldo da balança em novembro",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "2025",
+       "valor": 5.76,
+       "txt": "US$ 5,76 bi"
+      },
+      {
+       "rotulo": "2026",
+       "valor": 7.66,
+       "txt": "US$ 7,66 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "33% a mais!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Importações em novembro",
+     "de": "US$ 27,37 bi",
+     "para": "+ 22%",
+     "rotuloDe": "Brasil comprou",
+     "rotuloPara": "sobre 2025",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 7,
+     "tipo": "cards",
+     "titulo": "O que puxou o resultado",
+     "cards": [
+      {
+       "emoji": "🛢️",
+       "t": "Petróleo",
+       "valor": "preço subiu",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "⛽",
+       "t": "Combustíveis",
+       "valor": "preço subiu",
+       "ok": true,
+       "linha": 4,
+       "palavra": 11
+      },
+      {
+       "emoji": "🌽",
+       "t": "Milho e cereais",
+       "valor": "preço subiu",
+       "ok": true,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso chega no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "O que o Brasil mais vendeu? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 19,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}
