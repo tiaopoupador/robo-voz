@@ -1,0 +1,44 @@
+[
+ {
+  "id": "plantao-01-iof-lci-lca",
+  "quando": "2026-12-08T17:41:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/NoKaqNGlbiU",
+   "instagram-story": "agendado 17:45",
+   "facebook-story": "agendado 17:48",
+   "instagram": "agendado 17:43",
+   "facebook": "agendado 17:46",
+   "zernio-tiktok": "agendado 17:50",
+   "pinterest": "agendado 17:54",
+   "bluesky": "agendado 17:58"
+  }
+ },
+ {
+  "id": "plantao-02-pix-recorde",
+  "quando": "2026-12-08T17:42:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/IC-1cv83Hc8",
+   "instagram-story": "agendado 17:46",
+   "facebook-story": "agendado 17:49",
+   "instagram": "agendado 17:44",
+   "facebook": "agendado 17:47",
+   "zernio-tiktok": "agendado 17:51",
+   "pinterest": "agendado 17:55",
+   "bluesky": "agendado 17:59"
+  }
+ },
+ {
+  "id": "plantao-03-comercio-estavel",
+  "quando": "2026-12-08T18:30:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/Lay4OGjq5b4",
+   "instagram-story": "agendado 18:34",
+   "facebook-story": "agendado 18:37",
+   "instagram": "agendado 18:32",
+   "facebook": "agendado 18:35",
+   "zernio-tiktok": "agendado 18:39",
+   "pinterest": "agendado 18:43",
+   "bluesky": "agendado 18:47"
+  }
+ }
+]
