@@ -1,0 +1,810 @@
+{
+ "shorts": [
+  {
+   "id": "01-iof-lci-lca",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"
+    ],
+    "trechos": [
+     "um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA)",
+     "será equivalente a 5% do Imposto de Renda (IR), segundo o ministro da Fazenda, Dario Durigan",
+     "Atualmente, esses investimentos são isentos de Imposto de Renda para pessoas físicas e também não sofrem incidência de IOF",
+     "a tributação passará a alcançar novas operações, mas não os títulos que já foram comprados pelos investidores"
+    ]
+   },
+   "titulo_yt": "LCI e LCA vão pagar imposto? O que muda pra você 🚨 #shorts",
+   "titulo_curto": "LCI e LCA vão pagar imposto? O que muda",
+   "descricao_yt": "O governo prepara a cobrança de IOF sobre novas aplicações em LCI e LCA. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério da Fazenda, 07/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #lci #lca #shorts",
+   "legenda": "O governo prepara IOF sobre novas aplicações em LCI e LCA. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério da Fazenda (07/12/2026).\n\n#plantaodotiao #economia #lci #lca #seubolso",
+   "legenda_curta": "O governo prepara IOF sobre novas aplicações em LCI e LCA. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "LCI",
+    "LCA",
+    "IOF",
+    "imposto de renda",
+    "investimentos",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "LCI e LCA, que não pagam imposto de renda hoje, vão passar a pagar IOF. Isso vai pesar no seu bolso?",
+     "tela": "LCI e LCA, que não pagam imposto de renda hoje, vão passar a pagar IOF. Isso vai pesar no seu bolso?"
+    },
+    {
+     "fala": "Quem avisou foi o ministro da Fazenda, Dario Durigan, no pacote fiscal anunciado ontem. Vem aí um decreto para cobrar o imposto.",
+     "tela": "Quem avisou foi o ministro da Fazenda, Dario Durigan, no pacote fiscal anunciado ontem. Vem aí um decreto para cobrar o imposto."
+    },
+    {
+     "fala": "Hoje, esses títulos são isentos de imposto de renda para pessoa física e também não pagam IOF.",
+     "tela": "Hoje, esses títulos são isentos de imposto de renda para pessoa física e também não pagam IOF."
+    },
+    {
+     "fala": "A alíquota exata ainda não saiu. Mas o ministro disse que vai equivaler a cinco por cento do imposto de renda.",
+     "tela": "A alíquota exata ainda não saiu. Mas o ministro disse que vai equivaler a 5% do imposto de renda."
+    },
+    {
+     "fala": "E a notícia boa: a cobrança vale só para as novas aplicações. Quem já comprou o título não entra nessa conta.",
+     "tela": "E a notícia boa: a cobrança vale só para as novas aplicações. Quem já comprou o título não entra nessa conta."
+    },
+    {
+     "fala": "Você tem dinheiro em LCI ou LCA? Comenta SIM ou NÃO!",
+     "tela": "Você tem dinheiro em LCI ou LCA? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como vai funcionar a cobrança, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como vai funcionar a cobrança, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "LCI e LCA vão pagar *imposto*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "cards",
+     "titulo": "Quem vai pagar IOF?",
+     "cards": [
+      {
+       "emoji": "🏠",
+       "t": "LCI nova",
+       "valor": "paga IOF",
+       "ok": false,
+       "linha": 0,
+       "palavra": 0
+      },
+      {
+       "emoji": "🌾",
+       "t": "LCA nova",
+       "valor": "paga IOF",
+       "ok": false,
+       "linha": 0,
+       "palavra": 2
+      }
+     ]
+    },
+    {
+     "linha": 0,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "Isso vai pesar no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "Quem avisou foi o *ministro da Fazenda*",
+     "emoji": "🎙️"
+    },
+    {
+     "linha": 1,
+     "palavra": 17,
+     "tipo": "lista",
+     "titulo": "O QUE VEM POR AÍ",
+     "itens": [
+      {
+       "t": "Decreto novo",
+       "ok": false,
+       "linha": 1,
+       "palavra": 18
+      },
+      {
+       "t": "Cobrança de IOF",
+       "ok": false,
+       "linha": 1,
+       "palavra": 22
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "IOF sobre LCI e LCA",
+     "de": "isento",
+     "para": "vai pagar",
+     "rotuloDe": "hoje",
+     "rotuloPara": "novas aplicações",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "A alíquota *ainda não saiu*",
+     "emoji": "⏳"
+    },
+    {
+     "linha": 3,
+     "palavra": 16,
+     "tipo": "numero",
+     "ate": 5,
+     "antes": "",
+     "depois": "% do IR",
+     "rotulo": "é o que o IOF vai equivaler",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "QUEM ENTRA NA COBRANÇA",
+     "itens": [
+      {
+       "t": "Aplicação nova",
+       "ok": false,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "t": "Título já comprado",
+       "ok": true,
+       "linha": 4,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você tem LCI ou LCA?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como vai funcionar a cobrança? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 16,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-dolar-bolsa-pacote",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal"
+    ],
+    "trechos": [
+     "O dólar fechou em leve queda nesta segunda-feira (7), cotado a R$ 5,6941",
+     "A bolsa encerrou em baixa de 0,83%, aos 168,8 mil pontos",
+     "pressionado principalmente pelas ações dos grandes bancos, que caíram após o anúncio de aumento de tributos para o setor financeiro",
+     "a moeda norte-americana chegou a recuar mais de 1% durante a manhã, quando atingiu a mínima de R$ 5,6363",
+     "No mercado internacional, o petróleo também terminou o dia em queda, próxima de 2%"
+    ]
+   },
+   "titulo_yt": "Dólar fecha a R$ 5,69 e bancos caem na bolsa: por quê? 💵 #shorts",
+   "titulo_curto": "Dólar a R$ 5,69 e bancos caem na bolsa",
+   "descricao_yt": "O dólar fechou em leve queda e a bolsa recuou depois do pacote fiscal. O que isso diz sobre o seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 07/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #dolar #bolsa #shorts",
+   "legenda": "O dólar fechou a R$ 5,69 e a bolsa caiu depois do pacote fiscal. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (07/12/2026).\n\n#plantaodotiao #economia #dolar #bolsa #seubolso",
+   "legenda_curta": "O dólar fechou a R$ 5,69 e os bancos puxaram a bolsa para baixo depois do pacote fiscal. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar",
+    "bolsa",
+    "ibovespa",
+    "pacote fiscal",
+    "bancos",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar fechou ontem a cinco reais e sessenta e nove, e a bolsa caiu por causa dos bancos. Isso vai pesar no seu bolso?",
+     "tela": "O dólar fechou ontem a R$ 5,69, e a bolsa caiu por causa dos bancos. Isso vai pesar no seu bolso?"
+    },
+    {
+     "fala": "O dólar fechou em leve queda, cotado a cinco reais e sessenta e nove. A baixa foi de zero vírgula vinte e quatro por cento.",
+     "tela": "O dólar fechou em leve queda, cotado a R$ 5,69. A baixa foi de 0,24%."
+    },
+    {
+     "fala": "Mas de manhã ele chegou a cair mais de um por cento, até cinco reais e sessenta e três. Depois o governo apresentou o pacote fiscal e ele recuperou parte da queda.",
+     "tela": "Mas de manhã ele chegou a cair mais de 1%, até R$ 5,63. Depois o governo apresentou o pacote fiscal e ele recuperou parte da queda."
+    },
+    {
+     "fala": "Já a bolsa recuou zero vírgula oitenta e três por cento, e fechou em cento e sessenta e oito mil pontos.",
+     "tela": "Já a bolsa recuou 0,83%, e fechou em 168 mil pontos."
+    },
+    {
+     "fala": "Quem puxou a queda foram as ações dos grandes bancos. Elas caíram depois do anúncio de mais tributos para o setor financeiro.",
+     "tela": "Quem puxou a queda foram as ações dos grandes bancos. Elas caíram depois do anúncio de mais tributos para o setor financeiro."
+    },
+    {
+     "fala": "E o petróleo também fechou em queda, perto de dois por cento. Quando o dólar e o petróleo mexem, o preço lá na frente pode mexer junto.",
+     "tela": "E o petróleo também fechou em queda, perto de 2%. Quando o dólar e o petróleo mexem, o preço lá na frente pode mexer junto."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como foi o dia do petróleo, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como foi o dia do petróleo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dólar a *R$ 5,69* e bancos em queda",
+     "emoji": "💵"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 5.69,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "fechamento do dólar ontem",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 0,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "Isso vai pesar no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 7,
+     "tipo": "compara",
+     "titulo": "Dólar na segunda-feira",
+     "de": "R$ 5,63",
+     "para": "R$ 5,69",
+     "rotuloDe": "mínima da manhã",
+     "rotuloPara": "fechamento",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Dólar: da mínima ao fechamento",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "mínima",
+       "valor": 5.63,
+       "txt": "R$ 5,63"
+      },
+      {
+       "rotulo": "fechou",
+       "valor": 5.69,
+       "txt": "R$ 5,69"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Recuperou parte da queda!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 0.83,
+     "antes": "- ",
+     "depois": "%",
+     "rotulo": "queda da bolsa ontem",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Quem sentiu o dia?",
+     "cards": [
+      {
+       "emoji": "🏦",
+       "t": "Bancos",
+       "valor": "ações caem",
+       "ok": false,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "emoji": "📊",
+       "t": "Bolsa",
+       "valor": "- 0,83%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 0
+      },
+      {
+       "emoji": "🛢️",
+       "t": "Petróleo",
+       "valor": "- 2%",
+       "linha": 5,
+       "palavra": 5
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 15,
+     "tipo": "lista",
+     "titulo": "O QUE PODE MEXER NO PREÇO",
+     "itens": [
+      {
+       "t": "Dólar",
+       "ok": false,
+       "linha": 5,
+       "palavra": 14
+      },
+      {
+       "t": "Petróleo",
+       "ok": false,
+       "linha": 5,
+       "palavra": 16
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 18,
+     "tipo": "pergunta",
+     "texto": "Como foi o dia do petróleo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 27,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-pix-recorde",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
+    ],
+    "trechos": [
+     "Pela primeira vez, a modalidade superou a marca de 330 milhões de transações em 24 horas",
+     "Somente no último dia 4, foram feitas 330,5 milhões de transferências via Pix para usuários finais",
+     "a movimentação em volume de dinheiro atingiu R$ 188,2 bilhões em um único dia",
+     "O recorde diário anterior tinha sido registrado em 6 de novembro, com 319,7 milhões de transações num único dia",
+     "Criado em novembro de 2020, o Pix acumulou, no fim de novembro, 188,4 milhões de usuários"
+    ]
+   },
+   "titulo_yt": "Pix bate recorde: 330 milhões de transações em um dia 💸 #shorts",
+   "titulo_curto": "Pix bate recorde: 330 milhões em um dia",
+   "descricao_yt": "O Pix bateu recorde de transações em um único dia. O que esse número diz sobre o seu bolso, sem opinião de partido: só a conta.\n\nVocê usa Pix todo dia? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central, 07/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #pix #bancocentral #shorts",
+   "legenda": "O Pix bateu recorde: 330,5 milhões de transações em um dia. Você usa Pix todo dia?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central (07/12/2026).\n\n#plantaodotiao #pix #bancocentral #seubolso",
+   "legenda_curta": "O Pix bateu recorde: 330,5 milhões de transações em um único dia. Você usa Pix todo dia? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "pix",
+    "banco central",
+    "recorde",
+    "transferências",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Pix bateu recorde: trezentos e trinta milhões de transações em um único dia! Será que você foi um deles?",
+     "tela": "O Pix bateu recorde: 330 milhões de transações em um único dia! Será que você foi um deles?"
+    },
+    {
+     "fala": "Foi na sexta-feira passada, dia quatro. Pela primeira vez o Pix passou de trezentos e trinta milhões de transações em vinte e quatro horas.",
+     "tela": "Foi na sexta-feira passada, dia 4. Pela primeira vez o Pix passou de 330 milhões de transações em 24 horas."
+    },
+    {
+     "fala": "O número exato foi trezentos e trinta milhões e meio de transferências, segundo o Banco Central.",
+     "tela": "O número exato foi 330,5 milhões de transferências, segundo o Banco Central."
+    },
+    {
+     "fala": "E o dinheiro que girou naquele dia? Cento e oitenta e oito bilhões de reais, só no Pix!",
+     "tela": "E o dinheiro que girou naquele dia? R$ 188 bilhões, só no Pix!"
+    },
+    {
+     "fala": "O recorde anterior era de seis de novembro, com trezentos e dezenove milhões e setecentos mil transações.",
+     "tela": "O recorde anterior era de 6 de novembro, com 319,7 milhões de transações."
+    },
+    {
+     "fala": "O Pix nasceu em novembro de dois mil e vinte e hoje já tem cento e oitenta e oito milhões de usuários.",
+     "tela": "O Pix nasceu em novembro de 2020 e hoje já tem 188 milhões de usuários."
+    },
+    {
+     "fala": "Você usa Pix todo dia? Comenta SIM ou NÃO! E se quiser saber quantos usuários são empresas, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Você usa Pix todo dia? Comenta SIM ou NÃO! E se quiser saber quantos usuários são empresas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O *Pix* bateu recorde",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 330,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de transações em um único dia",
+     "cor": "verde"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Será que *você* foi um deles?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 14,
+     "tipo": "lista",
+     "titulo": "O RECORDE EM 24 HORAS",
+     "itens": [
+      {
+       "t": "Primeira vez acima de 330 mi",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      },
+      {
+       "t": "Dado do Banco Central",
+       "ok": true,
+       "linha": 2,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 2,
+     "tipo": "numero",
+     "ate": 188,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "movimentados só no Pix, em um dia",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Transações do Pix em um dia",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "6 de nov",
+       "valor": 319.7,
+       "txt": "319,7 mi"
+      },
+      {
+       "rotulo": "4 de dez",
+       "valor": 330.5,
+       "txt": "330,5 mi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Novo recorde!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Pix: do começo até agora",
+     "de": "nov. 2020",
+     "para": "188 mi",
+     "rotuloDe": "nascimento do Pix",
+     "rotuloPara": "usuários hoje",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 13,
+     "tipo": "cards",
+     "titulo": "Pix em números",
+     "cards": [
+      {
+       "emoji": "💸",
+       "t": "Transações",
+       "valor": "330,5 mi",
+       "ok": true,
+       "linha": 2,
+       "palavra": 6
+      },
+      {
+       "emoji": "💰",
+       "t": "Dinheiro",
+       "valor": "R$ 188 bi",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "📱",
+       "t": "Usuários",
+       "valor": "188 mi",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você usa Pix todo dia?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 14,
+     "tipo": "pergunta",
+     "texto": "Quantos usuários são empresas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 23,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "04-comercio-estavel",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/comercio-varia-01-em-outubro-e-soma-tres-meses-de-estabilidade"
+    ],
+    "trechos": [
+     "As vendas no comércio brasileiro variaram 0,1% na passagem de setembro para outubro",
+     "São três meses com crescimento perto de zero que, somados, alcançam 0,4% de alta no patamar",
+     "Já no acumulado de 12 meses, o desempenho do setor registra alta de 1,7%",
+     "o resultado veio acima das expectativas de mercado (variação nula, 0%)",
+     "o patamar atual está 0,1% abaixo do maior nível já alcançado pelo setor, que foi registrado em março de 2026"
+    ]
+   },
+   "titulo_yt": "Vendas do comércio paradas há 3 meses: e o seu bolso? 🛒 #shorts",
+   "titulo_curto": "Vendas do comércio paradas há 3 meses",
+   "descricao_yt": "As vendas do comércio variaram só 0,1% em outubro. O que isso diz sobre o seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE, 08/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #comercio #ibge #shorts",
+   "legenda": "As vendas no comércio variaram só 0,1% em outubro. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE (08/12/2026).\n\n#plantaodotiao #economia #comercio #ibge #seubolso",
+   "legenda_curta": "As vendas no comércio variaram só 0,1% em outubro e já são três meses de estabilidade. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "comércio",
+    "vendas",
+    "IBGE",
+    "economia",
+    "varejo",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "As vendas do comércio ficaram praticamente paradas pelo terceiro mês seguido. O que isso quer dizer pro seu bolso?",
+     "tela": "As vendas do comércio ficaram praticamente paradas pelo terceiro mês seguido. O que isso quer dizer pro seu bolso?"
+    },
+    {
+     "fala": "O IBGE divulgou hoje: as vendas variaram só zero vírgula um por cento de setembro para outubro.",
+     "tela": "O IBGE divulgou hoje: as vendas variaram só 0,1% de setembro para outubro."
+    },
+    {
+     "fala": "Foi zero vírgula um em setembro, zero vírgula dois em agosto e agora outubro. Os especialistas chamam isso de estabilidade.",
+     "tela": "Foi 0,1% em setembro, 0,2% em agosto e agora outubro. Os especialistas chamam isso de estabilidade."
+    },
+    {
+     "fala": "Nos últimos doze meses, o comércio cresceu um vírgula sete por cento.",
+     "tela": "Nos últimos 12 meses, o comércio cresceu 1,7%."
+    },
+    {
+     "fala": "E o resultado de outubro veio acima do que o mercado esperava: a expectativa era de variação zero.",
+     "tela": "E o resultado de outubro veio acima do que o mercado esperava: a expectativa era de variação zero."
+    },
+    {
+     "fala": "O nível atual das vendas ainda está só zero vírgula um por cento abaixo do maior já registrado, em março de dois mil e vinte e seis.",
+     "tela": "O nível atual das vendas ainda está só 0,1% abaixo do maior já registrado, em março de 2026."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber qual setor mais segurou as vendas, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber qual setor mais segurou as vendas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Vendas do comércio *paradas* há 3 meses",
+     "emoji": "🛒"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "O que isso quer dizer pro *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 0.1,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "variação das vendas em outubro",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Variação das vendas por mês",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "agosto",
+       "valor": 0.2,
+       "txt": "0,2%"
+      },
+      {
+       "rotulo": "setembro",
+       "valor": 0.1,
+       "txt": "0,1%"
+      },
+      {
+       "rotulo": "outubro",
+       "valor": 0.1,
+       "txt": "0,1%"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Crescimento perto de zero!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 1.7,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "alta do comércio em 12 meses",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Vendas de outubro",
+     "de": "0%",
+     "para": "0,1%",
+     "rotuloDe": "o que o mercado esperava",
+     "rotuloPara": "o que saiu",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Como está o comércio?",
+     "cards": [
+      {
+       "emoji": "😐",
+       "t": "Últimos 3 meses",
+       "valor": "quase parado",
+       "linha": 0,
+       "palavra": 5
+      },
+      {
+       "emoji": "📈",
+       "t": "Em 12 meses",
+       "valor": "+ 1,7%",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "📊",
+       "t": "Nível atual",
+       "valor": "perto do topo",
+       "linha": 5,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 18,
+     "tipo": "pergunta",
+     "texto": "Qual setor segurou as vendas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 27,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

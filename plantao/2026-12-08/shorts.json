@@ -1,0 +1,495 @@
+{
+ "data": "2026-12-08",
+ "texto": "plantao-2026-12-08.txt",
+ "tela": [
+  "LCI e LCA, que não pagam imposto de renda hoje, vão passar a pagar IOF. Isso vai pesar no seu bolso?",
+  "Quem avisou foi o ministro da Fazenda, Dario Durigan, no pacote fiscal anunciado ontem. Vem aí um decreto para cobrar o imposto.",
+  "Hoje, esses títulos são isentos de imposto de renda para pessoa física e também não pagam IOF.",
+  "A alíquota exata ainda não saiu. Mas o ministro disse que vai equivaler a 5% do imposto de renda.",
+  "E a notícia boa: a cobrança vale só para as novas aplicações. Quem já comprou o título não entra nessa conta.",
+  "Você tem dinheiro em LCI ou LCA? Comenta SIM ou NÃO!",
+  "E se quiser saber como vai funcionar a cobrança, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "O Pix bateu recorde: 330 milhões de transações em um único dia! Será que você foi um deles?",
+  "Foi na sexta-feira passada, dia 4. Pela primeira vez o Pix passou de 330 milhões de transações em 24 horas.",
+  "O número exato foi 330,5 milhões de transferências, segundo o Banco Central.",
+  "E o dinheiro que girou naquele dia? R$ 188 bilhões, só no Pix!",
+  "O recorde anterior era de 6 de novembro, com 319,7 milhões de transações.",
+  "O Pix nasceu em novembro de 2020 e hoje já tem 188 milhões de usuários.",
+  "Você usa Pix todo dia? Comenta SIM ou NÃO! E se quiser saber quantos usuários são empresas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "As vendas do comércio ficaram praticamente paradas pelo terceiro mês seguido. O que isso quer dizer pro seu bolso?",
+  "O IBGE divulgou hoje: as vendas variaram só 0,1% de setembro para outubro.",
+  "Foi 0,1% em setembro, 0,2% em agosto e agora outubro. Os especialistas chamam isso de estabilidade.",
+  "Nos últimos 12 meses, o comércio cresceu 1,7%.",
+  "E o resultado de outubro veio acima do que o mercado esperava: a expectativa era de variação zero.",
+  "O nível atual das vendas ainda está só 0,1% abaixo do maior já registrado, em março de 2026.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber qual setor mais segurou as vendas, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-08/fontes.md",
+ "shorts": [
+  {
+   "id": "01-iof-lci-lca",
+   "titulo": "LCI e LCA vão pagar imposto? O que muda pra você 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "LCI e LCA vão pagar *imposto*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "cards",
+     "titulo": "Quem vai pagar IOF?",
+     "cards": [
+      {
+       "emoji": "🏠",
+       "t": "LCI nova",
+       "valor": "paga IOF",
+       "ok": false,
+       "linha": 0,
+       "palavra": 0
+      },
+      {
+       "emoji": "🌾",
+       "t": "LCA nova",
+       "valor": "paga IOF",
+       "ok": false,
+       "linha": 0,
+       "palavra": 2
+      }
+     ]
+    },
+    {
+     "linha": 0,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "Isso vai pesar no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "Quem avisou foi o *ministro da Fazenda*",
+     "emoji": "🎙️"
+    },
+    {
+     "linha": 1,
+     "palavra": 17,
+     "tipo": "lista",
+     "titulo": "O QUE VEM POR AÍ",
+     "itens": [
+      {
+       "t": "Decreto novo",
+       "ok": false,
+       "linha": 1,
+       "palavra": 18
+      },
+      {
+       "t": "Cobrança de IOF",
+       "ok": false,
+       "linha": 1,
+       "palavra": 22
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "IOF sobre LCI e LCA",
+     "de": "isento",
+     "para": "vai pagar",
+     "rotuloDe": "hoje",
+     "rotuloPara": "novas aplicações",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "A alíquota *ainda não saiu*",
+     "emoji": "⏳"
+    },
+    {
+     "linha": 3,
+     "palavra": 16,
+     "tipo": "numero",
+     "ate": 5,
+     "antes": "",
+     "depois": "% do IR",
+     "rotulo": "é o que o IOF vai equivaler",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "QUEM ENTRA NA COBRANÇA",
+     "itens": [
+      {
+       "t": "Aplicação nova",
+       "ok": false,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "t": "Título já comprado",
+       "ok": true,
+       "linha": 4,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você tem LCI ou LCA?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como vai funcionar a cobrança? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 16,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-pix-recorde",
+   "titulo": "Pix bate recorde: 330 milhões de transações em um dia 💸 #shorts",
+   "linhas": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O *Pix* bateu recorde",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 330,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de transações em um único dia",
+     "cor": "verde"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Será que *você* foi um deles?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 14,
+     "tipo": "lista",
+     "titulo": "O RECORDE EM 24 HORAS",
+     "itens": [
+      {
+       "t": "Primeira vez acima de 330 mi",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      },
+      {
+       "t": "Dado do Banco Central",
+       "ok": true,
+       "linha": 2,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 2,
+     "tipo": "numero",
+     "ate": 188,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "movimentados só no Pix, em um dia",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Transações do Pix em um dia",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "6 de nov",
+       "valor": 319.7,
+       "txt": "319,7 mi"
+      },
+      {
+       "rotulo": "4 de dez",
+       "valor": 330.5,
+       "txt": "330,5 mi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Novo recorde!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Pix: do começo até agora",
+     "de": "nov. 2020",
+     "para": "188 mi",
+     "rotuloDe": "nascimento do Pix",
+     "rotuloPara": "usuários hoje",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 13,
+     "tipo": "cards",
+     "titulo": "Pix em números",
+     "cards": [
+      {
+       "emoji": "💸",
+       "t": "Transações",
+       "valor": "330,5 mi",
+       "ok": true,
+       "linha": 2,
+       "palavra": 6
+      },
+      {
+       "emoji": "💰",
+       "t": "Dinheiro",
+       "valor": "R$ 188 bi",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "📱",
+       "t": "Usuários",
+       "valor": "188 mi",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você usa Pix todo dia?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 14,
+     "tipo": "pergunta",
+     "texto": "Quantos usuários são empresas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 23,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "03-comercio-estavel",
+   "titulo": "Vendas do comércio paradas há 3 meses: e o seu bolso? 🛒 #shorts",
+   "linhas": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Vendas do comércio *paradas* há 3 meses",
+     "emoji": "🛒"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "O que isso quer dizer pro *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 0.1,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "variação das vendas em outubro",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Variação das vendas por mês",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "agosto",
+       "valor": 0.2,
+       "txt": "0,2%"
+      },
+      {
+       "rotulo": "setembro",
+       "valor": 0.1,
+       "txt": "0,1%"
+      },
+      {
+       "rotulo": "outubro",
+       "valor": 0.1,
+       "txt": "0,1%"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Crescimento perto de zero!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 1.7,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "alta do comércio em 12 meses",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Vendas de outubro",
+     "de": "0%",
+     "para": "0,1%",
+     "rotuloDe": "o que o mercado esperava",
+     "rotuloPara": "o que saiu",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Como está o comércio?",
+     "cards": [
+      {
+       "emoji": "😐",
+       "t": "Últimos 3 meses",
+       "valor": "quase parado",
+       "linha": 0,
+       "palavra": 5
+      },
+      {
+       "emoji": "📈",
+       "t": "Em 12 meses",
+       "valor": "+ 1,7%",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "📊",
+       "t": "Nível atual",
+       "valor": "perto do topo",
+       "linha": 5,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 18,
+     "tipo": "pergunta",
+     "texto": "Qual setor segurou as vendas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 27,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

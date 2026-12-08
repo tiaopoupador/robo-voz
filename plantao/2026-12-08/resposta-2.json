@@ -1,0 +1,201 @@
+{
+ "shorts": [
+  {
+   "id": "02-dolar-bolsa-pacote",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal"
+    ],
+    "trechos": [
+     "O dólar fechou em leve queda nesta segunda-feira (7), cotado a R$ 5,6941",
+     "A bolsa encerrou em baixa de 0,83%",
+     "pressionado principalmente pelas ações dos grandes bancos, que caíram após o anúncio de aumento de tributos para o setor financeiro",
+     "No mercado internacional, o petróleo também terminou o dia em queda, próxima de 2%"
+    ]
+   },
+   "titulo_yt": "Dólar fecha a R$ 5,69 e bancos caem na bolsa: por quê? 💵 #shorts",
+   "titulo_curto": "Dólar a R$ 5,69 e bancos caem na bolsa",
+   "descricao_yt": "O dólar fechou em leve queda e a bolsa recuou depois do pacote fiscal. O que isso diz sobre o seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 07/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #dolar #bolsa #shorts",
+   "legenda": "O dólar fechou a R$ 5,69 e a bolsa caiu depois do pacote fiscal. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (07/12/2026).\n\n#plantaodotiao #economia #dolar #bolsa #seubolso",
+   "legenda_curta": "O dólar fechou a R$ 5,69 e os bancos puxaram a bolsa para baixo depois do pacote fiscal. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar",
+    "bolsa",
+    "ibovespa",
+    "pacote fiscal",
+    "bancos",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar fechou ontem a cinco reais e sessenta e nove, e a bolsa caiu por causa dos bancos. Isso vai pesar no seu bolso?",
+     "tela": "O dólar fechou ontem a R$ 5,69, e a bolsa caiu por causa dos bancos. Isso vai pesar no seu bolso?"
+    },
+    {
+     "fala": "O dólar fechou em leve queda, cotado a cinco reais e sessenta e nove. A baixa foi de zero vírgula vinte e quatro por cento.",
+     "tela": "O dólar fechou em leve queda, cotado a R$ 5,69. A baixa foi de 0,24%."
+    },
+    {
+     "fala": "Já a bolsa recuou zero vírgula oitenta e três por cento.",
+     "tela": "Já a bolsa recuou 0,83%."
+    },
+    {
+     "fala": "Quem puxou a queda foram as ações dos grandes bancos. Elas caíram depois do anúncio de mais tributos para o setor financeiro.",
+     "tela": "Quem puxou a queda foram as ações dos grandes bancos. Elas caíram depois do anúncio de mais tributos para o setor financeiro."
+    },
+    {
+     "fala": "E o petróleo também fechou em queda, perto de dois por cento. Quando o dólar e o petróleo mexem, o preço lá na frente pode mexer junto.",
+     "tela": "E o petróleo também fechou em queda, perto de 2%. Quando o dólar e o petróleo mexem, o preço lá na frente pode mexer junto."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como foi o dia do petróleo, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como foi o dia do petróleo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dólar a *R$ 5,69* e bancos em queda",
+     "emoji": "💵"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 5.69,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "fechamento do dólar ontem",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 0,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "Isso vai pesar no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 0.24,
+     "antes": "- ",
+     "depois": "%",
+     "rotulo": "queda do dólar ontem",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "O dia do mercado ontem",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "dólar",
+       "valor": 0.24,
+       "txt": "- 0,24%"
+      },
+      {
+       "rotulo": "bolsa",
+       "valor": 0.83,
+       "txt": "- 0,83%"
+      },
+      {
+       "rotulo": "petróleo",
+       "valor": 2,
+       "txt": "- 2%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "A bolsa caiu mais que o dólar!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem sentiu o dia?",
+     "cards": [
+      {
+       "emoji": "🏦",
+       "t": "Bancos",
+       "valor": "ações caem",
+       "ok": false,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "📊",
+       "t": "Bolsa",
+       "valor": "- 0,83%",
+       "ok": false,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "emoji": "🛢️",
+       "t": "Petróleo",
+       "valor": "- 2%",
+       "linha": 4,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "O QUE PODE MEXER NO PREÇO",
+     "itens": [
+      {
+       "t": "Dólar",
+       "ok": false,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "t": "Petróleo",
+       "ok": false,
+       "linha": 4,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como foi o dia do petróleo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 5,
+     "palavra": 26,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
