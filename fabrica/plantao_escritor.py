@@ -80,7 +80,17 @@ REGRAS DO DONO DO CANAL (todas obrigatórias):
 
 Responda SÓ com um JSON: {"shorts":[ {quatro Shorts no formato do exemplo} ]}, o mais urgente primeiro: ele sai às 8h da manhã, na hora do café, e deve ser o que mexe no bolso HOJE (um prazo, um pagamento, um preço novo). Os outros saem às 12h, 18h30 e 21h."""
 
-def pedir(msg):
+def pedir(msg, de_novo=True):
+    # 08/12: a 28/11 e a 07/12 o Claude respondeu só com texto (~960 tokens, sem JSON) e o dia inteiro caiu.
+    # Agora mostra o que ele disse e pede de novo UMA vez (uns US$ 0,07 a mais, só quando isto acontece).
+    try: return _pedir(msg)
+    except ValueError as e:
+        if not de_novo: raise SystemExit(f"o Claude não devolveu o JSON duas vezes: {e}")
+        print("  sem JSON na resposta; pedindo de novo")
+        r, c = _pedir(msg + "\n\nIMPORTANTE: responda SÓ com o JSON {\"shorts\":[...]}, sem nenhum texto antes ou depois.")
+        return r, c
+
+def _pedir(msg):
     import anthropic
     cli = anthropic.Anthropic(api_key=env["CLAUDE_TIAO"])
     # 26/11: sem «pensar» (between_tools). Com o pensar ligado, o Sonnet 5.5 gastou os 16 mil tokens só pensando e não escreveu nada (US$ 0,24 perdidos)
@@ -89,6 +99,8 @@ def pedir(msg):
     print(f"  Claude: {r.usage.input_tokens} tokens de entrada, {r.usage.output_tokens} de saída = US$ {custo:.3f}")
     t = "".join(b.text for b in r.content if b.type == "text")
     if r.stop_reason != "end_turn": raise SystemExit(f"o Claude parou por «{r.stop_reason}» (gasto US$ {custo:.3f})")
+    if "{" not in t or "}" not in t:
+        print("  o Claude disse (sem JSON):", t[:1500]); raise ValueError(f"resposta sem JSON (gasto US$ {custo:.3f})")
     return json.loads(t[t.index("{"):t.rindex("}") + 1]), custo
 
 # ---- a conferência do código (grátis) ----
