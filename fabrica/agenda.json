@@ -1,9 +1,5 @@
 {
- "em_producao": [
-  "03",
-  "04",
-  "05"
- ],
+ "em_producao": [],
  "calendario": [
   {
    "nn": "02",
@@ -115,14 +111,14 @@
   },
   {
    "nn": "10",
-   "quando": "2026-12-04 10:00",
+   "quando": "2026-12-18 10:00",
    "formato": "conversa",
    "titulo": "Como o Banco Te Trata em Cada Saldo da Sua Conta",
    "capa": "R$ 0 > R$ 1 MIL > R$ 100 MIL",
    "elenco": [
     "Tião"
    ],
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "modelo": {
     "id": "2LXED3ENhck",
     "canal": "@darkledger13"
@@ -130,160 +126,20 @@
   },
   {
    "nn": "11",
-   "quando": "2026-12-05 17:00",
+   "quando": "2026-12-19 17:00",
    "formato": "longo-motion",
    "titulo": "O Marcos Ganhou uma SUV na Festa da Firma. O Porteiro Tinha R$ 400 Mil Guardados",
    "modelo": {
     "id": "66R2KIhOme4",
     "canal": "@povinvestimento"
    },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "elenco": [
     "Tião"
    ]
   },
   {
    "nn": "12",
-   "quando": "2026-12-06 17:00",
-   "formato": "longo-imagens",
-   "titulo": "Como as Lojas de Departamento Ganham Dinheiro (Não É a Roupa)",
-   "modelo": {
-    "id": "CyPWw8odf7Q",
-    "canal": "@dinheirodescomplicadooficial"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "13",
-   "quando": "2026-12-08 10:00",
-   "formato": "conversa",
-   "titulo": "A Crise de 2027 Vai Quebrar Muita Gente (Mas Pode Salvar o Seu Bolso)",
-   "modelo": {
-    "id": "jteQALu5ao0",
-    "canal": "@ProsaqueRende"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "14",
-   "quando": "2026-12-09 18:00",
-   "formato": "longo-motion",
-   "titulo": "O Tião Ganhou na Loteria e Apareceu na Portaria no Dia Seguinte",
-   "modelo": {
-    "id": "uy7ykb0XPhM",
-    "canal": "@tucoinveste"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "15",
-   "quando": "2026-12-11 10:00",
-   "formato": "conversa",
-   "titulo": "5 Sinais de Que Você Está Ficando Rico (Mesmo Sem Perceber)",
-   "modelo": {
-    "id": "Twfdb7D1jq4",
-    "canal": "@falabarsi"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "16",
-   "quando": "2026-12-12 17:00",
-   "formato": "longo-motion",
-   "titulo": "O Tião Pediu Demissão e o Bairro Achou Que Ele Quebrou",
-   "modelo": {
-    "id": "KVOECfw57_g",
-    "canal": "@darkledger13"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "17",
-   "quando": "2026-12-13 17:00",
-   "formato": "longo-imagens",
-   "titulo": "O Que Acontece Se Você Nunca Pagar o Cartão de Crédito? (Passo a Passo)",
-   "modelo": {
-    "id": "GdIt_tdFiXY",
-    "canal": "@tucoinveste"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "18",
-   "quando": "2026-12-15 10:00",
-   "formato": "conversa",
-   "titulo": "Quase Ninguém no Brasil Chega aos R$ 100 Mil Guardados (Quem Faz Isso, Chega)",
-   "modelo": {
-    "id": "g2jjQhlPaqY",
-    "canal": "@conversacombarsi"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "19",
-   "quando": "2026-12-16 18:00",
-   "formato": "longo-motion",
-   "titulo": "Ela Ficou com a Casa no Divórcio. 10 Anos Depois Descobriu o Que o Tião Construiu",
-   "modelo": {
-    "id": "r7V7L601y_g",
-    "canal": "@tucoinveste"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "20",
-   "quando": "2026-12-18 10:00",
-   "formato": "conversa",
-   "titulo": "Aviso Para Quem Tem Poupança: o Que Os Bancos Fazem Com Ela",
-   "modelo": {
-    "id": "hSPc6Hl1Al8",
-    "canal": "@meuinssbrasil"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "21",
-   "quando": "2026-12-19 17:00",
-   "formato": "longo-motion",
-   "titulo": "O Tião Achou o Caderno do Avô. Ele Guardou Dinheiro Até no Confisco",
-   "modelo": {
-    "id": "3bM2XIQ7lAc",
-    "canal": "@povinvestimento"
-   },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
-   "elenco": [
-    "Tião"
-   ]
-  },
-  {
-   "nn": "22",
    "quando": "2026-12-20 17:00",
    "formato": "longo-imagens",
    "titulo": "Por Que Quem Ganha Menos Chega ao Natal Com Mais Dinheiro Que Você",
@@ -291,27 +147,27 @@
     "id": "lB8tO-vo3bU",
     "canal": "@dinheirodescomplicadooficial"
    },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "elenco": [
     "Tião"
    ]
   },
   {
-   "nn": "23",
+   "nn": "13",
    "quando": "2026-12-22 10:00",
    "formato": "conversa",
-   "titulo": "Quanto R$ 1 Milhão Te Paga Por Mês? (A Conta de Verdade)",
+   "titulo": "A Crise de 2027 Vai Quebrar Muita Gente (Mas Pode Salvar o Seu Bolso)",
    "modelo": {
-    "id": "13y6cxNz96A",
-    "canal": "@falabarsi"
+    "id": "jteQALu5ao0",
+    "canal": "@ProsaqueRende"
    },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "elenco": [
     "Tião"
    ]
   },
   {
-   "nn": "24",
+   "nn": "14",
    "quando": "2026-12-23 18:00",
    "formato": "longo-motion",
    "titulo": "Como a Família Trata o Tião no Natal Quando Descobre Que Ele Tem Dinheiro",
@@ -319,21 +175,161 @@
     "id": "yg_Bl2lfCSA",
     "canal": "@darkledger13"
    },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "15",
+   "quando": "2026-12-25 10:00",
+   "formato": "conversa",
+   "titulo": "5 Sinais de Que Você Está Ficando Rico (Mesmo Sem Perceber)",
+   "modelo": {
+    "id": "Twfdb7D1jq4",
+    "canal": "@falabarsi"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "16",
+   "quando": "2026-12-26 17:00",
+   "formato": "longo-motion",
+   "titulo": "O Tião Pediu Demissão e o Bairro Achou Que Ele Quebrou",
+   "modelo": {
+    "id": "KVOECfw57_g",
+    "canal": "@darkledger13"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "17",
+   "quando": "2026-12-27 17:00",
+   "formato": "longo-imagens",
+   "titulo": "O Que Acontece Se Você Nunca Pagar o Cartão de Crédito? (Passo a Passo)",
+   "modelo": {
+    "id": "GdIt_tdFiXY",
+    "canal": "@tucoinveste"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "18",
+   "quando": "2026-12-29 10:00",
+   "formato": "conversa",
+   "titulo": "Quase Ninguém no Brasil Chega aos R$ 100 Mil Guardados (Quem Faz Isso, Chega)",
+   "modelo": {
+    "id": "g2jjQhlPaqY",
+    "canal": "@conversacombarsi"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "19",
+   "quando": "2026-12-30 18:00",
+   "formato": "longo-motion",
+   "titulo": "Ela Ficou com a Casa no Divórcio. 10 Anos Depois Descobriu o Que o Tião Construiu",
+   "modelo": {
+    "id": "r7V7L601y_g",
+    "canal": "@tucoinveste"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "20",
+   "quando": "2027-01-01 10:00",
+   "formato": "conversa",
+   "titulo": "Aviso Para Quem Tem Poupança: o Que Os Bancos Fazem Com Ela",
+   "modelo": {
+    "id": "hSPc6Hl1Al8",
+    "canal": "@meuinssbrasil"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "21",
+   "quando": "2027-01-02 17:00",
+   "formato": "longo-motion",
+   "titulo": "O Tião Achou o Caderno do Avô. Ele Guardou Dinheiro Até no Confisco",
+   "modelo": {
+    "id": "3bM2XIQ7lAc",
+    "canal": "@povinvestimento"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "22",
+   "quando": "2027-01-03 17:00",
+   "formato": "longo-imagens",
+   "titulo": "Como as Lojas de Departamento Ganham Dinheiro (Não É a Roupa)",
+   "modelo": {
+    "id": "CyPWw8odf7Q",
+    "canal": "@dinheirodescomplicadooficial"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "23",
+   "quando": "2027-01-05 10:00",
+   "formato": "conversa",
+   "titulo": "Quanto R$ 1 Milhão Te Paga Por Mês? (A Conta de Verdade)",
+   "modelo": {
+    "id": "13y6cxNz96A",
+    "canal": "@falabarsi"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "elenco": [
+    "Tião"
+   ]
+  },
+  {
+   "nn": "24",
+   "quando": "2027-01-06 18:00",
+   "formato": "longo-motion",
+   "titulo": "O Tião Ganhou na Loteria e Apareceu na Portaria no Dia Seguinte",
+   "modelo": {
+    "id": "uy7ykb0XPhM",
+    "canal": "@tucoinveste"
+   },
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "elenco": [
     "Tião"
    ]
   },
   {
    "nn": "25",
-   "quando": "2026-12-25 10:00",
+   "quando": "2027-01-08 10:00",
    "formato": "conversa",
    "titulo": "Depois Que Você Aprende Economia, Ninguém Te Faz de Bobo",
    "modelo": {
     "id": "dBlRSjMnqdU",
     "canal": "@fundamentosdegraham"
    },
-   "estado": "Ed 27/11: fila modelada aprovada (pesquisa/FILA-20-MODELADOS.md)",
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "elenco": [
     "Tião"
    ]
