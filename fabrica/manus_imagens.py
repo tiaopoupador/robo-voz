@@ -86,6 +86,10 @@ def fazer(NN):
         tmp = tempfile.mkdtemp()
         try:
             feitos, gasto = manus.imagem(limpar(p["prompt"]), f"{tmp}/img.png", refs, quantas=len(alvos))
+        except manus.LimiteDoDia:
+            print("   🕘 limite grátis de 10 imagens por dia atingido: continua depois das 21h de Brasília (00:00 UTC)")
+            if mudou: banco.gravar_catalogo()
+            return False
         except Exception as e:
             print(f"   ❌ {e}"); ok = False; continue
         from PIL import Image

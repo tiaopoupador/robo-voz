@@ -5,6 +5,9 @@ import base64, json, re, mimetypes, os, sys, time, urllib.request
 P = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + "/..")
 API = "https://api.manus.ai/v2/"
 
+class LimiteDoDia(Exception):
+    """o plano grátis da Manus já fez as 10 imagens do dia"""
+
 def chave():
     if os.environ.get("MANUS_TIAO"): return os.environ["MANUS_TIAO"]
     for l in open(f"{P}/acessos.env", encoding="utf-8"):
@@ -64,7 +67,12 @@ def baixar(tid, saida, antes=None, espera=900, quantas=1):
     msgs = mensagens(tid)
     open(saida + ".log.json", "w", encoding="utf-8").write(json.dumps(msgs, ensure_ascii=False, indent=1))
     imgs = [a for a in anexos(msgs) if str(a.get("content_type", "")).startswith("image/") or re.search(r"\.(png|jpe?g|webp)$", a.get("filename", ""), re.I)]
-    if not imgs: raise RuntimeError(f"a Manus não devolveu imagem (tarefa {tid}, estado {st})")
+    if not imgs:
+        # 09/12 (medido): além dos créditos, o plano grátis tem um LIMITE DE 10 IMAGENS POR DIA, que volta às 00:00 UTC
+        # (21h de Brasília). Passado o limite, cada tentativa ainda gasta uns 3 créditos e não sai nada: para-se o dia.
+        txt = " ".join(str((m.get("assistant_message") or {}).get("content", "")) for m in msgs)
+        if re.search(r"limite di[aá]rio|daily limit", txt, re.I): raise LimiteDoDia(txt[-200:])
+        raise RuntimeError(f"a Manus não devolveu imagem (tarefa {tid}, estado {st})")
     if len(imgs) < quantas: raise RuntimeError(f"a Manus devolveu {len(imgs)} de {quantas} imagens (tarefa {tid})")
     base, ext = os.path.splitext(saida); feitos = []
     for k, a in enumerate(imgs[-quantas:]):

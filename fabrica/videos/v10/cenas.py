@@ -14,8 +14,10 @@ _MS = "marcos-neutro.jpg + marcos-referencia.jpg + sandra-neutra.jpg + tiao-fich
 # o gerente e gente nova (sem ficha): descrito sempre igual, para sair o mesmo nas 3 imagens
 FABRICIO = ("Fabricio, the bank manager: Brazilian man about 40, light brown skin, short neat black hair with a side part, clean-shaven, "
             "navy-blue suit, white shirt, thin dark-red tie, a lanyard with a plain white badge (no text)")
-JOVEM = ("Tiao at 18 years old: the SAME face as the reference but younger and slimmer, an adult young man (NOT a child, NOT a teenager), "
-         "short messy black hair, no mustache yet, plain grey t-shirt, jeans, a small black backpack")
+# 09/12: a 1.a leva deu o Tiao de 18 com cara de menino de 12 (regra do canal: nunca cara de crianca). Agora: corpo e rosto de adulto.
+JOVEM = ("Tiao at 18 years old: a YOUNG ADULT MAN with fully ADULT body proportions and an ADULT face (strong jaw, adult nose, "
+         "a light shadow of beard on the chin and upper lip, as tall as the adults around him), the same face as the reference only slimmer; "
+         "NEVER a boy, NEVER a child, NEVER a kid face, NEVER big childish eyes. Short messy black hair, plain grey t-shirt, jeans, a black backpack")
 IMG = {k: _I3[k] for k in ("fundo-banquinho", "selo-tiao-cafe")}
 IMG.update({
  "meta-caixa-18":      ("meta", _T, ""),
