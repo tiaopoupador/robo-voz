@@ -67,11 +67,29 @@ def subir_midia(arq, tipo):
 
 canais = {c["identifier"] if "identifier" in c else c.get("providerIdentifier"): c for c in mp("GET", "/integrations")}
 relatorio = []
+# 09/12 (Ed: «sim»): com o GitHub atrasado, os Shorts das 8h e das 12h saíram às 17h42 e 18h30, colados (um rouba a vez do outro).
+# Agora cada Short fica a pelo menos 3 h do anterior (também dos do dia de antes) e nada sai de madrugada (23h às 7h vai para as 7h).
+INTERVALO = dt.timedelta(hours=3)
+ultimo = None
+for _f in sorted(__import__("glob").glob(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "fila-2*-entregue.json")))[-2:]:
+    _e = json.load(open(_f, encoding="utf-8"))
+    for _l in (_e if isinstance(_e, list) else []):
+        try:
+            _q = dt.datetime.fromisoformat(_l["quando"])
+            if (_l.get("redes") or {}).get("youtube") and (ultimo is None or _q > ultimo): ultimo = _q
+        except Exception: pass
+def acordado(q):
+    if q.hour >= 23: q = (q + dt.timedelta(days=1)).replace(hour=7, minute=0)
+    elif q.hour < 7: q = q.replace(hour=7, minute=0)
+    return q
 for s in FILA["shorts"]:
     quando = dt.datetime.fromisoformat(s["quando"]).replace(tzinfo=BR)
     # 26/11 (robô na nuvem): se a hora marcada já passou ou está em cima, sai 20 minutos depois de agora (o YouTube recusa hora passada)
     if not s.get("youtube_id") and quando < dt.datetime.now(BR) + dt.timedelta(minutes=20):
         quando = (dt.datetime.now(BR) + dt.timedelta(minutes=20)).replace(second=0, microsecond=0)
+    if not s.get("youtube_id") and not SO_STORIES:
+        if ultimo and quando < ultimo + INTERVALO: quando = (ultimo + INTERVALO).astimezone(BR).replace(second=0, microsecond=0)
+        quando = acordado(quando); ultimo = quando
     print(f"\n== {s['id']} · {quando:%d/%m %H:%M} (Brasília)")
     if ENSAIO: print("  ensaio: nada enviado"); continue
     linha = {"id": s["id"], "quando": quando.isoformat(), "redes": {}}

@@ -22,6 +22,7 @@ MAX = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--max=")), 8
 MODELO = "claude-sonnet-5-5"   # US$ 2 / 10 por milhao de tokens: uns US$ 0,003 por resposta
 LINK = "https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign={c}"
 PERGUNTA_01 = "Na sua rua, você é o Tião ou já foi o Marcos?"
+TROCAS = 4   # 09/12: quantos 1.os comentários antigos (com link) viram pergunta por rodada
 QUENTE_H = 48   # nas primeiras 48 h do video ele e olhado toda hora; depois, de 6 em 6 horas
 log = lambda *m: print(*m, flush=True)
 
@@ -72,10 +73,16 @@ def pergunta_do_video(nn):
     try:
         import importlib; return importlib.import_module(f"fabrica.videos.v{nn}.cenas").PERGUNTA
     except Exception: return None
-def primeiro_texto(nn):
+def primeiro_texto(nn, desc=""):
+    # 09/12 (Ed: «sim»): o mesmo texto com o link do app em todos os vídeos parece propaganda repetida para o YouTube.
+    # Agora o 1.º comentário é só a pergunta DESTE vídeo, sem link (o link continua na descrição).
+    import random, re as _re
     q = pergunta_do_video(nn) if nn else None
-    return ((f"👇 {q}\n\n" if q else "") + "📲 O FinMoovi, o app que eu uso para não cair nessas, tem 7 dias de teste e abre no navegador:\n"
-            + LINK.format(c=f"video{nn or ''}") + "\n\nToda semana tem história nova do Tião. Se inscreve no canal! 🙌")
+    if not q:   # Short: a pergunta que já está na descrição dele («Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇»)
+        q = next((l.strip() for l in desc.splitlines() if "?" in l and _re.search(r"coment", l, _re.I)), None)
+    fim = random.choice(["Conta aqui embaixo que eu leio todos.", "Eu respondo aqui embaixo.", "Quero saber a sua.", "Responde aí que eu leio."])
+    q = (q or "E você, já passou por isso?").rstrip(" 👇")
+    return f"👇 {q}\n\n{fim}"
 def escrever_conversa(vid, texto):
     return api(f"{Y}/commentThreads?part=snippet", {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": texto}}}})
 def responder(pai, texto):
@@ -142,10 +149,20 @@ def main():
         th = conversas(v["id"]); nn = numero_do_video(v)
         # 1) o primeiro comentario do canal
         if not any(t["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == eu for t in th) and not cad["primeiro"].get(v["id"]):
-            t = primeiro_texto(nn); log(f"   📌 {v['titulo'][:50]}: sem o nosso primeiro comentário" + ("" if not ENSAIO else f"\n{t}"))
+            t = primeiro_texto(nn, v.get("desc", "")); log(f"   📌 {v['titulo'][:50]}: sem o nosso primeiro comentário" + ("" if not ENSAIO else f"\n{t}"))
             if not ENSAIO:
                 try: escrever_conversa(v["id"], t); cad["primeiro"][v["id"]] = hora.isoformat()
                 except Exception as e: log("      não consegui comentar (falta a permissão force-ssl? rodar youtube/autorizar.py):", e)
+        # 1b) 09/12: o nosso 1.º comentário antigo (o mesmo texto com o link do app em todo vídeo) vira a pergunta sem link.
+        #     Poucos por rodada, para não gastar a cota do YouTube que os Shorts usam para subir.
+        global TROCAS
+        for t in th:
+            c = t["snippet"]["topLevelComment"]
+            if TROCAS > 0 and c["snippet"].get("authorChannelId", {}).get("value") == eu and "app que eu uso" in c["snippet"].get("textOriginal", "") and not ENSAIO:
+                try:
+                    api(f"{Y}/comments?part=snippet", {"id": c["id"], "snippet": {"textOriginal": primeiro_texto(nn, v.get("desc", ""))}}, metodo="PUT")
+                    TROCAS -= 1; log(f"   ✏️ {v['titulo'][:50]}: 1.º comentário sem link")
+                except Exception as e: log("      não consegui trocar o comentário:", e)
         # 2) os comentarios novos de outras pessoas, que ainda nao tem resposta nossa
         for t in th:
             c = t["snippet"]["topLevelComment"]; s = c["snippet"]
