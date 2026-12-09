@@ -61,7 +61,23 @@ def fazer(NN):
         if alvos and len(tem) < len(alvos): falta.append((p, alvos))
     print(f"== {NN}: {len(pedidos)} pedidos, faltam {len(falta)}")
     ok = True
+    from fabrica import banco
+    fx = banco.fichas_do_video(NN)
+    evitar = [f"{int(NN) - k:02d}" for k in range(1, 4)]   # o que os 3 vídeos anteriores usaram não se repete
+    mudou = False
     for p, alvos in falta:
+        chave, ped, quem = fx.get(p["codigo"], (p["titulo"], p["prompt"], banco.quem_de(p["refs"])))
+        # 09/12 (Ed: «fazer o robo procurar imagens e videos ali se necessario»): lugar vazio e objeto procuram-se primeiro no banco
+        if not p["codigo"].startswith("CAPA") and quem == "ninguem" and not ENSAIO:
+            achados = []
+            for nm in alvos:
+                l = banco.procurar(f"{chave} {ped}", evitar=evitar, minimo=0.6)
+                if l and l not in achados:
+                    from fabrica.drive import D, api
+                    api(f"{D}/{l['drive_id']}/copy", {"name": nm, "parents": [pid]}); banco.usado(l, NN); achados.append(l); mudou = True
+                    print(f"   ♻️  {nm} veio do banco: {l['arquivo']} (zero créditos)")
+            alvos = alvos[len(achados):]
+            if not alvos: continue
         s = manus.saldo()
         if s < MINIMO: print(f"   💳 saldo {s}: acabou o crédito grátis de hoje, continua amanhã"); return False
         refs = [f for f in (ficha(n) for n in p["refs"]) if f]
@@ -75,8 +91,12 @@ def fazer(NN):
         from PIL import Image
         for src, nome in zip(feitos, alvos):
             dst = f"{tmp}/{nome}"; Image.open(src).convert("RGB").save(dst, quality=92); drive.subir(dst, pid)
+            # 09/12 (Ed: «todas imagens e videos que forem geradas devem estar nesse nosso banco!»): já entra no banco, com nome que diz o que é
+            cod = os.path.splitext(nome)[0].split("_")[0]
+            banco.guardar(banco.categoria_de(cod, ".jpg", quem, chave), quem, chave, NN, cod, ".jpg", ped, "manus", local=dst); mudou = True
         print(f"   ✅ {', '.join(alvos)} ({gasto} créditos)")
-        with open(f"{P}/fabrica/saida/manus-gastos.csv", "a", encoding="utf-8") as g: g.write(f"{NN},{p['codigo']},{len(alvos)},{gasto}\n")
+        with open(f"{P}/fabrica/saida/manus-gastos.csv", "a", encoding="utf-8") as g: g.write(f"{NN},{p['codigo']},{len(alvos)},{gasto},{' '.join(alvos)}\n")
+    if mudou: banco.gravar_catalogo()
     return ok and not ENSAIO
 
 if __name__ == "__main__":
