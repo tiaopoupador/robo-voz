@@ -154,4 +154,5 @@ for s in FILA["shorts"]:
     relatorio.append(linha)
 json.dump(FILA, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)   # guarda o youtube_id (não sobe duas vezes)
 out = os.path.splitext(sys.argv[1])[0] + ("-stories" if SO_STORIES else "") + "-entregue.json"
+if ENSAIO: sys.exit(0)   # 09/12: o ensaio apagava o relatório verdadeiro do dia
 json.dump(relatorio, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("\nrelatório:", out)
