@@ -91,6 +91,28 @@ for s in FILA["shorts"]:
         if ultimo and quando < ultimo + INTERVALO: quando = (ultimo + INTERVALO).astimezone(BR).replace(second=0, microsecond=0)
         quando = acordado(quando); ultimo = quando
     print(f"\n== {s['id']} · {quando:%d/%m %H:%M} (Brasília)")
+    # 09/12 (Ed: «sim» ao teste do celular): o Short marcado em plantao/teste-celular.json NÃO sobe pelo robô.
+    # Vai para o Drive com o texto, e o Ed recebe um e-mail para postar pelo celular na hora dele. Os outros saem normais.
+    _tc = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "teste-celular.json")
+    _tc = json.load(open(_tc, encoding="utf-8")) if os.path.exists(_tc) else {}
+    if _tc.get("dia") == FILA.get("dia") and FILA["shorts"].index(s) + 1 == _tc.get("posicao") and not s.get("youtube_id"):
+        print("  TESTE DO CELULAR: este o Ed posta à mão")
+        if ENSAIO: continue
+        from fabrica import drive, correio
+        txt = os.path.splitext(s["video"])[0] + "-TEXTO-PARA-O-CELULAR.txt"
+        open(txt, "w", encoding="utf-8").write(f"TÍTULO (copie):\n{s['titulo_yt']}\n\nDESCRIÇÃO (copie):\n{s['descricao_yt']}\n")
+        lv = drive.guardar_em(f"plantao/{FILA['dia']}", s["video"]); lt = drive.guardar_em(f"plantao/{FILA['dia']}", txt)
+        lis = quando.astimezone(dt.timezone(dt.timedelta(hours=0)))
+        correio.enviar("🧪 Tião: o Short do teste do celular está pronto", "\n".join([
+            "# O Short do teste do celular", "",
+            f"**Poste às {quando:%H:%M} de Brasília ({lis:%H:%M} em Lisboa), hoje {quando:%d/%m}.** O robô deixou essa hora livre para ele.", "",
+            f"1. No celular, abra o vídeo no Drive e baixe: {lv}",
+            f"2. Abra o texto e copie o título e a descrição: {lt}",
+            "3. No app do YouTube: botão **+**, **Enviar um vídeo**, escolha o vídeo baixado.",
+            "4. Cole o título e a descrição. Público: **Público**. Não é conteúdo para crianças. Publicar.", "",
+            "Depois de 3 dias eu comparo com os Shorts que o robô postou no mesmo dia.",
+            ]))
+        relatorio.append({"id": s["id"], "quando": quando.isoformat(), "redes": {"youtube": "TESTE: o Ed posta pelo celular"}}); continue
     if ENSAIO: print("  ensaio: nada enviado"); continue
     linha = {"id": s["id"], "quando": quando.isoformat(), "redes": {}}
     # 1. YouTube
