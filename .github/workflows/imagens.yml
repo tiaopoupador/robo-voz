@@ -37,11 +37,9 @@ jobs:
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
         run: |
           mkdir -p fabrica/saida
-          # o plano grátis faz 10 imagens por dia e o dia vira às 00:00 UTC: só as 2 primeiras rodadas do dia chamam a Manus
-          # (fora delas, cada tentativa gastaria crédito para ouvir «limite atingido»)
-          if [ "$(date -u +%H)" -lt 4 ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            python fabrica/manus_imagens.py || echo "manus falhou (segue para a Cloudflare)"
-          else echo "Manus: fora da janela das 00h às 04h UTC"; fi
+          # 10 imagens grátis por dia (o dia da Manus vira às 21h de Brasília); o robô conta as de hoje antes de pedir,
+          # por isso pode rodar de 2 em 2 horas o dia todo sem gastar crédito à toa
+          python fabrica/manus_imagens.py || echo "manus falhou (segue para a Cloudflare)"
       - name: gerar
         env:
           CLOUDFLARE_TIAO: ${{ secrets.CLOUDFLARE_TIAO }}

@@ -24,6 +24,19 @@ def chamar(ep, corpo=None, q=""):
 def saldo():
     return chamar("usage.availableCredits")["total_credits"]
 
+LIMITE_DIA = 10   # imagens grátis por dia (medido a 09/12; o dia vira às 00:00 UTC = 21h de Brasília)
+
+def imagens_hoje():
+    """quantas imagens já saíram hoje (dia UTC da Manus), pelo histórico de créditos: uma imagem gasta uns 12 a 14,
+    um pedido de 2 imagens uns 24; tentativa recusada pelo limite gasta 2 a 4 e não conta"""
+    import datetime as _dt
+    ini = _dt.datetime.now(_dt.timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
+    n = 0
+    for x in chamar("usage.list", q="?limit=100").get("data", []):
+        c = -int(x.get("credits", 0))
+        if float(x.get("created_at", 0)) >= ini and x.get("type", "cost") == "cost" and c >= 10: n += max(1, round(c / 12))
+    return n
+
 def _parte(arq):
     mime = mimetypes.guess_type(arq)[0] or "image/jpeg"
     return {"type": "file", "filename": os.path.basename(arq), "mime_type": mime,

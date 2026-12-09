@@ -78,6 +78,12 @@ def fazer(NN):
                     print(f"   ♻️  {nm} veio do banco: {l['arquivo']} (zero créditos)")
             alvos = alvos[len(achados):]
             if not alvos: continue
+        # 09/12 (Ed: «nao poderia ser mais cedo»): o robô roda de 2 em 2 horas o dia todo; antes de pedir, conta as imagens de hoje
+        # e não gasta crédito para ouvir «limite atingido»
+        if not ENSAIO and manus.imagens_hoje() + len(alvos) > manus.LIMITE_DIA:
+            print(f"   🕘 hoje já saíram {manus.imagens_hoje()} imagens (limite grátis {manus.LIMITE_DIA}): continua às 21h de Brasília")
+            if mudou: banco.gravar_catalogo()
+            return False
         s = manus.saldo()
         if s < MINIMO: print(f"   💳 saldo {s}: acabou o crédito grátis de hoje, continua amanhã"); return False
         refs = [f for f in (ficha(n) for n in p["refs"]) if f]
