@@ -62,11 +62,15 @@ def anexar(refs):
     refs = com_ficha(refs)
     if "nenhuma" in refs: return ["📎 **Anexar:** Não é preciso anexar imagem de referência nenhuma!"]
     return ["📎 **Anexar** (clique para abrir e baixar):"] + [f"- {r}: {REFS.get(r, PASTA_REF)}" for r in [x.strip() for x in refs.split("+")]]
+MANUS = []  # os mesmos pedidos para o robô da Manus (fabrica/saida/NN-manus.json)
 PASSOS = []  # os mesmos pedidos, um passo por arquivo, para a tarefa do Apexi Team
 def bloco(cod, titulo, refs, nomes, prompt):
     refs = com_ficha(refs)
     lr = [] if "nenhuma" in refs else [{"rotulo": "Anexar junto ao Prompt - " + r, "url": REFS.get(r, PASTA_REF)} for r in [x.strip() for x in refs.split("+")] if REFS.get(r, PASTA_REF)]
     pasta = {"rotulo": f"Google Drive > Tiao Poupador > entrada > video-{NN}", "url": PASTA}
+    # 09/12 (Ed: «enviar pra manus as nossas fichas dos personagens»): o robô da Manus lê daqui o pedido e as fichas
+    MANUS.append({"codigo": cod, "titulo": titulo, "prompt": prompt, "nomes": nomes,
+                  "refs": [] if "nenhuma" in refs else [x.strip() for x in refs.split("+")]})
     if len(nomes) > 1:  # Ed, 19/11: «um prompt por imagem (...) 2 imagens e mais um gif (...) 3 botoes: imagem 1, imagem 2 e gif»
         rot = lambda k, nm: "Nome do GIF" if nm.endswith(".gif") else f"Nome da imagem {k + 1}"
         PASSOS.append({"codigo": cod, "texto": f"{cod} · {titulo}", "links": lr, "formato": "16:9", "tipo": "imagem", "onde": "meta.ai",
@@ -130,6 +134,7 @@ for i, n in sorted(enumerate(flow, 1), key=grupo):
 codigos = {**{n: f"M{i:02d}" for i, n in enumerate(meta, 1)}, **{n: f"F{i:02d}" for i, n in enumerate(flow, 1)}}
 open(f"{P}/fabrica/saida/{NN}-pedidos.md", "w", encoding="utf-8").write("\n".join(o))
 import json; json.dump(codigos, open(f"{P}/fabrica/saida/{NN}-codigos.json", "w"), indent=1)
+json.dump(MANUS, open(f"{P}/fabrica/saida/{NN}-manus.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"{len(meta)} meta, {len(flow)} flow -> fabrica/saida/{NN}-pedidos.md")
 
 # --enviar: manda a tarefa para o Apexi Team (uma vez: se ja existe, nao mexe, para nao apagar o que o Ed marcou)

@@ -26,15 +26,18 @@ jobs:
         env:
           VOZ_SENHA: ${{ secrets.VOZ_SENHA }}
         run: cat cofre/banco.enc.* | openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:VOZ_SENHA | tar -xf - banco/referencia
-      - name: mandar os pedidos ao Ed (Apexi Team, uma vez por video; e-mail de reserva)
+      # 09/12/2026 (Ed): as imagens que o Ed fazia à mão no meta.ai agora saem da Manus, com os créditos grátis do dia
+      # (as 3 capas de cada vídeo primeiro, depois as cenas; um vídeo de cada vez; as fichas dos personagens vão junto).
+      # Nada vai mais ao Team. Acabou o crédito: para e continua na próxima rodada.
+      - name: imagens na Manus (créditos grátis)
         env:
-          APEXI_TEAM_CHAVE: ${{ secrets.APEXI_TEAM_CHAVE }}
+          MANUS_TIAO: ${{ secrets.MANUS_TIAO }}
           YT_ID: ${{ secrets.YT_ID }}
           YT_SEGREDO: ${{ secrets.YT_SEGREDO }}
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
         run: |
           mkdir -p fabrica/saida
-          for NN in $(python fabrica/agenda.py em_producao); do python fabrica/pedidos.py $NN --enviar || echo "pedidos $NN falhou"; done
+          python fabrica/manus_imagens.py || echo "manus falhou (segue para a Cloudflare)"
       - name: gerar
         env:
           CLOUDFLARE_TIAO: ${{ secrets.CLOUDFLARE_TIAO }}
