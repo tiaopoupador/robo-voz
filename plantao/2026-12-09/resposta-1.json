@@ -1,0 +1,643 @@
+{
+ "shorts": [
+  {
+   "id": "01-selic-mantida",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
+    ],
+    "trechos": [
+     "manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida",
+     "De junho de 2025 a março desde ano, a Selic ficou em 15% ao ano, o maior nível em quase 20 anos",
+     "De abril a setembro, o Copom cortou os juros cinco vezes"
+    ]
+   },
+   "titulo_yt": "Selic parada em 13,75%: seus juros vão cair? 🚨 #shorts",
+   "titulo_curto": "Selic parada em 13,75%: seus juros vão cair?",
+   "descricao_yt": "O Banco Central parou de cortar os juros. A Selic ficou em 13,75% ao ano pela segunda vez seguida. O que isso quer dizer pro seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Copom, 09/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #selic #juros #economia #shorts",
+   "legenda": "O Banco Central parou de cortar os juros: a Selic ficou em 13,75% ao ano pela segunda vez seguida. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Copom (09/12/2026).\n\n#plantaodotiao #selic #juros #economia #seubolso",
+   "legenda_curta": "O Banco Central parou de cortar os juros: a Selic ficou em 13,75% ao ano. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "selic",
+    "copom",
+    "juros",
+    "banco central",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Banco Central parou de cortar os juros hoje. A Selic ficou em treze vírgula setenta e cinco por cento ao ano. E agora, isso pesa no seu bolso?",
+     "tela": "O Banco Central parou de cortar os juros hoje. A Selic ficou em 13,75% ao ano. E agora, isso pesa no seu bolso?"
+    },
+    {
+     "fala": "A decisão do Copom foi por unanimidade e é a segunda vez seguida que a Selic fica parada nesse número.",
+     "tela": "A decisão do Copom foi por unanimidade e é a segunda vez seguida que a Selic fica parada nesse número."
+    },
+    {
+     "fala": "Lembra do começo? De junho de dois mil e vinte e cinco a março deste ano, a Selic ficou em quinze por cento, o maior nível em quase vinte anos.",
+     "tela": "Lembra do começo? De junho de 2025 a março deste ano, a Selic ficou em 15%, o maior nível em quase 20 anos."
+    },
+    {
+     "fala": "Depois, de abril a setembro, o Copom cortou os juros cinco vezes. Só que agora o corte parou.",
+     "tela": "Depois, de abril a setembro, o Copom cortou os juros 5 vezes. Só que agora o corte parou."
+    },
+    {
+     "fala": "O motivo, segundo o Banco Central: tensão no câmbio, guerra no Oriente Médio e o El Niño. O Copom pediu serenidade e cautela.",
+     "tela": "O motivo, segundo o Banco Central: tensão no câmbio, guerra no Oriente Médio e o El Niño. O Copom pediu serenidade e cautela."
+    },
+    {
+     "fala": "Agora, presta atenção: quando os juros básicos ficam altos, o que acontece com o crédito e com as parcelas que você paga?",
+     "tela": "Agora, presta atenção: quando os juros básicos ficam altos, o que acontece com o crédito e com as parcelas que você paga?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como foi o caminho da Selic até aqui, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como foi o caminho da Selic até aqui, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Banco Central *parou de cortar* os juros",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 13.75,
+     "antes": "",
+     "depois": "% ao ano",
+     "rotulo": "a Selic hoje",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "A DECISÃO DE HOJE",
+     "itens": [
+      {
+       "t": "Votação unânime",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "t": "Selic mantida",
+       "ok": false,
+       "linha": 1,
+       "palavra": 8
+      },
+      {
+       "t": "2.ª vez seguida",
+       "ok": false,
+       "linha": 1,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 5,
+     "tipo": "compara",
+     "titulo": "Selic ao longo do tempo",
+     "de": "15%",
+     "para": "13,75%",
+     "rotuloDe": "jun/2025 a mar/2026",
+     "rotuloPara": "hoje",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 22,
+     "tipo": "manchete",
+     "texto": "O *maior nível* em quase 20 anos",
+     "emoji": "📈"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Cortes da Selic de abril a setembro",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "cortes",
+       "valor": 5,
+       "txt": "5 cortes"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 0,
+       "txt": "parou"
+      }
+     ],
+     "destaque": 1,
+     "nota": "O corte parou!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Por que o BC pisou no freio?",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Câmbio",
+       "valor": "tensão",
+       "ok": false,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "emoji": "💣",
+       "t": "Guerra",
+       "valor": "Oriente Médio",
+       "ok": false,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "🌦️",
+       "t": "El Niño",
+       "valor": "clima",
+       "ok": false,
+       "linha": 4,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Juros altos: e o seu *crédito*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 11,
+     "tipo": "pergunta",
+     "texto": "Como foi o caminho da Selic? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-poupanca-saques",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995"
+    ],
+    "trechos": [
+     "retirada líquida de R$ 14,74 bilhões em novembro, o pior resultado para o mês desde o início da série histórica, em 1995",
+     "os brasileiros depositaram R$ 344,43 bilhões na poupança e sacaram R$ 359,17 bilhões",
+     "De janeiro a novembro, a poupança acumula retirada líquida de R$ 90,05 bilhões",
+     "Dezembro costuma apresentar resultados mais favoráveis para a poupança, em parte devido ao pagamento do décimo terceiro salário"
+    ]
+   },
+   "titulo_yt": "Poupança: saque recorde em novembro. Por quê? 💰 #shorts",
+   "titulo_curto": "Poupança: saque recorde em novembro. Por quê?",
+   "descricao_yt": "A poupança teve a maior retirada para um mês de novembro desde 1995. O que os números mostram, sem opinião de partido: só a conta.\n\nVocê tirou dinheiro da poupança? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central, 09/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #poupanca #economia #shorts",
+   "legenda": "A poupança teve a maior retirada para um mês de novembro desde 1995. Você tirou dinheiro de lá?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central (09/12/2026).\n\n#plantaodotiao #poupanca #economia #seubolso",
+   "legenda_curta": "A poupança teve a maior retirada para novembro desde 1995. Você tirou dinheiro de lá? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "poupança",
+    "banco central",
+    "décimo terceiro",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Os brasileiros tiraram da poupança catorze bilhões e setecentos e quarenta milhões de reais a mais do que colocaram em novembro. Foi o pior novembro desde mil novecentos e noventa e cinco!",
+     "tela": "Os brasileiros tiraram da poupança R$ 14,74 bilhões a mais do que colocaram em novembro. Foi o pior novembro desde 1995!"
+    },
+    {
+     "fala": "Em novembro, a gente depositou trezentos e quarenta e quatro bilhões e quatrocentos e trinta milhões de reais. Só que sacou trezentos e cinquenta e nove bilhões e cento e setenta milhões.",
+     "tela": "Em novembro, a gente depositou R$ 344,43 bilhões. Só que sacou R$ 359,17 bilhões."
+    },
+    {
+     "fala": "Em outubro, a retirada líquida já tinha sido de oito bilhões e oitocentos e oitenta milhões. Novembro ficou bem maior.",
+     "tela": "Em outubro, a retirada líquida já tinha sido de R$ 8,88 bilhões. Novembro ficou bem maior."
+    },
+    {
+     "fala": "E olha só: foi cerca de cinco vezes mais do que em novembro de dois mil e vinte e cinco, que tinha sido de dois bilhões e oitocentos e sessenta milhões.",
+     "tela": "E olha só: foi cerca de 5 vezes mais do que em novembro de 2025, que tinha sido de R$ 2,86 bilhões."
+    },
+    {
+     "fala": "De janeiro a novembro, a retirada líquida soma noventa bilhões e cinco milhões de reais. Isso já passa do que saiu no ano passado inteiro.",
+     "tela": "De janeiro a novembro, a retirada líquida soma R$ 90,05 bilhões. Isso já passa do que saiu no ano passado inteiro."
+    },
+    {
+     "fala": "Dezembro costuma ser mais favorável para a poupança, em parte por causa do décimo terceiro. Você vai colocar dinheiro lá ou tirar?",
+     "tela": "Dezembro costuma ser mais favorável para a poupança, em parte por causa do décimo terceiro. Você vai colocar dinheiro lá ou tirar?"
+    },
+    {
+     "fala": "Você tirou dinheiro da poupança? Comenta SIM ou NÃO! E se quiser saber quanto a poupança rendeu em novembro, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Você tirou dinheiro da poupança? Comenta SIM ou NÃO! E se quiser saber quanto a poupança rendeu em novembro, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Poupança: *maior saque* de novembro",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 14.74,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "retirada líquida em novembro",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Poupança em novembro",
+     "de": "R$ 344,43 bi",
+     "para": "R$ 359,17 bi",
+     "rotuloDe": "depositado",
+     "rotuloPara": "sacado",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Retirada líquida na poupança",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "out/2026",
+       "valor": 8.88,
+       "txt": "R$ 8,88 bi"
+      },
+      {
+       "rotulo": "nov/2026",
+       "valor": 14.74,
+       "txt": "R$ 14,74 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Subiu em um mês!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Novembro: este ano contra o ano passado",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "nov/2025",
+       "valor": 2.86,
+       "txt": "R$ 2,86 bi"
+      },
+      {
+       "rotulo": "nov/2026",
+       "valor": 14.74,
+       "txt": "R$ 14,74 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Cerca de 5 vezes mais!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 90.05,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "retirada líquida de janeiro a novembro",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 16,
+     "tipo": "lista",
+     "titulo": "DE JANEIRO A NOVEMBRO",
+     "itens": [
+      {
+       "t": "Retirada: R$ 90,05 bi",
+       "ok": false,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "t": "Passa o ano passado inteiro",
+       "ok": false,
+       "linha": 4,
+       "palavra": 16
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "E em dezembro?",
+     "cards": [
+      {
+       "emoji": "💰",
+       "t": "Décimo terceiro",
+       "valor": "mais dinheiro",
+       "ok": true,
+       "linha": 5,
+       "palavra": 9
+      },
+      {
+       "emoji": "🏦",
+       "t": "Poupança",
+       "valor": "costuma ir melhor",
+       "linha": 5,
+       "palavra": 1
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você tirou dinheiro da poupança?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 14,
+     "tipo": "pergunta",
+     "texto": "Quanto a poupança rendeu? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-emprego-industria",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos"
+    ],
+    "trechos": [
+     "O emprego na indústria de transformação caiu 0,5% em outubro, na comparação com setembro, e atingiu o menor nível desde julho de 2024",
+     "terceira queda consecutiva do indicador, que acumula retração de 1,1% desde agosto",
+     "Na comparação com outubro de 2025, o emprego no setor recuou 1,3%",
+     "Massa salarial: recuo de 0,9%",
+     "Rendimento médio: redução de 0,4%"
+    ]
+   },
+   "titulo_yt": "Emprego na indústria cai e chega ao menor nível em 2 anos 📉 #shorts",
+   "titulo_curto": "Emprego na indústria cai ao menor nível em 2 anos",
+   "descricao_yt": "O emprego na indústria caiu pela terceira vez seguida e chegou ao menor nível desde julho de 2024. O que os números dizem, sem opinião de partido: só a conta.\n\nIsso preocupa você? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Confederação Nacional da Indústria, 09/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #emprego #industria #economia #shorts",
+   "legenda": "O emprego na indústria caiu pela terceira vez seguida e chegou ao menor nível desde julho de 2024. Isso preocupa você?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da CNI (09/12/2026).\n\n#plantaodotiao #emprego #industria #economia #seubolso",
+   "legenda_curta": "O emprego na indústria caiu pela terceira vez seguida e chegou ao menor nível desde julho de 2024. Isso preocupa você? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "emprego",
+    "indústria",
+    "CNI",
+    "salário",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O emprego na indústria caiu meio por cento em outubro e chegou ao menor nível em dois anos. Será que isso mexe com o seu bolso?",
+     "tela": "O emprego na indústria caiu 0,5% em outubro e chegou ao menor nível em 2 anos. Será que isso mexe com o seu bolso?"
+    },
+    {
+     "fala": "É o menor nível desde julho de dois mil e vinte e quatro, e a terceira queda seguida. Desde agosto, a queda soma um vírgula um por cento.",
+     "tela": "É o menor nível desde julho de 2024, e a terceira queda seguida. Desde agosto, a queda soma 1,1%."
+    },
+    {
+     "fala": "Comparando com outubro do ano passado, o emprego no setor recuou um vírgula três por cento. Os dados são da Confederação Nacional da Indústria.",
+     "tela": "Comparando com outubro do ano passado, o emprego no setor recuou 1,3%. Os dados são da Confederação Nacional da Indústria."
+    },
+    {
+     "fala": "Não foi só o emprego. A massa salarial recuou zero vírgula nove por cento, e o rendimento médio caiu zero vírgula quatro por cento.",
+     "tela": "Não foi só o emprego. A massa salarial recuou 0,9%, e o rendimento médio caiu 0,4%."
+    },
+    {
+     "fala": "O faturamento caiu um vírgula três por cento, as horas trabalhadas recuaram zero vírgula dois por cento, e o uso da capacidade das fábricas ficou em setenta e seis vírgula um por cento.",
+     "tela": "O faturamento caiu 1,3%, as horas trabalhadas recuaram 0,2%, e o uso da capacidade das fábricas ficou em 76,1%."
+    },
+    {
+     "fala": "Agora, presta atenção: quando o emprego e o salário caem juntos num setor, o que sobra no bolso de quem trabalha nele?",
+     "tela": "Agora, presta atenção: quando o emprego e o salário caem juntos num setor, o que sobra no bolso de quem trabalha nele?"
+    },
+    {
+     "fala": "Isso preocupa você? Comenta SIM ou NÃO! E se quiser saber como foi o emprego na indústria no ano todo, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso preocupa você? Comenta SIM ou NÃO! E se quiser saber como foi o emprego na indústria no ano todo, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Emprego na indústria *cai* de novo",
+     "emoji": "📉"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 0.5,
+     "antes": "- ",
+     "depois": "% em outubro",
+     "rotulo": "emprego na indústria",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O RECADO DOS NÚMEROS",
+     "itens": [
+      {
+       "t": "Menor nível desde jul/2024",
+       "ok": false,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "t": "3.ª queda seguida",
+       "ok": false,
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "t": "Queda de 1,1% desde agosto",
+       "ok": false,
+       "linha": 1,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Emprego na indústria",
+     "de": "outubro/2025",
+     "para": "- 1,3%",
+     "rotuloDe": "um ano atrás",
+     "rotuloPara": "outubro/2026",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Outubro, contra setembro",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "emprego",
+       "valor": 0.5,
+       "txt": "- 0,5%"
+      },
+      {
+       "rotulo": "salários",
+       "valor": 0.9,
+       "txt": "- 0,9%"
+      },
+      {
+       "rotulo": "rend. médio",
+       "valor": 0.4,
+       "txt": "- 0,4%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "A massa salarial caiu mais!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Outros sinais da indústria",
+     "cards": [
+      {
+       "emoji": "🏭",
+       "t": "Faturamento",
+       "valor": "- 1,3%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 2
+      },
+      {
+       "emoji": "⏱️",
+       "t": "Horas trabalhadas",
+       "valor": "- 0,2%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "⚙️",
+       "t": "Uso das fábricas",
+       "valor": "76,1%",
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Emprego e salário *caindo juntos*",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso preocupa você?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 12,
+     "tipo": "pergunta",
+     "texto": "E no ano todo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}
