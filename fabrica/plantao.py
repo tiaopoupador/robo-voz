@@ -73,6 +73,8 @@ for sh in SPEC["shorts"]:
                     f"{pub}/voz.wav"], check=True)
     props = {"voz": f"plantao/{DIA}/{sh['id']}/voz.wav", "musica": "musica/Interloper.mp3", "volMusica": 0.6,  # medido: a Interloper tem -20,9 LUFS; a 0,6 fica perto de -25, como no Tião Conversa (-26). Ed, 25/11: «aquele que parece de noticiario urgente»
              "palavras": leg, "quadros": quadros, "fim": round(fim - (RESP if sh.get("loop") else 0), 2), "cauda": 0.05 if sh.get("loop") else 0.6,  # loop: acaba colado na última palavra (Ed, 25/11, ideia 4)
+             # 09/12: cada Short com a sua cara (paleta, fundo e lado do Tião); muda a cada dia e entre os Shorts do mesmo dia
+             "estilo": (__import__("datetime").date.fromisoformat(DIA).toordinal() * 2 + SPEC["shorts"].index(sh)) % 6,
              "rotulo": "SEGUE", "faixa": "SEGUE O PLANTÃO DO TIÃO   •   TODO DIA, O QUE MUDA NO SEU BOLSO   •   DEIXA O SEU LIKE!   •   "}
     json.dump(props, open(f"{pub}/props.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{sh['id']}: {fim:.1f} s, {len(quadros)} quadros")

@@ -17,7 +17,18 @@ import { AbsoluteFill, Audio, Img, Sequence, staticFile, useVideoConfig } from "
 import { COR, caixa, fontFamily, m, flutua, txt, useT } from "../motion/kit";
 import { Emoji, Som } from "../motion/vivo";
 
-const AZUL = "#0E1A2B", AZUL2 = "#1B2F4D", VERMELHO = "#D62828", AMARELO = "#FFD43B";
+// 09/12/2026 (Ed: «sim pode fazer»): cada Short com a SUA cara. Pela pesquisa, 40 Shorts iguais (mesmo fundo azul, mesma voz,
+// mesmo molde) é o que a regra de spam do YouTube chama de «conteúdo repetitivo». Agora cada um sai com uma paleta, um desenho de
+// fundo e o Tião de um lado, mudando de pose com a história (pensativo, explica, aponta, alerta). O plantao.py escolhe o «estilo».
+const ESTILOS = [
+  { fundo: "#0E1A2B", fundo2: "#1B2F4D", topo: "#D62828", destaque: "#FFD43B", padrao: "faixas" },
+  { fundo: "#2A0E16", fundo2: "#4D1B2A", topo: "#E85D04", destaque: "#FFD43B", padrao: "pontos" },
+  { fundo: "#0B2218", fundo2: "#14432E", topo: "#2B9348", destaque: "#FFE66D", padrao: "grade" },
+  { fundo: "#1A1033", fundo2: "#33205E", topo: "#9D4EDD", destaque: "#FFD43B", padrao: "ondas" },
+  { fundo: "#2B1A0E", fundo2: "#5A3416", topo: "#C1121F", destaque: "#FFB703", padrao: "pontos" },
+  { fundo: "#0A2A33", fundo2: "#125565", topo: "#F4511E", destaque: "#FFE66D", padrao: "grade" },
+];
+let AZUL = "#0E1A2B", AZUL2 = "#1B2F4D", VERMELHO = "#D62828", AMARELO = "#FFD43B", PADRAO = "faixas", LADO: "dir" | "esq" = "dir";
 type Palavra = [number, number, string];
 type Quadro =
   | { ini: number; tipo: "manchete"; texto: string; sobre?: string; emoji?: string }
@@ -28,7 +39,7 @@ type Quadro =
   | { ini: number; tipo: "grafico"; titulo?: string; modo?: "barras" | "linha"; barras: { rotulo: string; valor: number; txt?: string }[]; destaque?: number; nota?: string; cor?: "verde" | "vermelho" }
   | { ini: number; tipo: "cards"; titulo?: string; cards: { emoji?: string; t: string; valor?: string; ok?: boolean; em?: number }[]; passo?: number }
   | { ini: number; tipo: "inscrever"; texto?: string };
-export type DadosPlantao = { voz: string; musica?: string; volMusica?: number; palavras: Palavra[]; quadros: Quadro[]; fim: number; cauda?: number; data?: string; faixa?: string; rotulo?: string };
+export type DadosPlantao = { voz: string; musica?: string; volMusica?: number; palavras: Palavra[]; quadros: Quadro[]; fim: number; cauda?: number; data?: string; faixa?: string; rotulo?: string; estilo?: number };
 export const PLANTAO_VAZIO: DadosPlantao = { voz: "", palavras: [], quadros: [], fim: 10 };
 
 const Y_QUADRO = 250, H_QUADRO = 1000, Y_LEG = 1270, Y_FAIXA = 1520;
@@ -68,8 +79,10 @@ const Fundo: React.FC<{ batidas: number[] }> = ({ batidas }) => {
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 38%, ${AZUL2} 0%, ${AZUL} ${58 + 6 * Math.sin(t * 1.4)}%)` }} />
-      <AbsoluteFill style={{ backgroundImage: `repeating-linear-gradient(-35deg, rgba(255,255,255,0.035) 0 38px, transparent 38px 96px)`, backgroundPosition: `${t * 60}px 0` }} />
-      <AbsoluteFill style={{ backgroundImage: `radial-gradient(#ffffff16 2.4px, transparent 2.8px)`, backgroundSize: "44px 44px", transform: `translate(${-t * 10}px, ${-t * 6}px) scale(1.08)` }} />
+      {PADRAO === "faixas" && <AbsoluteFill style={{ backgroundImage: `repeating-linear-gradient(-35deg, rgba(255,255,255,0.035) 0 38px, transparent 38px 96px)`, backgroundPosition: `${t * 60}px 0` }} />}
+      {PADRAO === "grade" && <AbsoluteFill style={{ backgroundImage: `linear-gradient(rgba(255,255,255,0.05) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,0.05) 2px, transparent 2px)`, backgroundSize: "90px 90px", backgroundPosition: `0 ${t * 25}px` }} />}
+      {PADRAO === "ondas" && <AbsoluteFill style={{ backgroundImage: `repeating-radial-gradient(circle at 50% 110%, rgba(255,255,255,0.045) 0 22px, transparent 22px 70px)`, transform: `scale(${1.05 + 0.03 * Math.sin(t * 0.8)})` }} />}
+      <AbsoluteFill style={{ backgroundImage: `radial-gradient(#ffffff${PADRAO === "pontos" ? "22" : "12"} ${PADRAO === "pontos" ? 3.4 : 2.4}px, transparent ${PADRAO === "pontos" ? 4 : 2.8}px)`, backgroundSize: PADRAO === "pontos" ? "58px 58px" : "44px 44px", transform: `translate(${-t * 10}px, ${-t * 6}px) scale(1.08)` }} />
       <div style={{ position: "absolute", top: -300, bottom: -300, width: 380, left: ((t * 300) % 2400) - 700, background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.07), transparent)", transform: "rotate(18deg)" }} />
       <AbsoluteFill style={{ boxShadow: `inset 0 0 ${120 + 80 * alarme}px rgba(214,40,40,${0.25 + 0.45 * alarme})` }} />
     </AbsoluteFill>
@@ -427,6 +440,24 @@ const Inscrever: React.FC<{ q: Extract<Quadro, { tipo: "inscrever" }> }> = ({ q 
   );
 };
 
+// o Tião no canto de baixo do quadro: entra no começo, respira, e troca de pose a cada quadro (com um pulinho)
+const POSE: Record<string, string> = { manchete: "P1", numero: "P4", lista: "P2", compara: "P3", pergunta: "P3", grafico: "P2", cards: "P2", inscrever: "P2" };
+const Tiao: React.FC<{ qs: Quadro[] }> = ({ qs }) => {
+  const t = useT(); const i = Math.max(0, qs.findIndex((q, k) => t >= (k === 0 ? 0 : q.ini) && t < (qs[k + 1]?.ini ?? 9999)));
+  const q = qs[i]; if (!q) return null;
+  let pose = POSE[q.tipo] ?? "P2";
+  if (q.tipo === "numero" && (q as any).cor === "verde") pose = "P2";
+  if (q.tipo === "manchete" && i > 0) pose = i % 2 ? "P3" : "P1";
+  const desde = i === 0 ? 0 : q.ini, pulo = Math.sin(cl((t - desde) / 0.32) * Math.PI) * 26, entra = i === 0 ? 1 : 1;
+  const H = 500, resp = Math.sin(t * 2.4) * 5;
+  return (
+    <div style={{ position: "absolute", top: Y_QUADRO + H_QUADRO - H + 20, [LADO === "dir" ? "right" : "left"]: -30, height: H, zIndex: 5,
+      transform: `translateY(${-pulo + resp}px) scaleX(${LADO === "esq" ? -1 : 1})`, opacity: entra }}>
+      <Img src={staticFile(`marca/poses/${pose}.png`)} style={{ height: H, filter: "drop-shadow(0 12px 18px rgba(0,0,0,0.5))" }} />
+    </div>
+  );
+};
+
 const Legenda: React.FC<{ palavras: Palavra[] }> = ({ palavras }) => {
   const t = useT();
   const blocos: Palavra[][] = []; let cur: Palavra[] = [];
@@ -478,11 +509,13 @@ const Faixa: React.FC<{ texto: string; rotulo: string }> = ({ texto, rotulo }) =
 
 export const PlantaoShort: React.FC<DadosPlantao> = (d) => {
   const { fps } = useVideoConfig();
+  const E = ESTILOS[(d.estilo ?? 0) % ESTILOS.length];
+  AZUL = E.fundo; AZUL2 = E.fundo2; VERMELHO = E.topo; AMARELO = E.destaque; PADRAO = E.padrao; LADO = (d.estilo ?? 0) % 2 ? "esq" : "dir";
   const qs = [...d.quadros].sort((a, b) => a.ini - b.ini); const batidas = qs.map((q) => q.ini);
   return (
     <AbsoluteFill style={{ background: AZUL, fontFamily, overflow: "hidden" }}>
       <Fundo batidas={batidas} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: Y_QUADRO, height: H_QUADRO }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: Y_QUADRO, height: H_QUADRO, transform: `translateX(${LADO === "dir" ? -55 : 55}px) scale(0.88)`, transformOrigin: "50% 40%" }}>
         {qs.map((q, i) => {
           // 26/11: o 1.º quadro começa no quadro 0 e já inteiro (é ele que vira a capa no TikTok e no YouTube)
           const de = i === 0 ? 0 : Math.round(q.ini * fps), ate = Math.round((qs[i + 1]?.ini ?? d.fim + 0.6) * fps);
@@ -498,6 +531,7 @@ export const PlantaoShort: React.FC<DadosPlantao> = (d) => {
         })}
       </div>
       {qs.map((q, i) => i === 0 ? null : <Sequence key={"c" + i} from={Math.round(q.ini * fps)} durationInFrames={6} layout="none"><Clarao /></Sequence>)}
+      <Tiao qs={qs} />
       <Topo fim={d.fim} batidas={batidas} />
       <Legenda palavras={d.palavras} />
       <Faixa rotulo={d.rotulo ?? "ASSISTA"} texto={d.faixa ?? "ASSISTA À HISTÓRIA INTEIRA NO CANAL TIÃO POUPADOR   •   SE INSCREVE E DEIXA O SEU LIKE!   •   "} />

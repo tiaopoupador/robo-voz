@@ -12,7 +12,7 @@ import datetime as dt, glob, html, json, os, re, sys, urllib.request
 P = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + "/.."); sys.path.insert(0, P)
 DIA = sys.argv[1]; ENSAIO = "--ensaio" in sys.argv
 MODELO = "claude-sonnet-5-5"   # US$ 2 / US$ 10 por milhão de tokens (o mesmo do posts.py e do idiomas.py)
-HORAS = ["08:00", "12:00", "18:30", "21:00"]  # Brasília (Ed aprovou 3 a 25/11; o das 8h a 26/11: «Temos que ter um video saindo de manha»)
+HORAS = ["12:00", "19:00"]  # 09/12 (Ed: «sim podemos testar»): 2 por dia, 2 semanas, para cada um ser mais trabalhado. Antes: 08:00, 12:00, 18:30, 21:00  # Brasília (Ed aprovou 3 a 25/11; o das 8h a 26/11: «Temos que ter um video saindo de manha»)
 env = dict(os.environ)
 if os.path.exists(P + "/acessos.env"):
     env.update({k: v for k, v in (l.strip().split("=", 1) for l in open(P + "/acessos.env", encoding="utf-8") if "=" in l and not l.startswith("#")) if k not in env})
@@ -78,7 +78,7 @@ REGRAS DO DONO DO CANAL (todas obrigatórias):
 8. Títulos: «titulo_yt» até 95 letras, com o termo que o povo busca no começo, mistério honesto, 1 emoji e « #shorts» no fim. «titulo_curto» até 60 letras sem emoji. «descricao_yt», «legenda», «legenda_curta» (até 250 letras) e «tags» no MESMO molde do exemplo, com a fonte citada («Fonte: Agência Brasil, com dados do <órgão>, <data>.») e o link do app igual ao do exemplo.
 9. «fonte»: as URLs usadas e os trechos EXATOS (copiados letra por letra) que provam cada número.
 
-Responda SÓ com um JSON: {"shorts":[ {quatro Shorts no formato do exemplo} ]}, o mais urgente primeiro: ele sai às 8h da manhã, na hora do café, e deve ser o que mexe no bolso HOJE (um prazo, um pagamento, um preço novo). Os outros saem às 12h, 18h30 e 21h."""
+Responda SÓ com um JSON: {"shorts":[ {três Shorts no formato do exemplo} ]}, do melhor para o pior: só os 2 primeiros que passarem na conferência vão ao ar (12h e 19h). O 1.º deve ser o que mexe no bolso HOJE (um prazo, um pagamento, um preço novo). Os três com assuntos bem diferentes entre si."""
 
 def pedir(msg, de_novo=True):
     # 08/12: a 28/11 e a 07/12 o Claude respondeu só com texto (~960 tokens, sem JSON) e o dia inteiro caiu.
