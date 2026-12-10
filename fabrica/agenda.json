@@ -14,7 +14,8 @@
   "21",
   "22",
   "23",
-  "24"
+  "24",
+  "25"
  ],
  "calendario": [
   {
@@ -385,9 +386,28 @@
     "id": "dBlRSjMnqdU",
     "canal": "@fundamentosdegraham"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro e cenas parte 1 prontos; imagens pela Manus. O Gilmar não assina; o Kauã perde 5 mil",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Gilmar",
+    "Doutor Wagner (o homem da pasta)",
+    "Kauã (garagista)",
+    "Renato (gancho)"
+   ]
+  },
+  {
+   "nn": "26",
+   "quando": "2027-01-09 17:00",
+   "formato": "longo-motion",
+   "titulo": "A Classe Média Alta Está Quebrada e Ninguém Quer Admitir",
+   "modelo": {
+    "id": "TguCTXl1ag0",
+    "canal": "@falabarsi"
+   },
+   "estado": "10/12: tema escolhido ao escrever o 25 (o fim do 25 chama este título); o guincho leva a caminhonete do Renato",
+   "elenco": [
+    "Tião",
+    "Renato"
    ]
   }
  ],
@@ -484,6 +504,11 @@
    "id": "uy7ykb0XPhM",
    "canal": "@tucoinveste",
    "titulo": "Você Ganhou na Loteria (E Apareceu no Trabalho no Dia Seguinte)"
+  },
+  {
+   "id": "dBlRSjMnqdU",
+   "canal": "@fundamentosdegraham",
+   "titulo": "Depois que Você Aprende Economia Ninguém Consegue te Fazer de Idiota"
   }
  ],
  "ultima_fonte": "geral",
