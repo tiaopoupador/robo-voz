@@ -12,7 +12,8 @@
   "19",
   "20",
   "21",
-  "22"
+  "22",
+  "23"
  ],
  "calendario": [
   {
@@ -344,9 +345,12 @@
     "id": "13y6cxNz96A",
     "canal": "@falabarsi"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro (2 rodadas do revisor) e cenas parte 1 prontos; imagens pela Manus. O modelo virou privado: estudado o Prosa que Rende 8PJBap1czs4 (mesmo tema)",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Seu Aurélio",
+    "Seu Osvaldo (irmão)",
+    "Gilmar (gancho)"
    ]
   },
   {
@@ -456,6 +460,16 @@
    "id": "CyPWw8odf7Q",
    "canal": "@dinheirodescomplicadooficial",
    "titulo": "Como Resorts All-Inclusive Ganham Dinheiro"
+  },
+  {
+   "id": "13y6cxNz96A",
+   "canal": "@falabarsi",
+   "titulo": "Quanto R$ 1 MILHÃO Te Paga Por Mês? (A Conta de Verdade) (privado; só o título)"
+  },
+  {
+   "id": "8PJBap1czs4",
+   "canal": "@ProsaqueRende",
+   "titulo": "Quase o dobro: um milhão rende R$ 9.200. mas só R$ 5.300 sobrevivem à inflação"
   }
  ],
  "ultima_fonte": "geral",
