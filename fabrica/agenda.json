@@ -8,7 +8,8 @@
   "15",
   "16",
   "17",
-  "18"
+  "18",
+  "19"
  ],
  "calendario": [
   {
@@ -269,9 +270,13 @@
     "id": "r7V7L601y_g",
     "canal": "@tucoinveste"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro (2 rodadas do revisor) e cenas parte 1 prontos; imagens pela Manus",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Valéria",
+    "Renato (ex da Valéria)",
+    "Seu Aurélio",
+    "Dona Cida"
    ]
   },
   {
@@ -417,6 +422,11 @@
    "id": "g2jjQhlPaqY",
    "canal": "@conversacombarsi",
    "titulo": "Quase Ninguém no Brasil Chega aos R$ 100 Mil Guardados"
+  },
+  {
+   "id": "r7V7L601y_g",
+   "canal": "@tucoinveste",
+   "titulo": "Ela Ficou com a Casa no Divórcio, 10 Anos Depois, Ela Descobriu o Que Você Construiu"
   }
  ],
  "ultima_fonte": "geral",
