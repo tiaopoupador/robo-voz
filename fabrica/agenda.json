@@ -9,7 +9,8 @@
   "16",
   "17",
   "18",
-  "19"
+  "19",
+  "20"
  ],
  "calendario": [
   {
@@ -288,9 +289,12 @@
     "id": "hSPc6Hl1Al8",
     "canal": "@meuinssbrasil"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro (1 rodada do revisor, 1 grave corrigido) e cenas parte 1 prontos; imagens pela Manus",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Dona Cida",
+    "Marta",
+    "Dona Nair"
    ]
   },
   {
@@ -427,6 +431,11 @@
    "id": "r7V7L601y_g",
    "canal": "@tucoinveste",
    "titulo": "Ela Ficou com a Casa no Divórcio, 10 Anos Depois, Ela Descobriu o Que Você Construiu"
+  },
+  {
+   "id": "hSPc6Hl1Al8",
+   "canal": "@meuinssbrasil",
+   "titulo": "AVISO URGENTE DOS BANCOS para quem possui CONTA POUPANÇA, fique ligado!"
   }
  ],
  "ultima_fonte": "geral",
