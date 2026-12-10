@@ -28,19 +28,22 @@ for linha in md.split("## Ficha de fontes")[1].splitlines():
     c = [x.strip() for x in linha.strip("|").split("|")]
     if len(c) == 2 and not c[1].startswith(("Fonte", "---", "Valores", "Conta própria")) and c[0] != "Dado no roteiro":
         f = re.sub(r"\s*\(\[.*$", "", c[1]); f = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", f)
+        if "`" in f or ".md" in f: continue   # 09/12: nome de arquivo nosso (biblia.md, NN-fontes.md) saía na descrição pública
         if f not in fontes: fontes.append(f)
 mont = json.load(open(f"{P}/fabrica/saida/{NN}-montagem.json", encoding="utf-8"))
 # Ed, 23/11/2026: «cada video teria que falar uma funcionalidade diferente»: a descricao fala do recurso DESTE video
 _rec = [r["recurso"] for r in json.load(open(f"{P}/fabrica/finmoovi_recursos.json", encoding="utf-8"))["recursos"] if NN in r["usado"]]
+# 09/12: a nota interna entre parênteses («não no app: dizer ...») estava saindo na descrição pública
+_rec = [re.sub(r"\s*\(.*$", "", r).strip() for r in _rec]
 FM_LINHA = ("O recurso do FinMoovi que aparece hoje: " + "; ".join(_rec) + "." if _rec
             else "O FinMoovi mostra para onde foi cada real do mês.")
 mus = ", ".join(m.replace("---", " ").replace("-", " ") for m in mont["musicas"])
 quando = datetime.datetime.strptime(C.PUBLICA, "%Y-%m-%d %H:%M")
 DIA = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"][quando.weekday()]
-desc = f"""📱 FinMoovi, o app do Tião, 7 dias grátis: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=video{NN}
+# 09/12: a história vem primeiro (as 2 primeiras linhas são o que a busca e o YouTube leem); o link do app logo depois
+desc = f"""{C.DESC}
 
-{C.DESC}
-
+📱 FinMoovi, o app do Tião, 7 dias grátis: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=video{NN}
 {FM_LINHA}
 
 ⏱️ Capítulos

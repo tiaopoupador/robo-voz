@@ -25,8 +25,8 @@ VINHETA = 4  # a vinheta entra depois da fala 4 («Vamos começar?»)
 REELS_DE = 1
 REELS_TOPO = "Ganhou *R$ 1.400* de aumento...|e um ano depois pediu|*R$ 100* emprestado|ao porteiro!"  # 01/12: frase isca do Short do gancho
 REELS_EMOJI = "1f631"
-PUBLICA = "2026-12-01 18:00"
-PUBLICA_TXT = "terça, 01/12, às 18h (Brasília, 21h em Lisboa)"
+PUBLICA = "2026-12-03 09:00"
+PUBLICA_TXT = "quinta, 03/12, às 9h (Brasília, 12h em Lisboa)"
 PRAZO = "segunda, 30/11, até as 22h de Brasília (o vídeo vai ao ar terça às 10h)"
 PRAZO_ISO = "2026-11-30T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (o homem tranquilo na varanda com o cafe, a esquerda; a rua cheia e apressada,
