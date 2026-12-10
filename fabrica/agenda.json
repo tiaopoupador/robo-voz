@@ -7,7 +7,8 @@
   "14",
   "15",
   "16",
-  "17"
+  "17",
+  "18"
  ],
  "calendario": [
   {
@@ -251,9 +252,12 @@
     "id": "g2jjQhlPaqY",
     "canal": "@conversacombarsi"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro (2 rodadas do revisor) e cenas parte 1 prontos; imagens pela Manus",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Dona Cida",
+    "Jéssica",
+    "Valéria"
    ]
   },
   {
@@ -408,6 +412,11 @@
    "id": "GdIt_tdFiXY",
    "canal": "@tucoinveste",
    "titulo": "O Que Acontece Se Você Nunca Pagar o Seu Cartão de Crédito? (Passo a Passo)"
+  },
+  {
+   "id": "g2jjQhlPaqY",
+   "canal": "@conversacombarsi",
+   "titulo": "Quase Ninguém no Brasil Chega aos R$ 100 Mil Guardados"
   }
  ],
  "ultima_fonte": "geral",
