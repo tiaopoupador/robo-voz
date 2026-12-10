@@ -88,7 +88,7 @@ o = [f"# Tião Poupador · vídeo {NN}: o que gerar à mão", "",
      f"📁 **Pasta onde salvar tudo:** {PASTA}", "",
      "**Como fazer cada pedido:** abra o link de cada imagem em «Anexar», baixe e anexe no meta.ai (ou no Flow); copie o texto da caixa cinza; gere; salve com o nome indicado, na pasta indicada.",
      "Se algum pedido não ficar bom ou faltar tempo, não tem problema: o robô usa a imagem dele no lugar e o vídeo sai do mesmo jeito.", ""]
-CAPAS = [C.CAPA] + list(getattr(C, "CAPAS_TESTE", []))  # o YouTube testa ate 3 capas (Test & compare)
+CAPAS = ([C.CAPA] + list(getattr(C, "CAPAS_TESTE", [])))[:3]  # 3 capas: o YouTube testa ate 3 (Test & compare). Ed, 10/12: «gerar somente 3 que sao as que realmente vamos usar»
 o += [f"## 1. As capas (meta.ai) · {len(CAPAS)} versões, as mais importantes", "", "No meta.ai, escolha o formato **16:9** (horizontal). De cada versão, salve só a melhor das 2. O YouTube testa as versões e fica com a que mais prende.", ""]
 NOMES = getattr(C, "NOMES", {})
 def arq(cod, n, ext): return f"{cod}_{NOMES[n]}{ext}" if n in NOMES else f"{cod}{ext}"  # o robo acha pelo codigo do comeco

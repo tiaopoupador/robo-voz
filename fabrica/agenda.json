@@ -6,7 +6,8 @@
   "13",
   "14",
   "15",
-  "16"
+  "16",
+  "17"
  ],
  "calendario": [
   {
@@ -232,9 +233,13 @@
     "id": "GdIt_tdFiXY",
     "canal": "@tucoinveste"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro (2 rodadas do revisor) e cenas parte 1 prontos; imagens pela Manus",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Jéssica",
+    "Valéria",
+    "Seu Lourival",
+    "Dona Cida"
    ]
   },
   {
@@ -398,6 +403,11 @@
    "id": "cuRhNlfM62Q",
    "canal": "@tucoinveste",
    "titulo": "Você Escapou da Corrida dos Ratos e Ninguém Percebeu (Veja Como)"
+  },
+  {
+   "id": "GdIt_tdFiXY",
+   "canal": "@tucoinveste",
+   "titulo": "O Que Acontece Se Você Nunca Pagar o Seu Cartão de Crédito? (Passo a Passo)"
   }
  ],
  "ultima_fonte": "geral",

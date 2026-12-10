@@ -120,7 +120,7 @@ def fichas_do_video(NN):
         out[c] = (chave, ped.get(chave, ""), quem_de([refs, chave, ped.get(chave, "")[:250]]))
     for chave, v in img.items():
         if v[0] == "cf": out["cf-" + chave] = (chave, v[2] if len(v) > 2 else "", quem_de([v[1] if isinstance(v[1], str) else "", chave]))
-    capas = [getattr(C, "CAPA", None)] + list(getattr(C, "CAPAS_TESTE", []))
+    capas = ([getattr(C, "CAPA", None)] + list(getattr(C, "CAPAS_TESTE", [])))[:3]  # Ed, 10/12: so 3 capas
     for j, cp in enumerate(c for c in capas if c):
         cc = "CAPA" if j == 0 else f"CAPA-{'ABCDE'[j]}"
         out[cc] = (cp[2] if len(cp) > 2 else "capa", cp[1], quem_de([cp[0], cp[1][:250]]))

@@ -89,7 +89,7 @@ RITMO = 1.0
 VOZ_RITMO = 1.15  # so a voz (premium.md 5)
 CAPA_TEXTO = "ELE SAIU"
 CAPA_LETRAS = {"A": ("ELE SAIU", "SAIU", "amarelo"), "B": ("PEDIU DEMISSÃO? QUEBROU?", "QUEBROU?", "vermelho"),
-               "C": ("O PAPEL QUE EU NÃO ASSINEI", "NÃO ASSINEI", "vermelho"), "D": ("20 MESES DE LIBERDADE", "20 MESES", "verde")}
+               "C": ("O PAPEL QUE EU NÃO ASSINEI", "NÃO ASSINEI", "vermelho")}
 VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "O porteiro pôs a|*CARTA DE DEMISSÃO*|na mesa, e a rua|achou que ele *QUEBROU*!"
@@ -110,8 +110,6 @@ CAPAS_TESTE = [
     (_V, "Warm golden light at a small iron gate: Valeria (the woman from the first reference) holds out a folded fifty reais banknote; "
          "Tiao (the man from the second reference, mustard polo) laughs, refusing. Neighbors peek from windows behind. Leave the top "
          "third empty for the title text.", "cinquenta-no-portao"),
-    (_T, "MONEY mood, green and gold. Tiao (mustard polo) holds a sheet of paper torn in two, one half in each hand, a confident half "
-         "smile. Leave the top third empty for the title text.", "papel-rasgado"),
 ]
 DESC = ("Segunda-feira, sete da manhã: depois de doze anos no mesmo prédio, o Tião pôs a carta de demissão na mesa do síndico. Na quinta, "
         "a rua inteira dizia que ele tinha quebrado, e a Valéria apareceu no portão com uma nota de cinquenta reais.\n\n"
