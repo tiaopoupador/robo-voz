@@ -10,7 +10,8 @@
   "17",
   "18",
   "19",
-  "20"
+  "20",
+  "21"
  ],
  "calendario": [
   {
@@ -306,9 +307,13 @@
     "id": "3bM2XIQ7lAc",
     "canal": "@povinvestimento"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro (2 rodadas do revisor) e cenas parte 1 prontos; imagens pela Manus",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Dona Nair",
+    "vô Sebastião (lembrança)",
+    "tio Dito",
+    "Jéssica (gancho)"
    ]
   },
   {
@@ -436,6 +441,11 @@
    "id": "hSPc6Hl1Al8",
    "canal": "@meuinssbrasil",
    "titulo": "AVISO URGENTE DOS BANCOS para quem possui CONTA POUPANÇA, fique ligado!"
+  },
+  {
+   "id": "3bM2XIQ7lAc",
+   "canal": "@povinvestimento",
+   "titulo": "POV: Você Achou o Caderno do Seu Avô, Ele Depositou Até no Confisco do Collor"
   }
  ],
  "ultima_fonte": "geral",
