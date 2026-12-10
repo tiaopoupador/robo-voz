@@ -5,7 +5,8 @@
   "12",
   "13",
   "14",
-  "15"
+  "15",
+  "16"
  ],
  "calendario": [
   {
@@ -208,12 +209,18 @@
    "formato": "longo-motion",
    "titulo": "O Tião Pediu Demissão e o Bairro Achou Que Ele Quebrou",
    "modelo": {
-    "id": "KVOECfw57_g",
-    "canal": "@darkledger13"
+    "id": "cuRhNlfM62Q",
+    "canal": "@tucoinveste"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro (2 rodadas do revisor) e cenas parte 1 prontos; modelo trocado (o do Dark Ledger KVOECfw57_g saiu do ar); imagens pela Manus",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Seu Aurélio (síndico)",
+    "Gilmar",
+    "Valéria",
+    "Sandra",
+    "Jéssica",
+    "Dona Cida"
    ]
   },
   {
@@ -386,6 +393,11 @@
    "id": "Twfdb7D1jq4",
    "canal": "@falabarsi",
    "titulo": "5 Sinais de Que Você Está Ficando Rico (Mesmo Sem Perceber) (privado; só o título)"
+  },
+  {
+   "id": "cuRhNlfM62Q",
+   "canal": "@tucoinveste",
+   "titulo": "Você Escapou da Corrida dos Ratos e Ninguém Percebeu (Veja Como)"
   }
  ],
  "ultima_fonte": "geral",
