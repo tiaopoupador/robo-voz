@@ -91,8 +91,7 @@
   {
    "recurso": "calculadora de juros compostos (está no SITE finmoovi.com, não no app: dizer «no site do FinMoovi»)",
    "palavras": [
-    "juros compostos",
-    "simulador"
+    "juros compostos"
    ],
    "clipe": "8-calculadoras/calculadora-juros-compostos__desktop-16-9.mp4",
    "usado": [
@@ -139,6 +138,26 @@
    "clipe": "8-calculadoras/calculadora-reserva__desktop-16-9.mp4",
    "usado": [
     "13"
+   ]
+  },
+  {
+   "recurso": "calculadora de financiamento (está no SITE finmoovi.com: dizer «no site do FinMoovi»)",
+   "palavras": [
+    "calculadora de financiamento"
+   ],
+   "clipe": "8-calculadoras/calculadora-financiamento__desktop-16-9.mp4",
+   "usado": [
+    "14"
+   ]
+  },
+  {
+   "recurso": "simulador de investimento (está no SITE finmoovi.com: dizer «no site do FinMoovi»)",
+   "palavras": [
+    "simulador de investimento"
+   ],
+   "clipe": "8-calculadoras/simulador-investimento__desktop-16-9.mp4",
+   "usado": [
+    "15"
    ]
   }
  ]

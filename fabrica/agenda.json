@@ -3,7 +3,9 @@
   "10",
   "11",
   "12",
-  "13"
+  "13",
+  "14",
+  "15"
  ],
  "calendario": [
   {
@@ -190,12 +192,12 @@
    "nn": "15",
    "quando": "2026-12-25 10:00",
    "formato": "conversa",
-   "titulo": "5 Sinais de Que Você Está Ficando Rico (Mesmo Sem Perceber)",
+   "titulo": "6 Sinais de Que Você Está Ficando Rico (Mesmo Sem Perceber)",
    "modelo": {
-    "id": "Twfdb7D1jq4",
-    "canal": "@falabarsi"
+    "id": "KWFIcb8LPNM",
+    "canal": "@OInvestidorSincero"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus; 10/12: o modelo do Fala Barsi virou privado, trocado pelo «6 Sinais» do Investidor Sincero (10,6x)",
    "elenco": [
     "Tião"
    ]
@@ -364,6 +366,26 @@
   {
    "id": "IGT_46yYC0Q",
    "canal": "@dinheirodescomplicadooficial"
+  },
+  {
+   "id": "lB8tO-vo3bU",
+   "canal": "@dinheirodescomplicadooficial",
+   "titulo": "Por Que Pessoas Com Menos Dinheiro Sempre Têm Mais Que Você"
+  },
+  {
+   "id": "jteQALu5ao0",
+   "canal": "@ProsaqueRende",
+   "titulo": "A CRISE DE 2027 VAI QUEBRAR MUITA GENTE (MAS PODE ENRIQUECER VOCÊ)"
+  },
+  {
+   "id": "KWFIcb8LPNM",
+   "canal": "@OInvestidorSincero",
+   "titulo": "6 Sinais de Que Você Está Mais Perto de Enriquecer do Que Imagina"
+  },
+  {
+   "id": "Twfdb7D1jq4",
+   "canal": "@falabarsi",
+   "titulo": "5 Sinais de Que Você Está Ficando Rico (Mesmo Sem Perceber) (privado; só o título)"
   }
  ],
  "ultima_fonte": "geral",
