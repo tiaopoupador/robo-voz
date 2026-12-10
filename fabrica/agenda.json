@@ -11,7 +11,8 @@
   "18",
   "19",
   "20",
-  "21"
+  "21",
+  "22"
  ],
  "calendario": [
   {
@@ -325,9 +326,13 @@
     "id": "CyPWw8odf7Q",
     "canal": "@dinheirodescomplicadooficial"
    },
-   "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
+   "estado": "10/12: roteiro (2 rodadas do revisor) e cenas parte 1 prontos; imagens pela Manus",
    "elenco": [
-    "Tião"
+    "Tião",
+    "Jéssica",
+    "Simone (moça do caixa)",
+    "Seu Nonato (barbeiro)",
+    "Seu Aurélio (gancho)"
    ]
   },
   {
@@ -446,6 +451,11 @@
    "id": "3bM2XIQ7lAc",
    "canal": "@povinvestimento",
    "titulo": "POV: Você Achou o Caderno do Seu Avô, Ele Depositou Até no Confisco do Collor"
+  },
+  {
+   "id": "CyPWw8odf7Q",
+   "canal": "@dinheirodescomplicadooficial",
+   "titulo": "Como Resorts All-Inclusive Ganham Dinheiro"
   }
  ],
  "ultima_fonte": "geral",
