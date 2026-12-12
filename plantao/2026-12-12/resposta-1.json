@@ -1,0 +1,610 @@
+{
+ "shorts": [
+  {
+   "id": "01-escala-5x2",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias"
+    ],
+    "trechos": [
+     "Está previsto a entrada em vigor da nova legislação no dia 16 de dezembro, a primeira etapa de transição. O limite passará, agora, de 44 horas para 42 horas e as duas folgas semanais passam a valer.",
+     "A previsão é de que em dezembro de 2027 a jornada seja reduzida para 40 horas.",
+     "sem redução de salário",
+     "empregados remunerados por hora, dia, tarefa ou peça não tenham redução na remuneração mensal em razão da diminuição da jornada de trabalho"
+    ]
+   },
+   "titulo_yt": "Escala 5x2 começa dia 16: seu salário cai? 🚨 #shorts",
+   "titulo_curto": "Escala 5x2 começa dia 16: seu salário cai?",
+   "descricao_yt": "A escala 5x2 começa a valer no dia 16 de dezembro. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Trabalho e Emprego e da AGU, 12/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #escala5x2 #shorts",
+   "legenda": "A escala 5x2 começa a valer no dia 16 de dezembro. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (12/12/2026).\n\n#plantaodotiao #economia #escala5x2 #trabalho #seubolso",
+   "legenda_curta": "A escala 5x2 começa a valer no dia 16 de dezembro. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "escala 5x2",
+    "fim da escala 6x1",
+    "jornada de trabalho",
+    "salário",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Dia dezesseis de dezembro a escala cinco por dois começa a valer! E o seu salário, cai ou não cai?",
+     "tela": "Dia 16 de dezembro a escala 5x2 começa a valer! E o seu salário, cai ou não cai?"
+    },
+    {
+     "fala": "A regra é clara: a jornada máxima vai de quarenta e quatro para quarenta e duas horas por semana, e as duas folgas semanais passam a valer.",
+     "tela": "A regra é clara: a jornada máxima vai de 44 para 42 horas por semana, e as duas folgas semanais passam a valer."
+    },
+    {
+     "fala": "E o salário? A emenda da Constituição diz que a redução da jornada vem sem diminuição de salário.",
+     "tela": "E o salário? A emenda da Constituição diz que a redução da jornada vem sem diminuição de salário."
+    },
+    {
+     "fala": "Quem ganha por hora, por dia, por tarefa ou por peça também está protegido: a remuneração do mês não pode cair por causa da jornada menor.",
+     "tela": "Quem ganha por hora, por dia, por tarefa ou por peça também está protegido: a remuneração do mês não pode cair por causa da jornada menor."
+    },
+    {
+     "fala": "E não para por aí: em dezembro de dois mil e vinte e sete, a jornada máxima cai para quarenta horas por semana.",
+     "tela": "E não para por aí: em dezembro de 2027, a jornada máxima cai para 40 horas por semana."
+    },
+    {
+     "fala": "Só que o comércio e a indústria foram à Justiça pedir adiamento, e o governo pediu ao Supremo que rejeite essas ações. Dá para segurar o nosso descanso?",
+     "tela": "Só que o comércio e a indústria foram à Justiça pedir adiamento, e o governo pediu ao Supremo que rejeite essas ações. Dá para segurar o nosso descanso?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como fica quem ganha por hora, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como fica quem ganha por hora, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Escala *5x2* começa dia 16",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Seu *SALÁRIO* cai?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Jornada máxima por semana",
+     "de": "44 h",
+     "para": "42 h",
+     "rotuloDe": "até agora",
+     "rotuloPara": "a partir do dia 16",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "lista",
+     "titulo": "SALÁRIO PROTEGIDO",
+     "itens": [
+      {
+       "t": "Sem redução de salário",
+       "ok": true,
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "t": "Quem ganha por hora",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Quem ganha por dia",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "t": "Quem ganha por tarefa",
+       "ok": true,
+       "linha": 3,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 14,
+     "tipo": "cards",
+     "titulo": "Quem está protegido?",
+     "cards": [
+      {
+       "emoji": "⏱️",
+       "t": "Por hora",
+       "valor": "sem perda",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "emoji": "📅",
+       "t": "Por dia",
+       "valor": "sem perda",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "emoji": "🧵",
+       "t": "Por peça",
+       "valor": "sem perda",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "Jornada máxima por semana",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 44,
+       "txt": "44 h"
+      },
+      {
+       "rotulo": "dia 16",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "dez 2027",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Quatro horas a menos!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Comércio e indústria pedem *adiamento*",
+     "emoji": "⚖️"
+    },
+    {
+     "linha": 5,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Governo pede ao *Supremo* rejeitar",
+     "emoji": "🏛️"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Como fica quem ganha por hora? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 21,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-inpc-salario-minimo",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses"
+    ],
+    "trechos": [
+     "fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%.",
+     "No mês passado, o grupo dos produtos alimentícios subiu 1,73%, enquanto o dos não alimentícios recuou 0,02%.",
+     "o acumulado móvel de 12 meses é utilizado como parâmetro para o reajuste do salário mínimo e em negociações salariais",
+     "O seguro-desemprego, o teto do INSS e o benefício de quem recebe acima do salário mínimo são reajustados com base no resultado do INPC acumulado até dezembro."
+    ]
+   },
+   "titulo_yt": "INPC acumula 4,89%: o que isso muda no seu salário? 🚨 #shorts",
+   "titulo_curto": "INPC em 4,89%: o que muda no seu salário?",
+   "descricao_yt": "O INPC, a inflação que corrige salários, acumula 4,89% em doze meses. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE, 11/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #inpc #salariominimo #shorts",
+   "legenda": "O INPC, a inflação que corrige salários, acumula 4,89% em doze meses. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE (11/12/2026).\n\n#plantaodotiao #economia #inpc #inflacao #seubolso",
+   "legenda_curta": "O INPC, a inflação que corrige salários, acumula 4,89% em doze meses. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "INPC",
+    "inflação",
+    "salário mínimo",
+    "INSS",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A inflação que corrige o seu salário já está em quatro vírgula oitenta e nove por cento em doze meses! E ela mexe até no salário mínimo.",
+     "tela": "A inflação que corrige o seu salário já está em 4,89% em 12 meses! E ela mexe até no salário mínimo."
+    },
+    {
+     "fala": "Esse índice se chama INPC, e o IBGE divulgou o de novembro: zero vírgula quarenta e um por cento só no mês.",
+     "tela": "Esse índice se chama INPC, e o IBGE divulgou o de novembro: 0,41% só no mês."
+    },
+    {
+     "fala": "Em outubro, a conta de um ano estava em quatro vírgula quarenta e nove por cento. Ou seja, subiu.",
+     "tela": "Em outubro, a conta de um ano estava em 4,49%. Ou seja, subiu."
+    },
+    {
+     "fala": "O vilão foi a comida: os alimentos subiram um vírgula setenta e três por cento no mês. O que não é comida até recuou um pouco.",
+     "tela": "O vilão foi a comida: os alimentos subiram 1,73% no mês. O que não é comida até recuou um pouco."
+    },
+    {
+     "fala": "E por que isso importa? Porque o INPC é a régua do reajuste do salário mínimo e de muita negociação salarial.",
+     "tela": "E por que isso importa? Porque o INPC é a régua do reajuste do salário mínimo e de muita negociação salarial."
+    },
+    {
+     "fala": "Seguro-desemprego, teto do INSS e benefício de quem ganha acima do mínimo seguem o INPC acumulado até dezembro.",
+     "tela": "Seguro-desemprego, teto do INSS e benefício de quem ganha acima do mínimo seguem o INPC acumulado até dezembro."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber a diferença entre INPC e IPCA, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber a diferença entre INPC e IPCA, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A inflação do seu *salário* subiu",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 4.89,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "INPC acumulado em 12 meses",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "INPC de novembro: *0,41%*",
+     "emoji": "📊"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "INPC acumulado em 12 meses",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "outubro",
+       "valor": 4.49,
+       "txt": "4,49%"
+      },
+      {
+       "rotulo": "novembro",
+       "valor": 4.89,
+       "txt": "4,89%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Subiu em um mês!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "compara",
+     "titulo": "Preços em novembro",
+     "de": "+1,73%",
+     "para": "-0,02%",
+     "rotuloDe": "alimentos",
+     "rotuloPara": "não alimentos",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O INPC é a régua de quê?",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Salário mínimo",
+       "valor": "reajuste",
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "🤝",
+       "t": "Negociação salarial",
+       "valor": "parâmetro",
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "SEGUEM O INPC ATÉ DEZEMBRO",
+     "itens": [
+      {
+       "t": "Seguro-desemprego",
+       "ok": true,
+       "linha": 5,
+       "palavra": 0
+      },
+      {
+       "t": "Teto do INSS",
+       "ok": true,
+       "linha": 5,
+       "palavra": 2
+      },
+      {
+       "t": "Benefício acima do mínimo",
+       "ok": true,
+       "linha": 5,
+       "palavra": 6
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "INPC e IPCA: qual a diferença? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-tarifa-hora-certa",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
+    ],
+    "trechos": [
+     "a Tarifa Hora Certa, em que o valor da energia é calculado em razão do horário do dia.",
+     "será implantada a partir de 2028 para grandes consumidores atendidos na baixa tensão que consomem a partir de 500 quilowatt-hora/mês",
+     "a Tarifa Hora Certa não vai atingir a maioria das unidades consumidoras, pois o consumo residencial médio no país é de cerca de 160 kWh por mês.",
+     "Não farão parte da tarifa Hora Certa os consumidores da Tarifa Social e do Desconto Social (programa Luz do Povo), qualquer que seja o consumo"
+    ]
+   },
+   "titulo_yt": "Tarifa Hora Certa: sua conta de luz vai mudar? 💡 #shorts",
+   "titulo_curto": "Tarifa Hora Certa: sua conta de luz vai mudar?",
+   "descricao_yt": "A Aneel aprovou a Tarifa Hora Certa, que cobra a energia conforme o horário do dia. Vale para a sua conta de luz? Sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Aneel, 11/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #contadeluz #aneel #shorts",
+   "legenda": "A Aneel aprovou a Tarifa Hora Certa, que cobra a energia conforme o horário do dia. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (11/12/2026).\n\n#plantaodotiao #economia #contadeluz #aneel #seubolso",
+   "legenda_curta": "A Aneel aprovou a Tarifa Hora Certa, que cobra a energia conforme o horário do dia. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "conta de luz",
+    "tarifa hora certa",
+    "Aneel",
+    "energia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Aneel aprovou uma tarifa em que o preço da sua luz muda conforme a hora do dia! Será que a sua conta vai ser atingida?",
+     "tela": "A Aneel aprovou uma tarifa em que o preço da sua luz muda conforme a hora do dia! Será que a sua conta vai ser atingida?"
+    },
+    {
+     "fala": "O nome é Tarifa Hora Certa. O valor da energia passa a ser calculado em razão do horário em que você consome.",
+     "tela": "O nome é Tarifa Hora Certa. O valor da energia passa a ser calculado em razão do horário em que você consome."
+    },
+    {
+     "fala": "Mas calma, ela só vai ser implantada a partir de dois mil e vinte e oito.",
+     "tela": "Mas calma, ela só vai ser implantada a partir de 2028."
+    },
+    {
+     "fala": "E vale para quem consome a partir de quinhentos quilowatts-hora por mês, como comércios, bares, mercados e frigoríficos.",
+     "tela": "E vale para quem consome a partir de 500 quilowatts-hora por mês, como comércios, bares, mercados e frigoríficos."
+    },
+    {
+     "fala": "A própria Aneel diz que ela não vai atingir a maioria das unidades, porque o consumo residencial médio no país é de cerca de cento e sessenta quilowatts-hora por mês.",
+     "tela": "A própria Aneel diz que ela não vai atingir a maioria das unidades, porque o consumo residencial médio no país é de cerca de 160 quilowatts-hora por mês."
+    },
+    {
+     "fala": "E quem está na Tarifa Social ou no programa Luz do Povo fica de fora, qualquer que seja o consumo.",
+     "tela": "E quem está na Tarifa Social ou no programa Luz do Povo fica de fora, qualquer que seja o consumo."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quem entra nessa tarifa, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quem entra nessa tarifa, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta de luz por *horário*",
+     "emoji": "💡"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Sua conta vai ser *atingida*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "manchete",
+     "texto": "Tarifa *Hora Certa*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 2028,
+     "antes": "a partir de ",
+     "depois": "",
+     "rotulo": "quando a tarifa começa a valer",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "lista",
+     "titulo": "QUEM ENTRA NA TARIFA",
+     "itens": [
+      {
+       "t": "Comércios",
+       "ok": false,
+       "linha": 3,
+       "palavra": 11
+      },
+      {
+       "t": "Bares",
+       "ok": false,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "t": "Mercados",
+       "ok": false,
+       "linha": 3,
+       "palavra": 14
+      },
+      {
+       "t": "Frigoríficos",
+       "ok": false,
+       "linha": 3,
+       "palavra": 16
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 10,
+     "tipo": "compara",
+     "titulo": "Consumo por mês",
+     "de": "160 kWh",
+     "para": "500 kWh",
+     "rotuloDe": "casa média no país",
+     "rotuloPara": "mínimo para a tarifa",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Quem fica de fora?",
+     "cards": [
+      {
+       "emoji": "🏠",
+       "t": "Tarifa Social",
+       "valor": "fora",
+       "ok": true,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "emoji": "🔌",
+       "t": "Luz do Povo",
+       "valor": "fora",
+       "ok": true,
+       "linha": 5,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Quem entra nessa tarifa? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

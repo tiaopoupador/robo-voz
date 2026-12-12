@@ -1,0 +1,349 @@
+{
+ "data": "2026-12-12",
+ "texto": "plantao-2026-12-12.txt",
+ "tela": [
+  "Dia 16 de dezembro a escala 5x2 começa a valer! E o seu salário, cai ou não cai?",
+  "A jornada máxima vai de 44 para 42 horas por semana, e as duas folgas semanais passam a valer.",
+  "E o salário? A emenda da Constituição diz que a redução da jornada vem sem diminuição de salário.",
+  "Quem ganha por hora, dia, tarefa ou peça também está protegido: a remuneração do mês não pode cair por causa da jornada menor.",
+  "Em dezembro de 2027, a jornada vai para 40 horas por semana.",
+  "Só que o comércio e a indústria pediram adiamento na Justiça, e o governo pediu ao Supremo que rejeite as ações.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber como fica quem ganha por hora, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "A inflação que corrige o seu salário já está em 4,89% em 12 meses! E ela mexe até no salário mínimo.",
+  "Esse índice se chama INPC, e o IBGE divulgou o de novembro: 0,41% só no mês.",
+  "Em outubro, a conta de um ano estava em 4,49%. Ou seja, subiu.",
+  "O vilão foi a comida: os alimentos subiram 1,73% no mês.",
+  "E por que isso importa? Porque o INPC é a régua do reajuste do salário mínimo e de muita negociação salarial.",
+  "Seguro-desemprego, teto do INSS e benefício de quem ganha acima do mínimo seguem o INPC até dezembro.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber a diferença entre INPC e IPCA, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-12/fontes.md",
+ "shorts": [
+  {
+   "id": "01-escala-5x2",
+   "titulo": "Escala 5x2 começa dia 16: seu salário cai? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Escala *5x2* começa dia 16",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Seu *SALÁRIO* cai?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Jornada máxima por semana",
+     "de": "44 h",
+     "para": "42 h",
+     "rotuloDe": "até agora",
+     "rotuloPara": "a partir do dia 16",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "lista",
+     "titulo": "SALÁRIO PROTEGIDO",
+     "itens": [
+      {
+       "t": "Sem redução de salário",
+       "ok": true,
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "t": "Quem ganha por hora",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "Quem ganha por dia",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "t": "Quem ganha por tarefa",
+       "ok": true,
+       "linha": 3,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 10,
+     "tipo": "cards",
+     "titulo": "Quem está protegido?",
+     "cards": [
+      {
+       "emoji": "⏱️",
+       "t": "Por hora",
+       "valor": "sem perda",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "emoji": "📅",
+       "t": "Por dia",
+       "valor": "sem perda",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "emoji": "🧵",
+       "t": "Por peça",
+       "valor": "sem perda",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Jornada máxima por semana",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 44,
+       "txt": "44 h"
+      },
+      {
+       "rotulo": "dia 16",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "dez 2027",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Quatro horas a menos!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Comércio e indústria pedem *adiamento*",
+     "emoji": "⚖️"
+    },
+    {
+     "linha": 5,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "Governo pede ao *Supremo* rejeitar",
+     "emoji": "🏛️"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Como fica quem ganha por hora? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 21,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-inpc-salario-minimo",
+   "titulo": "INPC acumula 4,89%: o que isso muda no seu salário? 🚨 #shorts",
+   "linhas": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A inflação do seu *salário* subiu",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 4.89,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "INPC acumulado em 12 meses",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "INPC de novembro: *0,41%*",
+     "emoji": "📊"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "INPC acumulado em 12 meses",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "outubro",
+       "valor": 4.49,
+       "txt": "4,49%"
+      },
+      {
+       "rotulo": "novembro",
+       "valor": 4.89,
+       "txt": "4,89%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Subiu em um mês!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "compara",
+     "titulo": "Alimentos em novembro",
+     "de": "+1,73%",
+     "para": "-0,02%",
+     "rotuloDe": "alimentos",
+     "rotuloPara": "não alimentos",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "cards",
+     "titulo": "O INPC é a régua de quê?",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Salário mínimo",
+       "valor": "reajuste",
+       "linha": 4,
+       "palavra": 11
+      },
+      {
+       "emoji": "🤝",
+       "t": "Negociação salarial",
+       "valor": "parâmetro",
+       "linha": 4,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "SEGUEM O INPC ATÉ DEZEMBRO",
+     "itens": [
+      {
+       "t": "Seguro-desemprego",
+       "ok": true,
+       "linha": 5,
+       "palavra": 0
+      },
+      {
+       "t": "Teto do INSS",
+       "ok": true,
+       "linha": 5,
+       "palavra": 2
+      },
+      {
+       "t": "Benefício acima do mínimo",
+       "ok": true,
+       "linha": 5,
+       "palavra": 6
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "INPC e IPCA: qual a diferença? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
