@@ -1,0 +1,403 @@
+{
+ "shorts": [
+  {
+   "id": "01-tarifa-hora-certa",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
+    ],
+    "trechos": [
+     "A Agência Nacional da Energia Elétrica (Aneel) aprovou nesta sexta-feira (11) a Tarifa Hora Certa, em que o valor da energia é calculado em razão do horário do dia.",
+     "A nova tarifa será implantada a partir de 2028 para grandes consumidores atendidos na baixa tensão que consomem a partir de 500 quilowatt-hora/mês (kWh/mês)",
+     "a Tarifa Hora Certa não vai atingir a maioria das unidades consumidoras, pois o consumo residencial médio no país é de cerca de 160 kWh por mês.",
+     "Não farão parte da tarifa Hora Certa os consumidores da Tarifa Social e do Desconto Social (programa Luz do Povo), qualquer que seja o consumo, assim como a iluminação pública e unidades com pré-pagamento."
+    ]
+   },
+   "titulo_yt": "Tarifa Hora Certa: sua conta de luz vai mudar? A verdade 💡 #shorts",
+   "titulo_curto": "Tarifa Hora Certa: sua conta de luz vai mudar?",
+   "descricao_yt": "A Aneel aprovou a Tarifa Hora Certa, que cobra a energia conforme o horário. Mas quem vai sentir? Sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Aneel, 11/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #contadeluz #tarifahoracerta #shorts",
+   "legenda": "A Aneel aprovou a Tarifa Hora Certa: o preço da luz muda conforme o horário. Mas quem vai sentir primeiro? Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (11/12/2026).\n\n#plantaodotiao #contadeluz #tarifahoracerta #aneel #seubolso",
+   "legenda_curta": "A Aneel aprovou a Tarifa Hora Certa: o preço da luz muda conforme o horário. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "tarifa hora certa",
+    "conta de luz",
+    "aneel",
+    "energia elétrica",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Aneel aprovou a Tarifa Hora Certa: a luz vai custar diferente conforme a hora do dia. Mas a sua conta vai mudar?",
+     "tela": "A Aneel aprovou a Tarifa Hora Certa: a luz vai custar diferente conforme a hora do dia. Mas a sua conta vai mudar?"
+    },
+    {
+     "fala": "Na prática, o valor da energia passa a ser calculado em razão do horário. A ideia é você usar mais luz nos horários de menor pico.",
+     "tela": "Na prática, o valor da energia passa a ser calculado em razão do horário. A ideia é você usar mais luz nos horários de menor pico."
+    },
+    {
+     "fala": "Mas calma, que tem prazo: só começa a valer a partir de dois mil e vinte e oito.",
+     "tela": "Mas calma, que tem prazo: só começa a valer a partir de 2028."
+    },
+    {
+     "fala": "E é só para quem consome a partir de quinhentos quilowatt-hora por mês, como comércios, bares e mercados. A casa média gasta cerca de cento e sessenta.",
+     "tela": "E é só para quem consome a partir de 500 quilowatt-hora por mês, como comércios, bares e mercados. A casa média gasta cerca de 160."
+    },
+    {
+     "fala": "Quem está na Tarifa Social ou no Luz do Povo fica de fora, qualquer que seja o consumo.",
+     "tela": "Quem está na Tarifa Social ou no Luz do Povo fica de fora, qualquer que seja o consumo."
+    },
+    {
+     "fala": "Agora presta atenção: se o bar da esquina entra nessa tarifa, quem acaba ajudando a pagar a conta dele no fim?",
+     "tela": "Agora presta atenção: se o bar da esquina entra nessa tarifa, quem acaba ajudando a pagar a conta dele no fim?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber quantos consumidores entram nessa tarifa, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber quantos consumidores entram nessa tarifa, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Aneel aprova a *Tarifa Hora Certa*",
+     "emoji": "💡"
+    },
+    {
+     "linha": 0,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "A *SUA* conta vai mudar?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Preço da energia",
+     "de": "um preço",
+     "para": "muda no dia",
+     "rotuloDe": "hoje",
+     "rotuloPara": "Hora Certa",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 2028,
+     "antes": "a partir de ",
+     "depois": "",
+     "rotulo": "quando a nova tarifa começa",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 500,
+     "antes": "a partir de ",
+     "depois": " kWh/mês",
+     "rotulo": "consumo mínimo para entrar",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 20,
+     "tipo": "grafico",
+     "titulo": "Consumo mensal em kWh",
+     "barras": [
+      {
+       "rotulo": "casa média",
+       "valor": 160,
+       "txt": "160 kWh"
+      },
+      {
+       "rotulo": "entra na tarifa",
+       "valor": 500,
+       "txt": "500 kWh"
+      }
+     ],
+     "destaque": 0,
+     "nota": "A casa média fica longe!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "FICAM DE FORA",
+     "itens": [
+      {
+       "t": "Tarifa Social",
+       "ok": true,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Luz do Povo",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem sente primeiro?",
+     "cards": [
+      {
+       "emoji": "🍺",
+       "t": "Bares e mercados",
+       "valor": "entram",
+       "ok": false,
+       "linha": 5,
+       "palavra": 6
+      },
+      {
+       "emoji": "🏠",
+       "t": "Casa média",
+       "valor": "fica de fora",
+       "ok": true,
+       "linha": 5,
+       "palavra": 14
+      },
+      {
+       "emoji": "🛒",
+       "t": "Você, no preço?",
+       "valor": "pode vir",
+       "linha": 5,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Quantos consumidores entram? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 27,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-escala-5x2-stf",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias"
+    ],
+    "trechos": [
+     "A Emenda Constitucional nº 141/2026 reduziu o tempo máximo da jornada de trabalho de 44 para 40 horas semanais e definiu o repouso semanal remunerado de dois dias, sem redução de salário.",
+     "Está previsto a entrada em vigor da nova legislação no dia 16 de dezembro, a primeira etapa de transição. O limite passará, agora, de 44 horas para 42 horas e as duas folgas semanais passam a valer.",
+     "A previsão é de que em dezembro de 2027 a jornada seja reduzida para 40 horas.",
+     "empregados remunerados por hora, dia, tarefa ou peça não tenham redução na remuneração mensal em razão da diminuição da jornada de trabalho",
+     "Confederação Nacional da Indústria (CNI) contra as regras da nova jornada de trabalho 5x2"
+    ]
+   },
+   "titulo_yt": "Escala 5x2 no STF: a mudança do dia 16 vai valer? 🚨 #shorts",
+   "titulo_curto": "Escala 5x2 no STF: a mudança do dia 16 vale?",
+   "descricao_yt": "O governo pediu ao STF que rejeite a ação da indústria contra a escala 5x2. O que muda na sua jornada e no seu salário, sem opinião de partido: só a conta.\n\nIsso vai mexer no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 11 e 12/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #escala5x2 #jornadadetrabalho #shorts",
+   "legenda": "O governo pediu ao STF que rejeite a ação da indústria contra a escala 5x2. A primeira etapa está prevista para o dia 16. Isso vai mexer no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (11 e 12/12/2026).\n\n#plantaodotiao #escala5x2 #jornadadetrabalho #salario #seubolso",
+   "legenda_curta": "O governo pediu ao STF que rejeite a ação da indústria contra a escala 5x2. Isso vai mexer no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "escala 5x2",
+    "jornada de trabalho",
+    "fim da escala 6x1",
+    "stf",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A escala cinco por dois foi parar no Supremo antes de começar! A indústria entrou com uma ação. E o seu salário nisso?",
+     "tela": "A escala 5x2 foi parar no Supremo antes de começar! A indústria entrou com uma ação. E o seu salário nisso?"
+    },
+    {
+     "fala": "A Confederação Nacional da Indústria quer derrubar as regras da nova jornada. O governo pediu que o Supremo rejeite a ação.",
+     "tela": "A Confederação Nacional da Indústria quer derrubar as regras da nova jornada. O governo pediu que o Supremo rejeite a ação."
+    },
+    {
+     "fala": "O que está previsto: no dia dezesseis de dezembro, o limite cai de quarenta e quatro para quarenta e duas horas, e as duas folgas semanais passam a valer.",
+     "tela": "O que está previsto: no dia 16 de dezembro, o limite cai de 44 para 42 horas, e as duas folgas semanais passam a valer."
+    },
+    {
+     "fala": "E em dezembro de dois mil e vinte e sete a jornada deve chegar a quarenta horas por semana.",
+     "tela": "E em dezembro de 2027 a jornada deve chegar a 40 horas por semana."
+    },
+    {
+     "fala": "E o salário? A emenda diz que é sem redução. E quem ganha por hora, dia ou tarefa não pode perder na remuneração do mês.",
+     "tela": "E o salário? A emenda diz que é sem redução. E quem ganha por hora, dia ou tarefa não pode perder na remuneração do mês."
+    },
+    {
+     "fala": "Agora me diz: você sabe como fica a sua escala no dia dezesseis?",
+     "tela": "Agora me diz: você sabe como fica a sua escala no dia 16?"
+    },
+    {
+     "fala": "Isso vai mexer no seu bolso? Comenta SIM ou NÃO! E se quiser saber como fica o pagamento de quem ganha por hora, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai mexer no seu bolso? Comenta SIM ou NÃO! E se quiser saber como fica o pagamento de quem ganha por hora, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Escala 5x2 foi parar no *Supremo*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "E o *SEU SALÁRIO* nisso?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem pede o quê no STF",
+     "cards": [
+      {
+       "emoji": "🏭",
+       "t": "Indústria (CNI)",
+       "valor": "contra as regras",
+       "ok": false,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "emoji": "🏛️",
+       "t": "Governo",
+       "valor": "pede rejeição",
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 13,
+     "tipo": "compara",
+     "titulo": "Jornada máxima por semana",
+     "de": "44 h",
+     "para": "42 h",
+     "rotuloDe": "hoje",
+     "rotuloPara": "a partir do dia 16",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Jornada máxima por semana",
+     "modo": "linha",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 44,
+       "txt": "44 h"
+      },
+      {
+       "rotulo": "dia 16",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "dez. 2027",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Quatro horas a menos!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "SALÁRIO PROTEGIDO",
+     "itens": [
+      {
+       "t": "Jornada sem redução de salário",
+       "ok": true,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Quem ganha por hora",
+       "ok": true,
+       "linha": 4,
+       "palavra": 10
+      },
+      {
+       "t": "Quem ganha por dia ou tarefa",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 8,
+     "tipo": "manchete",
+     "texto": "Como fica a *sua escala* no dia 16?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai mexer no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como fica quem ganha por hora? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 29,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}
