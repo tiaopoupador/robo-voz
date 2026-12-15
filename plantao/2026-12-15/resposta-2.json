@@ -1,0 +1,409 @@
+{
+ "shorts": [
+  {
+   "id": "01-dolar-ibovespa",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa"
+    ],
+    "trechos": [
+     "O dólar comercial encerrou a sessão desta segunda-feira em alta de 0,40%, cotado a R$ 5,7733",
+     "a moeda estadunidense passou a acumular valorização de 3,70% em dezembro e de 5,18% no ano",
+     "O Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de fechamento desde janeiro"
+    ]
+   },
+   "titulo_yt": "Dólar a R$ 5,77: o que isso faz com o SEU bolso? 🚨 #shorts",
+   "titulo_curto": "Dólar a R$ 5,77 e bolsa na mínima do ano",
+   "descricao_yt": "O dólar fechou a R$ 5,77 e a bolsa renovou a mínima de fechamento desde janeiro. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 14/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #dolar #ibovespa #economia #shorts",
+   "legenda": "O dólar fechou a R$ 5,77 e a bolsa renovou a mínima de fechamento desde janeiro. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (14/12/2026).\n\n#plantaodotiao #dolar #ibovespa #economia #seubolso",
+   "legenda_curta": "O dólar fechou a R$ 5,77 e a bolsa renovou a mínima de fechamento desde janeiro. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar hoje",
+    "dólar",
+    "ibovespa",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar fechou a cinco reais e setenta e sete, e a bolsa caiu para o menor nível do ano. Isso chegou no seu bolso?",
+     "tela": "O dólar fechou a R$ 5,77, e a bolsa caiu para o menor nível do ano. Isso chegou no seu bolso?"
+    },
+    {
+     "fala": "Ontem, segunda-feira, o dólar subiu quarenta centésimos por cento e fechou em cinco reais e setenta e sete.",
+     "tela": "Ontem, segunda-feira, o dólar subiu 0,40% e fechou em R$ 5,77."
+    },
+    {
+     "fala": "Só em dezembro, ele já subiu três vírgula setenta por cento. No ano, são cinco vírgula dezoito por cento.",
+     "tela": "Só em dezembro, ele já subiu 3,70%. No ano, são 5,18%."
+    },
+    {
+     "fala": "A bolsa caiu quase um por cento, para a faixa dos cento e sessenta e três mil pontos. É o menor fechamento desde janeiro.",
+     "tela": "A bolsa caiu quase 1%, para a faixa dos 163 mil pontos. É o menor fechamento desde janeiro."
+    },
+    {
+     "fala": "E o dólar mais caro faz o quê com você? Tudo que é importado pode ficar mais caro.",
+     "tela": "E o dólar mais caro faz o quê com você? Tudo que é importado pode ficar mais caro."
+    },
+    {
+     "fala": "Viajar para fora também pesa mais. Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Viajar para fora também pesa mais. Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quanto o dólar já subiu no ano, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quanto o dólar já subiu no ano, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O *dólar* subiu de novo",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 5.77,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "o dólar no fechamento de ontem",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 7,
+     "tipo": "compara",
+     "titulo": "Quanto o dólar subiu",
+     "de": "3,70%",
+     "para": "5,18%",
+     "rotuloDe": "só em dezembro",
+     "rotuloPara": "no ano",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Alta do dólar",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "ontem",
+       "valor": 0.4,
+       "txt": "0,40%"
+      },
+      {
+       "rotulo": "dezembro",
+       "valor": 3.7,
+       "txt": "3,70%"
+      },
+      {
+       "rotulo": "no ano",
+       "valor": 5.18,
+       "txt": "5,18%"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Já passa de 5% no ano!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "numero",
+     "ate": 1,
+     "antes": "quase ",
+     "depois": "%",
+     "rotulo": "a queda da bolsa em um dia",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "Bolsa no *menor nível* desde janeiro",
+     "emoji": "📉"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Dólar alto pesa onde?",
+     "cards": [
+      {
+       "emoji": "📦",
+       "t": "Importados",
+       "valor": "podem subir",
+       "ok": false,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "✈️",
+       "t": "Viagem ao exterior",
+       "valor": "mais cara",
+       "ok": false,
+       "linha": 5,
+       "palavra": 0
+      },
+      {
+       "emoji": "🛒",
+       "t": "Você, no preço?",
+       "valor": "pode vir",
+       "linha": 5,
+       "palavra": 4
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 6,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Quanto o dólar subiu no ano? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-inflacao-focus",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano"
+    ],
+    "trechos": [
+     "passou de 5,18% para 5,2% este ano",
+     "a meta é 3%, com intervalo de tolerância de 1,5 ponto percentual",
+     "o limite inferior é 1,5% e o superior, 4,5%",
+     "Antes do início da guerra no Oriente Médio, as estimativas do mercado estavam em 3,95%",
+     "Em novembro, a alta dos preços dos alimentos fez a inflação oficial do mês fechar em 0,36%",
+     "O IPCA acumulado em 12 meses ficou em 4,82%",
+     "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño pressionam os preços"
+    ]
+   },
+   "titulo_yt": "Inflação de 5,2%: estourou a meta e o SEU bolso sente 🚨 #shorts",
+   "titulo_curto": "Inflação de 5,2% estoura a meta do governo",
+   "descricao_yt": "O mercado financeiro subiu a previsão da inflação para 5,2% este ano, acima do teto da meta. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Boletim Focus do Banco Central, 14/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #inflacao #ipca #economia #shorts",
+   "legenda": "O mercado subiu a previsão da inflação para 5,2% este ano, acima do teto da meta. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Boletim Focus (14/12/2026).\n\n#plantaodotiao #inflacao #ipca #economia #seubolso",
+   "legenda_curta": "O mercado subiu a previsão da inflação para 5,2% este ano, acima do teto da meta. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "inflação",
+    "ipca",
+    "boletim focus",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O mercado subiu a previsão da inflação para cinco vírgula dois por cento este ano. E isso estoura a meta! O que pesa no seu bolso?",
+     "tela": "O mercado subiu a previsão da inflação para 5,2% este ano. E isso estoura a meta! O que pesa no seu bolso?"
+    },
+    {
+     "fala": "A previsão para o IPCA, que é a inflação oficial, passou de cinco vírgula dezoito para cinco vírgula dois por cento.",
+     "tela": "A previsão para o IPCA, que é a inflação oficial, passou de 5,18% para 5,2%."
+    },
+    {
+     "fala": "A meta é três por cento, com folga de um e meio ponto para cima ou para baixo. O teto é quatro vírgula cinco por cento.",
+     "tela": "A meta é 3%, com folga de 1,5 ponto para cima ou para baixo. O teto é 4,5%."
+    },
+    {
+     "fala": "Ou seja, a previsão passou do teto. Antes da guerra no Oriente Médio, o mercado esperava três vírgula noventa e cinco por cento.",
+     "tela": "Ou seja, a previsão passou do teto. Antes da guerra no Oriente Médio, o mercado esperava 3,95%."
+    },
+    {
+     "fala": "Em novembro, a comida puxou a alta: a inflação do mês foi de zero vírgula trinta e seis por cento. Em doze meses, quatro vírgula oitenta e dois.",
+     "tela": "Em novembro, a comida puxou a alta: a inflação do mês foi de 0,36%. Em 12 meses, 4,82%."
+    },
+    {
+     "fala": "Três coisas pressionam os preços: o câmbio, a guerra no Oriente Médio e o fenômeno climático El Niño.",
+     "tela": "Três coisas pressionam os preços: o câmbio, a guerra no Oriente Médio e o fenômeno climático El Niño."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como a inflação fechou em novembro, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como a inflação fechou em novembro, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Inflação *estoura a meta* este ano",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 5.2,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "a previsão da inflação para este ano",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Previsão do mercado para o IPCA",
+     "de": "5,18%",
+     "para": "5,2%",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Meta de inflação do governo",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "piso",
+       "valor": 1.5,
+       "txt": "1,5%"
+      },
+      {
+       "rotulo": "meta",
+       "valor": 3,
+       "txt": "3%"
+      },
+      {
+       "rotulo": "teto",
+       "valor": 4.5,
+       "txt": "4,5%"
+      },
+      {
+       "rotulo": "previsão",
+       "valor": 5.2,
+       "txt": "5,2%"
+      }
+     ],
+     "destaque": 3,
+     "nota": "Passou do teto!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 12,
+     "tipo": "numero",
+     "ate": 3.95,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "o que o mercado esperava antes da guerra",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Inflação de novembro",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "No mês",
+       "valor": "0,36%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "📈",
+       "t": "Em 12 meses",
+       "valor": "4,82%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE PRESSIONA OS PREÇOS",
+     "itens": [
+      {
+       "t": "Câmbio",
+       "ok": false,
+       "linha": 5,
+       "palavra": 6
+      },
+      {
+       "t": "Guerra no Oriente Médio",
+       "ok": false,
+       "linha": 5,
+       "palavra": 9
+      },
+      {
+       "t": "El Niño",
+       "ok": false,
+       "linha": 5,
+       "palavra": 16
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Como foi a inflação de novembro? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

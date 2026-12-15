@@ -1,0 +1,188 @@
+{
+ "data": "2026-12-15",
+ "texto": "plantao-2026-12-15.txt",
+ "tela": [
+  "Amanhã, 16 de dezembro, muda a sua jornada de trabalho. O salário cai? A resposta está na lei.",
+  "A Emenda Constitucional 141 reduziu a jornada máxima de 44 para 40 horas por semana.",
+  "E definiu 2 dias de descanso por semana, com remuneração. A lei diz que é sem redução de salário.",
+  "Mas é em etapas. Amanhã o limite cai de 44 para 42 horas, e as 2 folgas semanais passam a valer.",
+  "As 40 horas só chegam em dezembro de 2027.",
+  "E tem briga: a Confederação Nacional da Indústria foi ao Supremo contra as regras, e o governo pediu que a ação seja rejeitada.",
+  "Isso vai mexer no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber o que a Indústria pede no Supremo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-15/fontes.md",
+ "shorts": [
+  {
+   "id": "01-escala-5x2",
+   "titulo": "Escala 5x2 começa amanhã: seu salário muda? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Amanhã muda a *jornada de trabalho*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "manchete",
+     "texto": "O *salário* cai?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Jornada máxima por semana",
+     "de": "44 h",
+     "para": "40 h",
+     "rotuloDe": "antes",
+     "rotuloPara": "regra final",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE A LEI DEFINE",
+     "itens": [
+      {
+       "t": "2 dias de descanso por semana",
+       "ok": true,
+       "linha": 2,
+       "palavra": 2
+      },
+      {
+       "t": "Descanso com remuneração",
+       "ok": true,
+       "linha": 2,
+       "palavra": 8
+      },
+      {
+       "t": "Sem redução de salário",
+       "ok": true,
+       "linha": 2,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Jornada máxima por semana, etapa por etapa",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 44,
+       "txt": "44 h"
+      },
+      {
+       "rotulo": "16/12",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "dez/2027",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Primeira etapa amanhã!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 2,
+     "antes": "",
+     "depois": " folgas",
+     "rotulo": "por semana, a partir de amanhã",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "As 40 horas só em *dezembro de 2027*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem briga pelo quê",
+     "cards": [
+      {
+       "emoji": "🏭",
+       "t": "Indústria",
+       "valor": "foi ao STF",
+       "ok": false,
+       "linha": 5,
+       "palavra": 5
+      },
+      {
+       "emoji": "🏛️",
+       "t": "Governo",
+       "valor": "quer manter",
+       "ok": true,
+       "linha": 5,
+       "palavra": 14
+      },
+      {
+       "emoji": "👷",
+       "t": "Você",
+       "valor": "duas folgas",
+       "linha": 5,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai mexer no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "O que a Indústria pede? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 18,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

@@ -1,0 +1,649 @@
+{
+ "shorts": [
+  {
+   "id": "01-dolar-ibovespa",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa"
+    ],
+    "trechos": [
+     "O dólar comercial encerrou a sessão desta segunda-feira em alta de 0,40%, cotado a R$ 5,7733",
+     "a moeda estadunidense passou a acumular valorização de 3,70% em dezembro e de 5,18% no ano",
+     "O Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de fechamento desde janeiro"
+    ]
+   },
+   "titulo_yt": "Dólar a R$ 5,77: o que isso faz com o SEU bolso? 🚨 #shorts",
+   "titulo_curto": "Dólar a R$ 5,77 e bolsa na mínima do ano",
+   "descricao_yt": "O dólar fechou a R$ 5,77 e a bolsa renovou a mínima de fechamento desde janeiro. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 14/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #dolar #ibovespa #economia #shorts",
+   "legenda": "O dólar fechou a R$ 5,77 e a bolsa renovou a mínima de fechamento desde janeiro. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (14/12/2026).\n\n#plantaodotiao #dolar #ibovespa #economia #seubolso",
+   "legenda_curta": "O dólar fechou a R$ 5,77 e a bolsa renovou a mínima de fechamento desde janeiro. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "dólar hoje",
+    "dólar",
+    "ibovespa",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O dólar fechou a cinco reais e setenta e sete, e a bolsa caiu para o menor nível do ano. Isso chegou no seu bolso?",
+     "tela": "O dólar fechou a R$ 5,77, e a bolsa caiu para o menor nível do ano. Isso chegou no seu bolso?"
+    },
+    {
+     "fala": "Ontem, segunda-feira, o dólar subiu zero vírgula quarenta por cento e fechou em cinco reais e setenta e sete.",
+     "tela": "Ontem, segunda-feira, o dólar subiu 0,40% e fechou em R$ 5,77."
+    },
+    {
+     "fala": "Só em dezembro, ele já subiu três vírgula setenta por cento. No ano, são cinco vírgula dezoito por cento.",
+     "tela": "Só em dezembro, ele já subiu 3,70%. No ano, são 5,18%."
+    },
+    {
+     "fala": "Enquanto isso, a bolsa caiu quase um por cento, para a faixa dos cento e sessenta e três mil pontos. É o menor fechamento desde janeiro.",
+     "tela": "Enquanto isso, a bolsa caiu quase 1%, para a faixa dos 163 mil pontos. É o menor fechamento desde janeiro."
+    },
+    {
+     "fala": "E o que o dólar mais caro faz com você? Tudo que é importado, ou depende de coisa de fora, pode ficar mais caro.",
+     "tela": "E o que o dólar mais caro faz com você? Tudo que é importado, ou depende de coisa de fora, pode ficar mais caro."
+    },
+    {
+     "fala": "Quem vai viajar para fora também sente na hora. A fonte diz que o movimento acompanhou a alta do dólar no mundo todo.",
+     "tela": "Quem vai viajar para fora também sente na hora. A fonte diz que o movimento acompanhou a alta do dólar no mundo todo."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como o dólar andou no ano, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como o dólar andou no ano, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O *dólar* subiu de novo",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 5.77,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "o dólar no fechamento de ontem",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "compara",
+     "titulo": "Quanto o dólar subiu",
+     "de": "3,70%",
+     "para": "5,18%",
+     "rotuloDe": "só em dezembro",
+     "rotuloPara": "no ano",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Alta do dólar",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "ontem",
+       "valor": 0.4,
+       "txt": "0,40%"
+      },
+      {
+       "rotulo": "dezembro",
+       "valor": 3.7,
+       "txt": "3,70%"
+      },
+      {
+       "rotulo": "no ano",
+       "valor": 5.18,
+       "txt": "5,18%"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Já passa de 5% no ano!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 1,
+     "antes": "quase ",
+     "depois": "%",
+     "rotulo": "a queda da bolsa em um dia",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Bolsa no *menor nível* desde janeiro",
+     "emoji": "📉"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Dólar alto pesa onde?",
+     "cards": [
+      {
+       "emoji": "📦",
+       "t": "Importados",
+       "valor": "podem subir",
+       "ok": false,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "✈️",
+       "t": "Viagem ao exterior",
+       "valor": "mais cara",
+       "ok": false,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "emoji": "🛒",
+       "t": "Você, no preço?",
+       "valor": "pode vir",
+       "linha": 4,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 9,
+     "tipo": "lista",
+     "titulo": "O QUE A FONTE DIZ",
+     "itens": [
+      {
+       "t": "Alta do dólar no mundo",
+       "ok": false,
+       "linha": 5,
+       "palavra": 13
+      },
+      {
+       "t": "Sessão sem grandes indicadores",
+       "ok": true,
+       "linha": 5,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "Como o dólar andou no ano? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 17,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-inflacao-focus",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano"
+    ],
+    "trechos": [
+     "passou de 5,18% para 5,2% este ano",
+     "A estimativa está no Boletim Focus desta segunda-feira (14)",
+     "a meta é 3%, com intervalo de tolerância de 1,5 ponto percentual",
+     "o limite inferior é 1,5% e o superior, 4,5%",
+     "a inflação oficial do mês fechar em 0,36%",
+     "O IPCA acumulado em 12 meses ficou em 4,82%"
+    ]
+   },
+   "titulo_yt": "Inflação de 5,2%: estourou a meta e o SEU bolso sente 🚨 #shorts",
+   "titulo_curto": "Inflação de 5,2% estoura a meta do governo",
+   "descricao_yt": "O mercado financeiro subiu a previsão da inflação para 5,2% este ano, acima do teto da meta. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Boletim Focus do Banco Central, 14/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #inflacao #ipca #economia #shorts",
+   "legenda": "O mercado subiu a previsão da inflação para 5,2% este ano, acima do teto da meta. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Boletim Focus (14/12/2026).\n\n#plantaodotiao #inflacao #ipca #economia #seubolso",
+   "legenda_curta": "O mercado subiu a previsão da inflação para 5,2% este ano, acima do teto da meta. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "inflação",
+    "ipca",
+    "boletim focus",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O mercado subiu a previsão da inflação para cinco vírgula dois por cento este ano. E isso estoura a meta! Entenda o que pesa no seu bolso.",
+     "tela": "O mercado subiu a previsão da inflação para 5,2% este ano. E isso estoura a meta! Entenda o que pesa no seu bolso."
+    },
+    {
+     "fala": "A previsão do mercado financeiro para o IPCA, que é a inflação oficial, passou de cinco vírgula dezoito para cinco vírgula dois por cento.",
+     "tela": "A previsão do mercado financeiro para o IPCA, que é a inflação oficial, passou de 5,18% para 5,2%."
+    },
+    {
+     "fala": "A meta do governo é três por cento, com uma folga de um e meio ponto para cima ou para baixo. O teto é quatro vírgula cinco por cento.",
+     "tela": "A meta do governo é 3%, com uma folga de 1,5 ponto para cima ou para baixo. O teto é 4,5%."
+    },
+    {
+     "fala": "Ou seja, a previsão passou do teto. Antes da guerra no Oriente Médio, o mercado esperava três vírgula noventa e cinco por cento.",
+     "tela": "Ou seja, a previsão passou do teto. Antes da guerra no Oriente Médio, o mercado esperava 3,95%."
+    },
+    {
+     "fala": "Quem puxou foi a comida: em novembro, a inflação do mês fechou em zero vírgula trinta e seis por cento, e em doze meses está em quatro vírgula oitenta e dois.",
+     "tela": "Quem puxou foi a comida: em novembro, a inflação do mês fechou em 0,36%, e em 12 meses está em 4,82%."
+    },
+    {
+     "fala": "E a fonte aponta três pressões nos preços: o câmbio, a guerra no Oriente Médio e o fenômeno climático El Niño.",
+     "tela": "E a fonte aponta três pressões nos preços: o câmbio, a guerra no Oriente Médio e o fenômeno climático El Niño."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que são esses três motivos da alta dos preços, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que são esses três motivos da alta dos preços, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Inflação *estoura a meta* este ano",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 5.2,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "a previsão da inflação para este ano",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Previsão do mercado para o IPCA",
+     "de": "5,18%",
+     "para": "5,2%",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Meta de inflação do governo",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "piso",
+       "valor": 1.5,
+       "txt": "1,5%"
+      },
+      {
+       "rotulo": "meta",
+       "valor": 3,
+       "txt": "3%"
+      },
+      {
+       "rotulo": "teto",
+       "valor": 4.5,
+       "txt": "4,5%"
+      },
+      {
+       "rotulo": "previsão",
+       "valor": 5.2,
+       "txt": "5,2%"
+      }
+     ],
+     "destaque": 3,
+     "nota": "Passou do teto!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 3.95,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "o que o mercado esperava antes da guerra",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Inflação de novembro",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "No mês",
+       "valor": "0,36%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "emoji": "📈",
+       "t": "Em 12 meses",
+       "valor": "4,82%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 20
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "O QUE PRESSIONA OS PREÇOS",
+     "itens": [
+      {
+       "t": "Câmbio",
+       "ok": false,
+       "linha": 5,
+       "palavra": 8
+      },
+      {
+       "t": "Guerra no Oriente Médio",
+       "ok": false,
+       "linha": 5,
+       "palavra": 11
+      },
+      {
+       "t": "El Niño",
+       "ok": false,
+       "linha": 5,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "Quais são os três motivos? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 17,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-escala-5x2",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+    ],
+    "trechos": [
+     "reduziu o tempo máximo da jornada de trabalho de 44 para 40 horas semanais e definiu o repouso semanal remunerado de dois dias, sem redução de salário",
+     "Está previsto a entrada em vigor da nova legislação no dia 16 de dezembro, a primeira etapa de transição",
+     "O limite passará, agora, de 44 horas para 42 horas e as duas folgas semanais passam a valer",
+     "em dezembro de 2027 a jornada seja reduzida para 40 horas"
+    ]
+   },
+   "titulo_yt": "Escala 5x2 começa amanhã: seu salário muda? 🚨 #shorts",
+   "titulo_curto": "Escala 5x2 começa amanhã: e o seu salário?",
+   "descricao_yt": "A nova jornada começa dia 16 de dezembro, com duas folgas por semana e sem redução de salário. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai mexer no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 12/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #escala5x2 #jornadadetrabalho #economia #shorts",
+   "legenda": "A nova jornada 5x2 começa dia 16 de dezembro, com duas folgas por semana e sem redução de salário. Isso vai mexer no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (12/12/2026).\n\n#plantaodotiao #escala5x2 #jornadadetrabalho #economia #seubolso",
+   "legenda_curta": "A nova jornada 5x2 começa dia 16 de dezembro, com duas folgas por semana e sem redução de salário. Isso vai mexer no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "escala 5x2",
+    "jornada de trabalho",
+    "fim da escala 6x1",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Amanhã, dezesseis de dezembro, muda a sua jornada de trabalho. O salário cai? A resposta está na lei.",
+     "tela": "Amanhã, 16 de dezembro, muda a sua jornada de trabalho. O salário cai? A resposta está na lei."
+    },
+    {
+     "fala": "A Emenda Constitucional cento e quarenta e um reduziu a jornada máxima de quarenta e quatro para quarenta horas por semana.",
+     "tela": "A Emenda Constitucional 141 reduziu a jornada máxima de 44 para 40 horas por semana."
+    },
+    {
+     "fala": "E definiu dois dias de descanso por semana, com remuneração. A lei diz que é sem redução de salário.",
+     "tela": "E definiu 2 dias de descanso por semana, com remuneração. A lei diz que é sem redução de salário."
+    },
+    {
+     "fala": "Mas é em etapas. Amanhã o limite cai de quarenta e quatro para quarenta e duas horas, e as duas folgas semanais passam a valer.",
+     "tela": "Mas é em etapas. Amanhã o limite cai de 44 para 42 horas, e as 2 folgas semanais passam a valer."
+    },
+    {
+     "fala": "As quarenta horas só chegam em dezembro de dois mil e vinte e sete.",
+     "tela": "As 40 horas só chegam em dezembro de 2027."
+    },
+    {
+     "fala": "E tem briga: a Confederação Nacional da Indústria foi ao Supremo contra as regras, e o governo pediu que a ação seja rejeitada.",
+     "tela": "E tem briga: a Confederação Nacional da Indústria foi ao Supremo contra as regras, e o governo pediu que a ação seja rejeitada."
+    },
+    {
+     "fala": "Isso vai mexer no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai mexer no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que a Indústria pede no Supremo, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que a Indústria pede no Supremo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Amanhã muda a *jornada de trabalho*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "manchete",
+     "texto": "O *salário* cai?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Jornada máxima por semana",
+     "de": "44 h",
+     "para": "40 h",
+     "rotuloDe": "antes",
+     "rotuloPara": "regra final",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE A LEI DEFINE",
+     "itens": [
+      {
+       "t": "2 dias de descanso por semana",
+       "ok": true,
+       "linha": 2,
+       "palavra": 2
+      },
+      {
+       "t": "Descanso com remuneração",
+       "ok": true,
+       "linha": 2,
+       "palavra": 8
+      },
+      {
+       "t": "Sem redução de salário",
+       "ok": true,
+       "linha": 2,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Jornada máxima por semana, etapa por etapa",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 44,
+       "txt": "44 h"
+      },
+      {
+       "rotulo": "16/12",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "dez/2027",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Primeira etapa amanhã!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 2,
+     "antes": "",
+     "depois": " folgas",
+     "rotulo": "por semana, a partir de amanhã",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "As 40 horas só em *dezembro de 2027*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem briga pelo quê",
+     "cards": [
+      {
+       "emoji": "🏭",
+       "t": "Indústria",
+       "valor": "foi ao STF",
+       "ok": false,
+       "linha": 5,
+       "palavra": 5
+      },
+      {
+       "emoji": "🏛️",
+       "t": "Governo",
+       "valor": "quer manter",
+       "ok": true,
+       "linha": 5,
+       "palavra": 14
+      },
+      {
+       "emoji": "👷",
+       "t": "Você",
+       "valor": "duas folgas",
+       "linha": 5,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai mexer no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "O que a Indústria pede? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 18,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
