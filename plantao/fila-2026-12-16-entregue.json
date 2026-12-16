@@ -1,0 +1,30 @@
+[
+ {
+  "id": "plantao-01-escala-5x2-comecou",
+  "quando": "2026-12-16T16:18:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/Z5OfiHkTOfY",
+   "instagram-story": "agendado 16:22",
+   "facebook-story": "agendado 16:25",
+   "instagram": "agendado 16:20",
+   "facebook": "agendado 16:23",
+   "zernio-tiktok": "agendado 16:27",
+   "pinterest": "agendado 16:31",
+   "bluesky": "agendado 16:35"
+  }
+ },
+ {
+  "id": "plantao-02-cide-digital",
+  "quando": "2026-12-16T19:18:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/0F5bCdrkv3o",
+   "instagram-story": "agendado 19:22",
+   "facebook-story": "agendado 19:25",
+   "instagram": "agendado 19:20",
+   "facebook": "agendado 19:23",
+   "zernio-tiktok": "agendado 19:27",
+   "pinterest": "agendado 19:31",
+   "bluesky": "agendado 19:35"
+  }
+ }
+]
