@@ -1,0 +1,402 @@
+{
+ "shorts": [
+  {
+   "id": "02-cide-digital",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs"
+    ],
+    "trechos": [
+     "Lei nº 15.588, que institui a Cide-Digital",
+     "alíquota de 5% sobre a receita bruta mensal obtida no Brasil por grandes empresas de tecnologia",
+     "receita global de pelo menos € 750 milhões de euros (cerca de R$ 4,5 bilhões) e receita mínima de R$ 100 milhões",
+     "O pacote prevê economia de cerca de R$ 78 bilhões por ano a partir de 2027"
+    ]
+   },
+   "titulo_yt": "Imposto das big techs virou lei: o preço do app sobe? 🚨 #shorts",
+   "titulo_curto": "Imposto das big techs virou lei: e o seu bolso?",
+   "descricao_yt": "Saiu hoje no Diário Oficial a lei que cria o imposto das big techs, a Cide-Digital, de cinco por cento. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 16/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #bigtechs #impostos #shorts",
+   "legenda": "Saiu hoje no Diário Oficial a lei que cria o imposto das big techs: cinco por cento sobre a receita das grandes plataformas. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (16/12/2026).\n\n#plantaodotiao #bigtechs #impostos #seubolso",
+   "legenda_curta": "Saiu a lei que cria o imposto das big techs: 5% sobre a receita das grandes plataformas. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "big techs",
+    "cide-digital",
+    "impostos",
+    "ajuste fiscal",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Saiu hoje no Diário Oficial a lei do imposto das big techs! E a pergunta é: isso vai chegar no seu bolso?",
+     "tela": "Saiu hoje no Diário Oficial a lei do imposto das big techs! E a pergunta é: isso vai chegar no seu bolso?"
+    },
+    {
+     "fala": "O nome é Cide-Digital. A alíquota é de cinco por cento sobre a receita bruta mensal dessas empresas no Brasil.",
+     "tela": "O nome é Cide-Digital. A alíquota é de 5% sobre a receita bruta mensal dessas empresas no Brasil."
+    },
+    {
+     "fala": "Mas não é para todo mundo. Só paga quem teve receita global de pelo menos setecentos e cinquenta milhões de euros no ano anterior.",
+     "tela": "Mas não é para todo mundo. Só paga quem teve receita global de pelo menos € 750 milhões no ano anterior."
+    },
+    {
+     "fala": "E ainda precisa ter receita mínima de cem milhões de reais com serviços digitais tributáveis no Brasil.",
+     "tela": "E ainda precisa ter receita mínima de R$ 100 milhões com serviços digitais tributáveis no Brasil."
+    },
+    {
+     "fala": "O pacote todo prevê economia de cerca de setenta e oito bilhões de reais por ano, a partir de dois mil e vinte e sete.",
+     "tela": "O pacote todo prevê economia de cerca de R$ 78 bilhões por ano, a partir de 2027."
+    },
+    {
+     "fala": "Agora, presta atenção: quando uma empresa grande paga mais imposto, quem costuma pagar a conta no fim?",
+     "tela": "Agora, presta atenção: quando uma empresa grande paga mais imposto, quem costuma pagar a conta no fim?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que muda nas aplicações financeiras, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que muda nas aplicações financeiras, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Imposto das *big techs* virou lei",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Vai chegar no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 5,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "sobre a receita mensal das big techs no Brasil",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "QUEM PAGA",
+     "itens": [
+      {
+       "t": "Receita global de € 750 mi",
+       "ok": true,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "t": "R$ 100 mi no Brasil",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Empresa pequena",
+       "ok": false,
+       "linha": 2,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "cards",
+     "titulo": "O que a lei mexe",
+     "cards": [
+      {
+       "emoji": "💻",
+       "t": "Big techs",
+       "valor": "5% da receita",
+       "ok": false,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🏦",
+       "t": "Setor financeiro",
+       "valor": "paga mais",
+       "ok": false,
+       "linha": 4,
+       "palavra": 0
+      },
+      {
+       "emoji": "📈",
+       "t": "Aplicações",
+       "valor": "novas regras",
+       "linha": 4,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 78,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "de economia por ano a partir de 2027",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Quem paga a *conta* no fim?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 18,
+     "tipo": "pergunta",
+     "texto": "E as aplicações financeiras? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 0,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-fila-inss",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro"
+    ],
+    "trechos": [
+     "O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro",
+     "Em fevereiro, o prazo era de 59 dias e, em agosto, de 34 dias",
+     "o estoque chegou a 1,231 milhão de pedidos, ante 1,215 milhão em outubro e 1,208 milhão em setembro",
+     "122 mil (9,9%) aguardavam resposta havia mais de 45 dias"
+    ]
+   },
+   "titulo_yt": "Fila do INSS: o prazo caiu, mas tem 1,2 milhão esperando 🚨 #shorts",
+   "titulo_curto": "Fila do INSS: caiu o prazo, mas o pedido sobe",
+   "descricao_yt": "O tempo de espera do INSS caiu para vinte e um dias, mas o número de pedidos pendentes voltou a crescer. O que isso muda para quem espera benefício, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Conselho Nacional da Previdência Social, 15/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #inss #aposentadoria #shorts",
+   "legenda": "O tempo de espera do INSS caiu para 21 dias, mas o estoque de pedidos pendentes voltou a crescer e chegou a 1,23 milhão. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do CNPS (15/12/2026).\n\n#plantaodotiao #inss #aposentadoria #seubolso",
+   "legenda_curta": "O tempo de espera do INSS caiu para 21 dias, mas tem 1,23 milhão de pedidos pendentes. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "inss",
+    "fila do inss",
+    "aposentadoria",
+    "benefício",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A espera no INSS caiu para vinte e um dias, mas tem um milhão duzentos e trinta mil pedidos na fila! Como pode?",
+     "tela": "A espera no INSS caiu para 21 dias, mas tem 1,23 milhão de pedidos na fila! Como pode?"
+    },
+    {
+     "fala": "Em fevereiro, o prazo era de cinquenta e nove dias. Em agosto, de trinta e quatro. Agora, são vinte e um.",
+     "tela": "Em fevereiro, o prazo era de 59 dias. Em agosto, de 34. Agora, são 21."
+    },
+    {
+     "fala": "Só que o estoque de pedidos voltou a crescer pelo segundo mês seguido: de um milhão duzentos e oito mil em setembro para um milhão duzentos e trinta e um mil em novembro.",
+     "tela": "Só que o estoque de pedidos voltou a crescer pelo segundo mês seguido: de 1,208 milhão em setembro para 1,231 milhão em novembro."
+    },
+    {
+     "fala": "Desse total, cento e vinte e dois mil pedidos, ou nove vírgula nove por cento, esperavam resposta havia mais de quarenta e cinco dias.",
+     "tela": "Desse total, 122 mil pedidos, ou 9,9%, esperavam resposta havia mais de 45 dias."
+    },
+    {
+     "fala": "E o vai e vem tem motivo: em setembro, o governo anunciou que zerou a fila, mas passou a medir pela capacidade mensal de análise do INSS.",
+     "tela": "E o vai e vem tem motivo: em setembro, o governo anunciou que zerou a fila, mas passou a medir pela capacidade mensal de análise do INSS."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como o governo mediu a fila antes, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como o governo mediu a fila antes, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Espera no *INSS* caiu, mas a fila cresce",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 21,
+     "antes": "",
+     "depois": " dias",
+     "rotulo": "tempo médio de espera em dezembro",
+     "cor": "verde"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 1.23,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "pedidos pendentes em novembro",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Dias de espera por decisão do INSS",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "fev",
+       "valor": 59,
+       "txt": "59 dias"
+      },
+      {
+       "rotulo": "ago",
+       "valor": 34,
+       "txt": "34 dias"
+      },
+      {
+       "rotulo": "dez",
+       "valor": 21,
+       "txt": "21 dias"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Prazo caiu bastante!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Pedidos pendentes no INSS",
+     "modo": "linha",
+     "barras": [
+      {
+       "rotulo": "set",
+       "valor": 1.208,
+       "txt": "1,208 mi"
+      },
+      {
+       "rotulo": "out",
+       "valor": 1.215,
+       "txt": "1,215 mi"
+      },
+      {
+       "rotulo": "nov",
+       "valor": 1.231,
+       "txt": "1,231 mi"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Sobe pelo 2º mês!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Pedidos esperando mais de 45 dias",
+     "de": "122 mil",
+     "para": "9,9%",
+     "rotuloDe": "pedidos",
+     "rotuloPara": "do total pendente",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Por que o vai e vem?",
+     "cards": [
+      {
+       "emoji": "📢",
+       "t": "Setembro",
+       "valor": "fila zerada",
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "📏",
+       "t": "Nova medida",
+       "valor": "capacidade mensal",
+       "linha": 4,
+       "palavra": 14
+      },
+      {
+       "emoji": "📈",
+       "t": "Pedidos",
+       "valor": "voltaram a subir",
+       "ok": false,
+       "linha": 2,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Como a fila era medida antes? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

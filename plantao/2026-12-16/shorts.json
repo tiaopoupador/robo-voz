@@ -1,0 +1,328 @@
+{
+ "data": "2026-12-16",
+ "texto": "plantao-2026-12-16.txt",
+ "tela": [
+  "A escala 5x2 começou a valer hoje, e o seu salário não pode ser cortado! Mas o que muda na sua semana?",
+  "A jornada máxima cai de 44 para 42 horas por semana, sem diminuição de salário.",
+  "Você passa a ter direito a 2 dias de descanso remunerado por semana.",
+  "E as folgas podem ser seguidas ou separadas. Elas não precisam cair no sábado e no domingo.",
+  "E tem mais: em 16 de dezembro de 2027, o limite cai de novo, para 40 horas por semana.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber o que muda para quem trabalha no comércio, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+  "Saiu hoje no Diário Oficial a lei do imposto das big techs! E a pergunta é: isso vai chegar no seu bolso?",
+  "O nome é Cide-Digital. A alíquota é de 5% sobre a receita bruta mensal dessas empresas no Brasil.",
+  "Mas não é para todo mundo. Só paga quem teve receita global de pelo menos € 750 milhões no ano anterior.",
+  "E ainda precisa ter receita mínima de R$ 100 milhões com serviços digitais tributáveis no Brasil.",
+  "O pacote todo prevê economia de cerca de R$ 78 bilhões por ano, a partir de 2027.",
+  "Agora, presta atenção: quando uma empresa grande paga mais imposto, quem costuma pagar a conta no fim?",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que muda nas aplicações financeiras, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-16/fontes.md",
+ "shorts": [
+  {
+   "id": "01-escala-5x2-comecou",
+   "titulo": "Escala 5x2 valendo HOJE: seu patrão pode cortar salário? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Escala *5x2* começou hoje",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 10,
+     "tipo": "manchete",
+     "texto": "Seu *salário* não pode cair",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Jornada máxima por semana",
+     "de": "44 h",
+     "para": "42 h",
+     "rotuloDe": "até ontem",
+     "rotuloPara": "desde hoje",
+     "ruim": false
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Limite de horas por semana",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 44,
+       "txt": "44 h"
+      },
+      {
+       "rotulo": "hoje",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "2027",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Cai de novo em 2027!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 2,
+     "antes": "",
+     "depois": " dias",
+     "rotulo": "de descanso remunerado por semana",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "SOBRE AS FOLGAS",
+     "itens": [
+      {
+       "t": "Podem ser seguidas",
+       "ok": true,
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "t": "Podem ser separadas",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Sábado e domingo fixos",
+       "ok": false,
+       "linha": 3,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Para você, na prática",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Salário",
+       "valor": "sem corte",
+       "ok": true,
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "emoji": "🛋️",
+       "t": "Folga",
+       "valor": "2 dias",
+       "ok": true,
+       "linha": 2,
+       "palavra": 5
+      },
+      {
+       "emoji": "📅",
+       "t": "2027",
+       "valor": "40 horas",
+       "ok": true,
+       "linha": 4,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "E no comércio, o que muda? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 16,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  },
+  {
+   "id": "02-cide-digital",
+   "titulo": "Imposto das big techs virou lei: o preço do app sobe? 🚨 #shorts",
+   "linhas": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Imposto das *big techs* virou lei",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Vai chegar no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 5,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "sobre a receita mensal das big techs no Brasil",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "QUEM PAGA",
+     "itens": [
+      {
+       "t": "Receita global de € 750 mi",
+       "ok": true,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "t": "R$ 100 mi no Brasil",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Empresa pequena",
+       "ok": false,
+       "linha": 2,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "cards",
+     "titulo": "O que a lei mexe",
+     "cards": [
+      {
+       "emoji": "💻",
+       "t": "Big techs",
+       "valor": "5% da receita",
+       "ok": false,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🏦",
+       "t": "Setor financeiro",
+       "valor": "paga mais",
+       "ok": false,
+       "linha": 4,
+       "palavra": 0
+      },
+      {
+       "emoji": "📈",
+       "t": "Aplicações",
+       "valor": "novas regras",
+       "linha": 4,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 78,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "de economia por ano a partir de 2027",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Quem paga a *conta* no fim?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 18,
+     "tipo": "pergunta",
+     "texto": "E as aplicações financeiras? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 0,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
