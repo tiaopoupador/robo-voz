@@ -94,6 +94,8 @@ def gerar(nome, refs, desc):
     open(f"{SAI}/{nome}.jpg", "wb").write(base64.b64decode(img)); return "ok"
 
 def na_ordem():
+    if not hasattr(C, "L"):  # 17/12: cenas.py só com a parte 1 (antes da voz): os "cf" pela ordem do ficheiro
+        return [n for n, q in C.IMG.items() if q[0] == "cf"]
     vistos = []
     for k in sorted(C.L):
         for g, tipo, cont in C.L[k]:
@@ -112,7 +114,7 @@ ROTEIRO = open(_rot[0], encoding="utf-8").read().splitlines() if _rot else []
 def fala_de(nome):
     """o que a narracao diz quando a imagem aparece (Ed, 08/11: a fala dizia «parada» e a imagem mostrava ela andando)"""
     usos = []
-    for k in sorted(C.L):
+    for k in sorted(getattr(C, "L", {})):
         for g, tipo, cont in C.L[k]:
             n = cont[0] if isinstance(cont, tuple) else cont
             alvo = [n] + ([C.IMG[n][2][3:]] if isinstance(n, str) and n in C.IMG and str(C.IMG[n][2]).startswith("cf:") else [])
