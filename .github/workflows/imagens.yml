@@ -1,4 +1,4 @@
-name: imagens (Manus, creditos gratis)
+name: imagens (Manus + Cloudflare, gratis)
 # Todo dia, logo depois que a cota gratis da Cloudflare zera (00:00 UTC = 21h de Brasilia), gera as imagens
 # que faltam dos videos em producao e guarda no Drive do canal (Tiao Poupador/robo/video-NN/img).
 on:
@@ -40,4 +40,16 @@ jobs:
           # 10 imagens grátis por dia (o dia da Manus vira às 21h de Brasília); o robô conta as de hoje antes de pedir,
           # por isso pode rodar de 2 em 2 horas o dia todo sem gastar crédito à toa
           python fabrica/manus_imagens.py || echo "manus falhou (tenta de novo na próxima rodada)"
-      # 17/12/2026 (Ed: «nao complete com cloudflare»): o passo da Cloudflare saiu; as imagens são só da Manus.
+      # 17/12/2026 (Ed: «cenas sem pessoas e cenas simples continuam na cloudflare»): a Cloudflare grátis faz SÓ as
+      # imagens marcadas "cf" no cenas.py (cenários vazios, objetos, o selo do Tião). Cena com gente é da Manus.
+      - name: cenarios vazios na Cloudflare (gratis)
+        env:
+          CLOUDFLARE_TIAO: ${{ secrets.CLOUDFLARE_TIAO }}
+          CLOUDFLARE_TIAO_CONTA: ${{ secrets.CLOUDFLARE_TIAO_CONTA }}
+          YT_ID: ${{ secrets.YT_ID }}
+          YT_SEGREDO: ${{ secrets.YT_SEGREDO }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          VIDS="${{ inputs.videos }}"
+          [ -z "$VIDS" ] && VIDS=$(python fabrica/agenda.py em_producao)
+          for NN in $VIDS; do echo "== video $NN"; python fabrica/imagens.py $NN --drive --sem-revisor || echo "video $NN falhou, segue"; done

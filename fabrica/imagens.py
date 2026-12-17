@@ -106,7 +106,9 @@ def na_ordem():
         if q[0] in ("meta", "flow") and q[2].startswith("cf:"): vistos.append(q[2][3:])
     return [n for n in dict.fromkeys(vistos) if C.IMG[n][0] == "cf"]
 
-ROTEIRO = open(f"{P}/robo-voz/roteiro-{NN}.txt", encoding="utf-8").read().splitlines()
+# 17/12: na nuvem o repositório É o robo-voz (o roteiro está na raiz); no PC está em robo-voz/. Sem roteiro, segue sem a fala.
+_rot = [r for r in (f"{P}/robo-voz/roteiro-{NN}.txt", f"{P}/roteiro-{NN}.txt") if os.path.exists(r)]
+ROTEIRO = open(_rot[0], encoding="utf-8").read().splitlines() if _rot else []
 def fala_de(nome):
     """o que a narracao diz quando a imagem aparece (Ed, 08/11: a fala dizia «parada» e a imagem mostrava ela andando)"""
     usos = []
