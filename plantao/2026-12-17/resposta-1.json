@@ -1,0 +1,673 @@
+{
+ "shorts": [
+  {
+   "id": "01-pib-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+    ],
+    "trechos": [
+     "O Banco Central (BC) reduziu pela metade a projeção de crescimento da economia brasileira em 2027, de 1,4% para 0,7%",
+     "diminuir de 1,8% para 1,7% a estimativa de expansão do Produto Interno Bruto - PIB",
+     "O PIB recuou 0,4% no terceiro trimestre, após crescer 1% no primeiro e 0,3% no segundo",
+     "em um ambiente de condições financeiras restritivas"
+    ]
+   },
+   "titulo_yt": "Banco Central corta pela metade o crescimento de 2027: e o SEU bolso? 📉 #shorts",
+   "titulo_curto": "Banco Central corta o crescimento de 2027 pela metade",
+   "descricao_yt": "O Banco Central reduziu a previsão de crescimento da economia em 2027 de 1,4% para 0,7%. O que isso quer dizer para o seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central, 17/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #pib #bancocentral #shorts",
+   "legenda": "O Banco Central cortou pela metade a previsão de crescimento da economia em 2027, de 1,4% para 0,7%. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central (17/12/2026).\n\n#plantaodotiao #economia #pib #bancocentral #seubolso",
+   "legenda_curta": "O Banco Central cortou pela metade a previsão de crescimento da economia em 2027. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "pib",
+    "banco central",
+    "economia 2027",
+    "crescimento da economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Banco Central cortou pela metade o crescimento da economia em dois mil e vinte e sete. E isso pode chegar no seu bolso!",
+     "tela": "O Banco Central cortou pela metade o crescimento da economia em 2027. E isso pode chegar no seu bolso!"
+    },
+    {
+     "fala": "A previsão para o próximo ano caiu de um vírgula quatro por cento para zero vírgula sete por cento. Saiu hoje, no relatório do Banco Central.",
+     "tela": "A previsão para o próximo ano caiu de 1,4% para 0,7%. Saiu hoje, no relatório do Banco Central."
+    },
+    {
+     "fala": "E este ano também piorou: a estimativa de dois mil e vinte e seis foi de um vírgula oito por cento para um vírgula sete por cento.",
+     "tela": "E este ano também piorou: a estimativa de 2026 foi de 1,8% para 1,7%."
+    },
+    {
+     "fala": "O motivo? A economia foi mal no segundo semestre. No terceiro trimestre, o PIB, que é tudo o que o país produz, recuou zero vírgula quatro por cento.",
+     "tela": "O motivo? A economia foi mal no segundo semestre. No terceiro trimestre, o PIB, que é tudo o que o país produz, recuou 0,4%."
+    },
+    {
+     "fala": "O Banco Central ainda fala em condições financeiras restritivas. Na prática, é crédito mais caro e economia andando mais devagar.",
+     "tela": "O Banco Central ainda fala em condições financeiras restritivas. Na prática, é crédito mais caro e economia andando mais devagar."
+    },
+    {
+     "fala": "Economia mais fraca costuma significar menos vagas e menos folga no orçamento da família. Você sente isso no seu dia a dia?",
+     "tela": "Economia mais fraca costuma significar menos vagas e menos folga no orçamento da família. Você sente isso no seu dia a dia?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o PIB foi trimestre a trimestre, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o PIB foi trimestre a trimestre, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Banco Central *cortou pela metade*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "manchete",
+     "texto": "Crescimento de *2027* despencou",
+     "emoji": "📉"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Crescimento previsto para 2027",
+     "de": "1,4%",
+     "para": "0,7%",
+     "rotuloDe": "previsão antiga",
+     "rotuloPara": "previsão nova",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "Crescimento previsto para 2026",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 1.8,
+       "txt": "1,8%"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 1.7,
+       "txt": "1,7%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Este ano também piorou!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 0.4,
+     "antes": "- ",
+     "depois": "%",
+     "rotulo": "queda do PIB no 3º trimestre",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "O QUE É PIB?",
+     "itens": [
+      {
+       "t": "Tudo que o país produz",
+       "ok": true,
+       "linha": 3,
+       "palavra": 10
+      },
+      {
+       "t": "Bens e serviços finais",
+       "ok": true,
+       "linha": 3,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "Condições restritivas: na prática",
+     "cards": [
+      {
+       "emoji": "💳",
+       "t": "Crédito",
+       "valor": "mais caro",
+       "ok": false,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "emoji": "🐢",
+       "t": "Economia",
+       "valor": "mais lenta",
+       "ok": false,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Economia fraca costuma trazer",
+     "cards": [
+      {
+       "emoji": "💼",
+       "t": "Vagas",
+       "valor": "menos",
+       "ok": false,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "emoji": "🧾",
+       "t": "Folga no orçamento",
+       "valor": "menos",
+       "ok": false,
+       "linha": 5,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como foi o PIB trimestre a trimestre? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 28,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-imposto-petroleo",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias"
+    ],
+    "trechos": [
+     "manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto",
+     "Originalmente, o Imposto de Exportação sobre o petróleo acabaria em 31 de dezembro",
+     "a medida terá validade de até 60 dias",
+     "o barril do petróleo do tipo Brent fechou a US$ 86,18, com alta de 3,62%",
+     "para compensar a redução de tributos federais sobre o diesel"
+    ]
+   },
+   "titulo_yt": "Imposto do petróleo e o diesel: vai pesar na sua conta? ⛽ #shorts",
+   "titulo_curto": "Imposto de 12% do petróleo vai até fevereiro",
+   "descricao_yt": "O governo prorrogou por até 60 dias o imposto de 12% sobre a exportação de petróleo, criado para compensar o corte de tributos do diesel. O que isso tem a ver com o seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Gecex-Camex, 16/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #petroleo #diesel #shorts",
+   "legenda": "O governo prorrogou por até 60 dias o imposto de 12% sobre a exportação de petróleo, criado para compensar o corte de tributos do diesel. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (16/12/2026).\n\n#plantaodotiao #economia #petroleo #diesel #seubolso",
+   "legenda_curta": "O imposto de 12% sobre a exportação de petróleo foi prorrogado por até 60 dias. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "petróleo",
+    "diesel",
+    "imposto de exportação",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O governo acabou de esticar por até sessenta dias um imposto de doze por cento sobre o petróleo. E ele tem tudo a ver com o diesel!",
+     "tela": "O governo acabou de esticar por até 60 dias um imposto de 12% sobre o petróleo. E ele tem tudo a ver com o diesel!"
+    },
+    {
+     "fala": "É o imposto que o Brasil cobra de quem exporta petróleo bruto. Ele ia acabar em trinta e um de dezembro, mas a decisão foi manter.",
+     "tela": "É o imposto que o Brasil cobra de quem exporta petróleo bruto. Ele ia acabar em 31 de dezembro, mas a decisão foi manter."
+    },
+    {
+     "fala": "E por que ele existe? Ele foi criado em março para compensar a redução de tributos federais sobre o diesel.",
+     "tela": "E por que ele existe? Ele foi criado em março para compensar a redução de tributos federais sobre o diesel."
+    },
+    {
+     "fala": "O motivo da prorrogação é a tensão no Oriente Médio, entre Estados Unidos e Irã, e a instabilidade no Estreito de Ormuz.",
+     "tela": "O motivo da prorrogação é a tensão no Oriente Médio, entre Estados Unidos e Irã, e a instabilidade no Estreito de Ormuz."
+    },
+    {
+     "fala": "E o barril do petróleo Brent fechou ontem a oitenta e seis dólares e dezoito centavos, com alta de três vírgula sessenta e dois por cento.",
+     "tela": "E o barril do petróleo Brent fechou ontem a US$ 86,18, com alta de 3,62%."
+    },
+    {
+     "fala": "Diesel caro costuma encarecer o frete, e o frete costuma chegar na prateleira. Você já sentiu isso no mercado?",
+     "tela": "Diesel caro costuma encarecer o frete, e o frete costuma chegar na prateleira. Você já sentiu isso no mercado?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que mais está por trás dessa medida, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que mais está por trás dessa medida, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Imposto do *petróleo* foi esticado",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 60,
+     "antes": "até ",
+     "depois": " dias",
+     "rotulo": "de prorrogação do imposto de 12%",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 20,
+     "tipo": "manchete",
+     "texto": "Tem tudo a ver com o *DIESEL*",
+     "emoji": "⛽"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O IMPOSTO EM 3 PONTOS",
+     "itens": [
+      {
+       "t": "Cobrado de quem exporta",
+       "ok": true,
+       "linha": 1,
+       "palavra": 5
+      },
+      {
+       "t": "Alíquota de 12%",
+       "ok": true,
+       "linha": 1,
+       "palavra": 1
+      },
+      {
+       "t": "Ia acabar em 31/12",
+       "ok": false,
+       "linha": 1,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "O imposto do petróleo",
+     "de": "31/12",
+     "para": "até 60 dias",
+     "rotuloDe": "fim previsto",
+     "rotuloPara": "prorrogado",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "O motivo da prorrogação",
+     "cards": [
+      {
+       "emoji": "🌍",
+       "t": "Oriente Médio",
+       "valor": "tensão",
+       "ok": false,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "🚢",
+       "t": "Estreito de Ormuz",
+       "valor": "instável",
+       "ok": false,
+       "linha": 3,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "grafico",
+     "titulo": "Petróleo Brent: preço do barril",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes da alta",
+       "valor": 83.17,
+       "txt": "US$ 83,17"
+      },
+      {
+       "rotulo": "ontem",
+       "valor": 86.18,
+       "txt": "US$ 86,18"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Alta de 3,62%!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O caminho do diesel até você",
+     "cards": [
+      {
+       "emoji": "⛽",
+       "t": "Diesel",
+       "valor": "caro",
+       "ok": false,
+       "linha": 5,
+       "palavra": 0
+      },
+      {
+       "emoji": "🚚",
+       "t": "Frete",
+       "valor": "sobe",
+       "ok": false,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "emoji": "🛒",
+       "t": "Prateleira",
+       "valor": "pode vir",
+       "linha": 5,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que está por trás da medida? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 28,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-escala-5x2-marinho",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada"
+    ],
+    "trechos": [
+     "entrou em vigor a escala de cinco dias de trabalho por dois de descanso, com redução da jornada máxima de 44 para 42 horas semanais, sem diminuição salarial",
+     "Em dezembro de 2027, o limite será reduzido para 40 horas",
+     "quando a jornada semanal foi reduzida de 48 para 44 horas",
+     "algumas empresas já negociaram ou implementaram adaptações"
+    ]
+   },
+   "titulo_yt": "Jornada de 42 horas já vale: e em 2027 cai de novo! 🕒 #shorts",
+   "titulo_curto": "Jornada de 42 horas já vale: e vem mais uma queda",
+   "descricao_yt": "A jornada máxima caiu de 44 para 42 horas por semana, sem corte de salário, e em dezembro de 2027 cai para 40 horas. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Trabalho e Emprego, 16/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #jornadadetrabalho #salario #shorts",
+   "legenda": "A jornada máxima caiu de 44 para 42 horas semanais, sem diminuição salarial, e em dezembro de 2027 cai para 40 horas. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (16/12/2026).\n\n#plantaodotiao #economia #jornadadetrabalho #salario #seubolso",
+   "legenda_curta": "A jornada máxima caiu para 42 horas semanais, sem corte de salário, e em dezembro de 2027 cai para 40. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "jornada de trabalho",
+    "escala 5x2",
+    "42 horas",
+    "salário",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A jornada máxima de trabalho já caiu para quarenta e duas horas por semana, sem corte no salário. E em dois mil e vinte e sete cai de novo!",
+     "tela": "A jornada máxima de trabalho já caiu para 42 horas por semana, sem corte no salário. E em 2027 cai de novo!"
+    },
+    {
+     "fala": "Quem diz isso é o Ministério do Trabalho. A escala de cinco dias de trabalho por dois de descanso começou a valer nesta quarta.",
+     "tela": "Quem diz isso é o Ministério do Trabalho. A escala de cinco dias de trabalho por dois de descanso começou a valer nesta quarta."
+    },
+    {
+     "fala": "O limite semanal saiu de quarenta e quatro e foi para quarenta e duas horas. E, em dezembro de dois mil e vinte e sete, vai para quarenta horas.",
+     "tela": "O limite semanal saiu de 44 e foi para 42 horas. E, em dezembro de 2027, vai para 40 horas."
+    },
+    {
+     "fala": "Mas o comércio reclama. O ministro respondeu que algumas empresas já negociaram ou implementaram adaptações.",
+     "tela": "Mas o comércio reclama. O ministro respondeu que algumas empresas já negociaram ou implementaram adaptações."
+    },
+    {
+     "fala": "Ele também lembrou que, em mil novecentos e oitenta e oito, a jornada já foi reduzida de quarenta e oito para quarenta e quatro horas.",
+     "tela": "Ele também lembrou que, em 1988, a jornada já foi reduzida de 48 para 44 horas."
+    },
+    {
+     "fala": "O salário continua o mesmo e o tempo livre aumenta. Agora, a pergunta é: o seu patrão já te avisou como fica a sua escala?",
+     "tela": "O salário continua o mesmo e o tempo livre aumenta. Agora, a pergunta é: o seu patrão já te avisou como fica a sua escala?"
+    },
+    {
+     "fala": "Você já sentiu mudança? Comenta SIM ou NÃO! E se quiser saber como foi essa queda de jornada desde a Constituinte, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Você já sentiu mudança? Comenta SIM ou NÃO! E se quiser saber como foi essa queda de jornada desde a Constituinte, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Jornada *caiu* para 42 horas",
+     "emoji": "🕒"
+    },
+    {
+     "linha": 0,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 42,
+     "antes": "",
+     "depois": " h",
+     "rotulo": "limite de horas por semana, sem corte de salário",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "lista",
+     "titulo": "A ESCALA NOVA",
+     "itens": [
+      {
+       "t": "5 dias de trabalho",
+       "ok": true,
+       "linha": 1,
+       "palavra": 11
+      },
+      {
+       "t": "2 dias de descanso",
+       "ok": true,
+       "linha": 1,
+       "palavra": 15
+      },
+      {
+       "t": "Sem corte de salário",
+       "ok": true,
+       "linha": 1,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "compara",
+     "titulo": "Limite semanal de horas",
+     "de": "44 h",
+     "para": "42 h",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 15,
+     "tipo": "grafico",
+     "titulo": "Limite de horas por semana",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 44,
+       "txt": "44 h"
+      },
+      {
+       "rotulo": "hoje",
+       "valor": 42,
+       "txt": "42 h"
+      },
+      {
+       "rotulo": "dez/2027",
+       "valor": 40,
+       "txt": "40 h"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Vem mais uma queda!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem opina?",
+     "cards": [
+      {
+       "emoji": "🛍️",
+       "t": "Comércio",
+       "valor": "reclama",
+       "ok": false,
+       "linha": 3,
+       "palavra": 2
+      },
+      {
+       "emoji": "🏢",
+       "t": "Algumas empresas",
+       "valor": "já adaptaram",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 11,
+     "tipo": "compara",
+     "titulo": "Jornada semanal na Constituinte",
+     "de": "48 h",
+     "para": "44 h",
+     "rotuloDe": "antes de 1988",
+     "rotuloPara": "depois de 1988",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "No seu bolso e no seu tempo",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Salário",
+       "valor": "o mesmo",
+       "ok": true,
+       "linha": 5,
+       "palavra": 1
+      },
+      {
+       "emoji": "🛋️",
+       "t": "Tempo livre",
+       "valor": "aumenta",
+       "ok": true,
+       "linha": 5,
+       "palavra": 5
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já sentiu mudança?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 11,
+     "tipo": "pergunta",
+     "texto": "Como a jornada caiu desde a Constituinte? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 1,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

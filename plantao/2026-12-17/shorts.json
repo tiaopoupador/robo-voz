@@ -1,0 +1,161 @@
+{
+ "data": "2026-12-17",
+ "texto": "plantao-2026-12-17.txt",
+ "tela": [
+  "O Banco Central cortou pela metade o crescimento da economia em 2027. E isso pode chegar no seu bolso!",
+  "A previsão para o ano que vem caiu de 1,4% para 0,7%.",
+  "Este ano também piorou: a estimativa de 2026 foi de 1,8% para 1,7%.",
+  "O motivo? A economia foi mal no segundo semestre. No terceiro trimestre, o PIB, que é o que o país produz, recuou 0,4%.",
+  "O Banco Central ainda fala em condições financeiras restritivas. Na prática, é crédito mais caro e economia andando mais devagar.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber como o PIB foi trimestre a trimestre, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-17/fontes.md",
+ "shorts": [
+  {
+   "id": "01-pib-2027",
+   "titulo": "Banco Central corta pela metade o crescimento de 2027: e o SEU bolso? 📉 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Banco Central *cortou pela metade*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Crescimento de *2027* despencou",
+     "emoji": "📉"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Crescimento previsto para 2027",
+     "de": "1,4%",
+     "para": "0,7%",
+     "rotuloDe": "previsão antiga",
+     "rotuloPara": "previsão nova",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "Crescimento previsto para 2026",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 1.8,
+       "txt": "1,8%"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 1.7,
+       "txt": "1,7%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Este ano também piorou!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 19,
+     "tipo": "numero",
+     "ate": 0.4,
+     "antes": "- ",
+     "depois": "%",
+     "rotulo": "queda do PIB no 3º trimestre",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "O QUE É PIB?",
+     "itens": [
+      {
+       "t": "O que o país produz",
+       "ok": true,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "t": "Caiu no 3º trimestre",
+       "ok": false,
+       "linha": 3,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "Condições restritivas: na prática",
+     "cards": [
+      {
+       "emoji": "💳",
+       "t": "Crédito",
+       "valor": "mais caro",
+       "ok": false,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "emoji": "🐢",
+       "t": "Economia",
+       "valor": "mais lenta",
+       "ok": false,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "Como foi o PIB trimestre a trimestre? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
