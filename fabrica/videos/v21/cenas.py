@@ -82,10 +82,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "O avô *GUARDOU DINHEIRO*|até no *CONFISCO*|de 1990.|Olha o que ele escreveu!"
 REELS_EMOJI = "1f62e"
-PUBLICA = "2027-01-02 17:00"
-PUBLICA_TXT = "sábado, 02/01, às 17h (Brasília, 20h em Lisboa)"
+PUBLICA = "2027-01-20 18:00"
+PUBLICA_TXT = "quarta, 20/01, às 18h (Brasília, 21h em Lisboa)"
 PRAZO = "quinta, 31/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-31T22:00:00-03:00"
+PRAZO_ISO = "2027-01-18T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a DIREITA, em primeiro plano, ele sentado num caixote com a caixa aberta no
 # colo, lendo o caderno, calmo e com meio sorriso, o carro velho atras; a ESQUERDA, ao fundo, homens desesperados com contas compridas
 # na frente de uma picape nova).

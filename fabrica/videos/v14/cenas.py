@@ -115,10 +115,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "O primo contou|na *CEIA DE NATAL*|quanto o Tião|tem *GUARDADO*!"
 REELS_EMOJI = "1f631"
-PUBLICA = "2026-12-23 18:00"
-PUBLICA_TXT = "quarta, 23/12, às 18h (Brasília, 21h em Lisboa)"
+PUBLICA = "2027-01-06 18:00"
+PUBLICA_TXT = "quarta, 06/01, às 18h (Brasília, 21h em Lisboa)"
 PRAZO = "segunda, 21/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-21T22:00:00-03:00"
+PRAZO_ISO = "2027-01-04T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (o heroi no CENTRO, calmo, de frente; a ESQUERDA quem o apoia com a mao no
 # ombro dele; a DIREITA o irmao de bracos cruzados, emburrado, com outra parente a mao no ombro do irmao; casas ao fundo).
 CAPA = (_T, f"Flat 2D cartoon, a dirt street of a small Brazilian countryside town with simple houses and a mango tree. CENTER, big: Tiao "

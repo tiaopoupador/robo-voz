@@ -12,7 +12,7 @@ import datetime as dt, glob, html, json, os, re, sys, urllib.request
 P = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + "/.."); sys.path.insert(0, P)
 DIA = sys.argv[1]; ENSAIO = "--ensaio" in sys.argv
 MODELO = "claude-sonnet-5-5"   # US$ 2 / US$ 10 por milhão de tokens (o mesmo do posts.py e do idiomas.py)
-HORAS = ["12:00", "19:00"]  # 09/12 (Ed: «sim podemos testar»): 2 por dia, 2 semanas, para cada um ser mais trabalhado. Antes: 08:00, 12:00, 18:30, 21:00  # Brasília (Ed aprovou 3 a 25/11; o das 8h a 26/11: «Temos que ter um video saindo de manha»)
+HORAS = ["12:00"]  # 17/12 (Ed: «deixar somente um estilo, ou seja um short por dia, até vermos se realmente é isso que esta travando»): 1 por dia. 09/12 (Ed: «sim podemos testar»): 2 por dia, 2 semanas, para cada um ser mais trabalhado. Antes: 08:00, 12:00, 18:30, 21:00  # Brasília (Ed aprovou 3 a 25/11; o das 8h a 26/11: «Temos que ter um video saindo de manha»)
 env = dict(os.environ)
 if os.path.exists(P + "/acessos.env"):
     env.update({k: v for k, v in (l.strip().split("=", 1) for l in open(P + "/acessos.env", encoding="utf-8") if "=" in l and not l.startswith("#")) if k not in env})
@@ -60,7 +60,7 @@ O Tião é porteiro de um prédio chique do centro e o poupador da rua: fala com
 
 REGRAS DO DONO DO CANAL (todas obrigatórias):
 1. Fonte: SÓ os textos da Agência Brasil que vêm na mensagem. Todo número, data, nome e fato tem de estar escrito no texto da fonte que você usar. Nada de memória, nada de suposição. Sem opinião de partido: explica o efeito no bolso, nunca diz quem é bom ou mau.
-2. Escolha 4 notícias DIFERENTES que mexem no bolso de gente comum (salário, INSS, imposto, conta de luz, gasolina, preços, juros, dólar, benefícios, emprego). Prefira o que está quente (aparece nos Shorts que explodem ou no Google Trends) e ainda é fresco. Não repita tema já usado nos últimos dias.
+2. Escolha 3 notícias DIFERENTES que mexem DIRETO no bolso de uma pessoa comum: algo que ela recebe, paga ou perde (salário, benefício, INSS, vale, cartão, conta de luz, imposto que ela paga). Evite notícia de economia geral sem efeito direto na pessoa (bolsa, balança comercial, PIB, índice de pobreza): no canal tiveram 0 visualizações; a melhor foi «Pluxee cancelou cartões de vale-refeição: o seu foi atingido?». Prefira o que está quente (aparece nos Shorts que explodem ou no Google Trends) e ainda é fresco. Não repita tema já usado nos últimos dias.
 3. Cada Short tem de 5 a 7 falas e de 110 a 160 palavras no total (de 45 a 65 segundos): CONTE as palavras antes de responder, o costume é passar do limite. Cada fala tem no máximo 200 letras. A 1.ª fala é o gancho: o fato mais chocante já com a pergunta do bolso.
 4. «fala» é o que a voz lê: números POR EXTENSO («cinquenta e seis bilhões de reais», «vinte por cento», «dois mil e vinte e sete»). «tela» é a mesma frase com os números em algarismos («R$ 56 bilhões», «20%», «2027»). Fora os números, fala e tela são iguais.
 5. Pergunta leva «?» e espanto leva «!». Proibido: «hein», «Ih», «Eita», «Ué», «Uai», «Hum», travessão (— ou –), «está escrito» sem dizer onde, e sigla rara (diga o nome inteiro; INSS, PIX e FGTS podem).

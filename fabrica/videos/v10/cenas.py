@@ -75,10 +75,10 @@ VINHETA = 3  # a vinheta entra depois da fala 3 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "Doze anos de fila...|e um dia o gerente|me serviu *CAFÉ*|na porcelana!"
 REELS_EMOJI = "1f62e"
-PUBLICA = "2026-12-18 10:00"
-PUBLICA_TXT = "sexta, 18/12, às 10h (Brasília, 13h em Lisboa)"
+PUBLICA = "2026-12-25 10:00"
+PUBLICA_TXT = "sexta, 25/12, às 10h (Brasília, 13h em Lisboa)"
 PRAZO = "quarta, 16/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-16T22:00:00-03:00"
+PRAZO_ISO = "2026-12-23T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (o cliente na poltrona de couro no escritorio do banco, os gerentes de terno
 # em volta servindo cafe e trazendo papeis; a janela com a cidade).
 CAPA = (_T, "Flat 2D cartoon, a bank manager's office with wood panels and a big window with the city skyline. In the CENTER-LEFT, Tiao sits "

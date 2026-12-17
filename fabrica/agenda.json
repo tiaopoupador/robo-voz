@@ -128,7 +128,7 @@
   },
   {
    "nn": "10",
-   "quando": "2026-12-18 10:00",
+   "quando": "2026-12-25 10:00",
    "formato": "conversa",
    "titulo": "Como o Banco Te Trata em Cada Saldo da Sua Conta",
    "capa": "R$ 0 > R$ 1 MIL > R$ 100 MIL",
@@ -139,11 +139,13 @@
    "modelo": {
     "id": "2LXED3ENhck",
     "canal": "@darkledger13"
-   }
+   },
+   "quando_antes": "2026-12-18 10:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "11",
-   "quando": "2026-12-19 17:00",
+   "quando": "2026-12-26 17:00",
    "formato": "longo-motion",
    "titulo": "O Marcos Ganhou uma SUV na Festa da Firma. O Porteiro Tinha R$ 44 Mil Guardados",
    "modelo": {
@@ -154,11 +156,13 @@
    "elenco": [
     "Tião"
    ],
-   "nota_titulo": "09/12: 400 mil -> 44 mil (a bíblia: o saldo do Tião é R$ 44 mil)"
+   "nota_titulo": "09/12: 400 mil -> 44 mil (a bíblia: o saldo do Tião é R$ 44 mil)",
+   "quando_antes": "2026-12-19 17:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "12",
-   "quando": "2026-12-20 17:00",
+   "quando": "2027-01-03 17:00",
    "formato": "longo-imagens",
    "titulo": "Por Que Quem Ganha Menos Chega ao Natal Com Mais Dinheiro Que Você",
    "modelo": {
@@ -168,11 +172,13 @@
    "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "elenco": [
     "Tião"
-   ]
+   ],
+   "quando_antes": "2026-12-20 17:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "13",
-   "quando": "2026-12-22 10:00",
+   "quando": "2027-01-05 10:00",
    "formato": "conversa",
    "titulo": "A Crise de 2027 Vai Quebrar Muita Gente (Mas Pode Salvar o Seu Bolso)",
    "modelo": {
@@ -182,11 +188,13 @@
    "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "elenco": [
     "Tião"
-   ]
+   ],
+   "quando_antes": "2026-12-22 10:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "14",
-   "quando": "2026-12-23 18:00",
+   "quando": "2027-01-06 18:00",
    "formato": "longo-motion",
    "titulo": "Como a Família Trata o Tião no Natal Quando Descobre Que Ele Tem Dinheiro",
    "modelo": {
@@ -196,11 +204,13 @@
    "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus",
    "elenco": [
     "Tião"
-   ]
+   ],
+   "quando_antes": "2026-12-23 18:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "15",
-   "quando": "2026-12-25 10:00",
+   "quando": "2027-01-08 10:00",
    "formato": "conversa",
    "titulo": "6 Sinais de Que Você Está Ficando Rico (Mesmo Sem Perceber)",
    "modelo": {
@@ -210,11 +220,13 @@
    "estado": "Ed 09/12: produção retomada; datas +14 dias e os temas de Natal antes do Natal; imagens pela Manus; 10/12: o modelo do Fala Barsi virou privado, trocado pelo «6 Sinais» do Investidor Sincero (10,6x)",
    "elenco": [
     "Tião"
-   ]
+   ],
+   "quando_antes": "2026-12-25 10:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "16",
-   "quando": "2026-12-26 17:00",
+   "quando": "2027-01-09 17:00",
    "formato": "longo-motion",
    "titulo": "O Tião Pediu Demissão e o Bairro Achou Que Ele Quebrou",
    "modelo": {
@@ -230,11 +242,13 @@
     "Sandra",
     "Jéssica",
     "Dona Cida"
-   ]
+   ],
+   "quando_antes": "2026-12-26 17:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "17",
-   "quando": "2026-12-27 17:00",
+   "quando": "2027-01-10 17:00",
    "formato": "longo-imagens",
    "titulo": "O Que Acontece Se Você Nunca Pagar o Cartão de Crédito? (Passo a Passo)",
    "modelo": {
@@ -248,11 +262,13 @@
     "Valéria",
     "Seu Lourival",
     "Dona Cida"
-   ]
+   ],
+   "quando_antes": "2026-12-27 17:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "18",
-   "quando": "2026-12-29 10:00",
+   "quando": "2027-01-12 10:00",
    "formato": "conversa",
    "titulo": "Quase Ninguém no Brasil Chega aos R$ 100 Mil Guardados (Quem Faz Isso, Chega)",
    "modelo": {
@@ -265,11 +281,13 @@
     "Dona Cida",
     "Jéssica",
     "Valéria"
-   ]
+   ],
+   "quando_antes": "2026-12-29 10:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "19",
-   "quando": "2026-12-30 18:00",
+   "quando": "2027-01-16 17:00",
    "formato": "longo-motion",
    "titulo": "Ela Ficou com a Casa no Divórcio. 10 Anos Depois Descobriu o Que o Tião Construiu",
    "modelo": {
@@ -283,11 +301,13 @@
     "Renato (ex da Valéria)",
     "Seu Aurélio",
     "Dona Cida"
-   ]
+   ],
+   "quando_antes": "2026-12-30 18:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "20",
-   "quando": "2027-01-01 10:00",
+   "quando": "2027-01-19 10:00",
    "formato": "conversa",
    "titulo": "Aviso Para Quem Tem Poupança: o Que Os Bancos Fazem Com Ela",
    "modelo": {
@@ -300,11 +320,13 @@
     "Dona Cida",
     "Marta",
     "Dona Nair"
-   ]
+   ],
+   "quando_antes": "2027-01-01 10:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "21",
-   "quando": "2027-01-02 17:00",
+   "quando": "2027-01-20 18:00",
    "formato": "longo-motion",
    "titulo": "O Tião Achou o Caderno do Avô. Ele Guardou Dinheiro Até no Confisco",
    "modelo": {
@@ -318,11 +340,13 @@
     "vô Sebastião (lembrança)",
     "tio Dito",
     "Jéssica (gancho)"
-   ]
+   ],
+   "quando_antes": "2027-01-02 17:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "22",
-   "quando": "2027-01-03 17:00",
+   "quando": "2027-01-24 17:00",
    "formato": "longo-imagens",
    "titulo": "Como as Lojas de Departamento Ganham Dinheiro (Não É a Roupa)",
    "modelo": {
@@ -336,11 +360,13 @@
     "Simone (moça do caixa)",
     "Seu Nonato (barbeiro)",
     "Seu Aurélio (gancho)"
-   ]
+   ],
+   "quando_antes": "2027-01-03 17:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "23",
-   "quando": "2027-01-05 10:00",
+   "quando": "2027-01-26 10:00",
    "formato": "conversa",
    "titulo": "Quanto R$ 1 Milhão Te Paga Por Mês? (A Conta de Verdade)",
    "modelo": {
@@ -353,11 +379,13 @@
     "Seu Aurélio",
     "Seu Osvaldo (irmão)",
     "Gilmar (gancho)"
-   ]
+   ],
+   "quando_antes": "2027-01-05 10:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "24",
-   "quando": "2027-01-06 18:00",
+   "quando": "2027-01-30 17:00",
    "formato": "longo-motion",
    "titulo": "O Tião Ganhou na Loteria e Apareceu na Portaria no Dia Seguinte",
    "modelo": {
@@ -375,11 +403,13 @@
     "o garagista",
     "Dona Nair (mãe)",
     "o homem da pasta (gancho)"
-   ]
+   ],
+   "quando_antes": "2027-01-06 18:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "25",
-   "quando": "2027-01-08 10:00",
+   "quando": "2027-02-02 10:00",
    "formato": "conversa",
    "titulo": "Depois Que Você Aprende Economia, Ninguém Te Faz de Bobo",
    "modelo": {
@@ -393,11 +423,13 @@
     "Doutor Wagner (o homem da pasta)",
     "Kauã (garagista)",
     "Renato (gancho)"
-   ]
+   ],
+   "quando_antes": "2027-01-08 10:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   },
   {
    "nn": "26",
-   "quando": "2027-01-09 17:00",
+   "quando": "2027-02-06 17:00",
    "formato": "longo-motion",
    "titulo": "A Classe Média Alta Está Quebrada e Ninguém Quer Admitir",
    "modelo": {
@@ -408,7 +440,9 @@
    "elenco": [
     "Tião",
     "Renato"
-   ]
+   ],
+   "quando_antes": "2027-01-09 17:00",
+   "nota_data": "17/12 (Ed: «Vamos empurrar tudo pra frente pra termos respiro, tudo com calma»): a Manus faz 10 imagens por dia; data = imagens prontas + 5 dias"
   }
  ],
  "modelos_usados": [

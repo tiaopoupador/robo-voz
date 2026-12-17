@@ -74,10 +74,10 @@ VINHETA = 3  # a vinheta entra depois da fala 3 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "O homem mais *RICO*|do prédio pediu|*R$ 30 MIL*|ao porteiro!"
 REELS_EMOJI = "1f62e"
-PUBLICA = "2026-12-22 10:00"
-PUBLICA_TXT = "terça, 22/12, às 10h (Brasília, 13h em Lisboa)"
+PUBLICA = "2027-01-05 10:00"
+PUBLICA_TXT = "terça, 05/01, às 10h (Brasília, 13h em Lisboa)"
 PRAZO = "domingo, 20/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-20T22:00:00-03:00"
+PRAZO_ISO = "2027-01-03T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (o personagem a direita, pensativo, com a mao no queixo; a seta vermelha
 # caindo atras; moedas empilhadas embaixo a esquerda; o texto grande a esquerda).
 CAPA = (_T, "Bold YouTube thumbnail, dark navy background with a faint stock-market chart. A BIG RED ARROW falling diagonally from the top "

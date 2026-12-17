@@ -68,10 +68,10 @@ VINHETA = 3  # a vinheta entra depois da fala 3 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "Cartão *RECUSADO*|na SUV, e o pedreiro|pagou *R$ 27 MIL*|no Pix!"
 REELS_EMOJI = "1f62e"
-PUBLICA = "2026-12-25 10:00"
-PUBLICA_TXT = "sexta, 25/12, às 10h (Brasília, 13h em Lisboa)"
+PUBLICA = "2027-01-08 10:00"
+PUBLICA_TXT = "sexta, 08/01, às 10h (Brasília, 13h em Lisboa)"
 PRAZO = "quarta, 23/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-23T22:00:00-03:00"
+PRAZO_ISO = "2027-01-06T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a ESQUERDA, gente em volta de uma SUV com laco vermelho, admirando; a DIREITA,
 # grande, o pedreiro empurrando um carrinho de tijolos para dentro de um portao velho, onde se ve a obra dele; o texto em cima a esquerda).
 CAPA = ("nenhuma", f"Flat 2D cartoon, a simple Brazilian street on a sunny late afternoon, electric poles and wires. LEFT: a group of "

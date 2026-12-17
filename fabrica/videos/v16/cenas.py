@@ -94,10 +94,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "O porteiro pôs a|*CARTA DE DEMISSÃO*|na mesa, e a rua|achou que ele *QUEBROU*!"
 REELS_EMOJI = "1f631"
-PUBLICA = "2026-12-26 17:00"
-PUBLICA_TXT = "sábado, 26/12, às 17h (Brasília, 20h em Lisboa)"
+PUBLICA = "2027-01-09 17:00"
+PUBLICA_TXT = "sábado, 09/01, às 17h (Brasília, 20h em Lisboa)"
 PRAZO = "quinta, 24/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-24T22:00:00-03:00"
+PRAZO_ISO = "2027-01-07T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (o heroi calmo numa varanda alta a DIREITA, de caneca na mao, olhando para
 # baixo; a ESQUERDA e embaixo, a rua cheia: onibus lotado, transito, gente correndo atrasada; o texto curto em cima, com seta para ele).
 CAPA = (_T, "Flat 2D cartoon. RIGHT third: Tiao (mustard polo) leaning calmly on the railing of a small simple balcony of a modest house, "

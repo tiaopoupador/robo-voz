@@ -88,10 +88,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "O bolão acertou|a *MEGA DA VIRADA*.|E ele foi|*TRABALHAR* às 6h31."
 REELS_EMOJI = "1f631"
-PUBLICA = "2027-01-06 18:00"
-PUBLICA_TXT = "quarta, 06/01, às 18h (Brasília, 21h em Lisboa)"
+PUBLICA = "2027-01-30 17:00"
+PUBLICA_TXT = "sábado, 30/01, às 17h (Brasília, 20h em Lisboa)"
 PRAZO = "segunda, 04/01 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2027-01-04T22:00:00-03:00"
+PRAZO_ISO = "2027-01-28T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a ESQUERDA, o protagonista de uniforme, calmo, mao no queixo, meio sorriso, um
 # bilhete brilhando no bolso; a DIREITA, um homem inclinado sobre o balcao, apontando um papel; fundo do lugar de trabalho).
 CAPA = (_T, f"Flat 2D cartoon, the bright marble lobby of an elegant building. LEFT: Tiao (the man from the reference, doorman uniform) "

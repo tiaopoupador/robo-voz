@@ -84,10 +84,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "*AVISO URGENTE*|para quem tem|poupança:|é *VERDADE*?"
 REELS_EMOJI = "1f6a8"
-PUBLICA = "2027-01-01 10:00"
-PUBLICA_TXT = "sexta, 01/01, às 10h (Brasília, 13h em Lisboa)"
+PUBLICA = "2027-01-19 10:00"
+PUBLICA_TXT = "terça, 19/01, às 10h (Brasília, 13h em Lisboa)"
 PRAZO = "quarta, 30/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-30T22:00:00-03:00"
+PRAZO_ISO = "2027-01-17T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a fachada de um banco azul no alto, o texto grande a ESQUERDA, o objeto grande
 # inclinado a DIREITA). Nenhuma marca de banco real: fachada e cartao sem letras.
 CAPA = ("nenhuma", "Flat 2D cartoon, bright day. In the background, the facade of a generic blue bank branch with an orange stripe and a "

@@ -68,10 +68,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "*1 MILHÃO* rende|*R$ 9.100* por mês.|Mas só uma parte|é sua *PARA SEMPRE*."
 REELS_EMOJI = "1f914"
-PUBLICA = "2027-01-05 10:00"
-PUBLICA_TXT = "terça, 05/01, às 10h (Brasília, 13h em Lisboa)"
+PUBLICA = "2027-01-26 10:00"
+PUBLICA_TXT = "terça, 26/01, às 10h (Brasília, 13h em Lisboa)"
 PRAZO = "domingo, 03/01 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2027-01-03T22:00:00-03:00"
+PRAZO_ISO = "2027-01-24T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo estudado (o texto grande a ESQUERDA, em tres linhas; a DIREITA, um homem pensativo
 # com a mao no queixo, a outra mao aberta; fundo escuro com luz azul).
 CAPA = (_T, "Flat 2D cartoon on a dark blue background with soft light. RIGHT half: Tiao (the man from the reference), close-up from the "

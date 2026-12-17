@@ -67,10 +67,10 @@ VINHETA = 3
 REELS_DE = 0
 REELS_TOPO = "Ganhou uma *SUV*|no sorteio da firma...|e o prêmio veio|com *BOLETO*!"
 REELS_EMOJI = "1f631"
-PUBLICA = "2026-12-19 17:00"
-PUBLICA_TXT = "sábado, 19/12, às 17h (Brasília, 20h em Lisboa)"
+PUBLICA = "2026-12-26 17:00"
+PUBLICA_TXT = "sábado, 26/12, às 17h (Brasília, 20h em Lisboa)"
 PRAZO = "quinta, 17/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-17T22:00:00-03:00"
+PRAZO_ISO = "2026-12-24T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (o colega no centro, rindo, girando a chave do SUV preto com laco; o heroi
 # afastado, encostado, calmo, com o carro velho ao fundo).
 CAPA = (_MS + " + " + _T, "Flat 2D cartoon, sunny Brazilian street. CENTER-RIGHT, big: Marcos (tall slim man, white shirt) laughing, spinning a "

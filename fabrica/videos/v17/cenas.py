@@ -100,10 +100,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "A carta dizia|*PRISÃO*|por não pagar|o *CARTÃO*!"
 REELS_EMOJI = "1f631"
-PUBLICA = "2026-12-27 17:00"
-PUBLICA_TXT = "domingo, 27/12, às 17h (Brasília, 20h em Lisboa)"
+PUBLICA = "2027-01-10 17:00"
+PUBLICA_TXT = "domingo, 10/01, às 17h (Brasília, 20h em Lisboa)"
 PRAZO = "sexta, 25/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-25T22:00:00-03:00"
+PRAZO_ISO = "2027-01-08T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a pessoa a ESQUERDA com as maos na cabeca, em panico; ao centro e a direita, um
 # cartao de credito grande e inclinado com um carimbo vermelho, o medidor de pontuacao caindo e contas voando; o texto em cima).
 CAPA = (_J, "Flat 2D cartoon on a dark navy blue background. LEFT third: Jessica (the young woman from the reference) with both hands on "

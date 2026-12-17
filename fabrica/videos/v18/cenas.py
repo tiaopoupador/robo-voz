@@ -86,10 +86,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "Costureira aposentada|com *SALÁRIO MÍNIMO*|tem guardados|*R$ 103 MIL*!"
 REELS_EMOJI = "1f62e"
-PUBLICA = "2026-12-29 10:00"
-PUBLICA_TXT = "terça, 29/12, às 10h (Brasília, 13h em Lisboa)"
+PUBLICA = "2027-01-12 10:00"
+PUBLICA_TXT = "terça, 12/01, às 10h (Brasília, 13h em Lisboa)"
 PRAZO = "domingo, 27/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-27T22:00:00-03:00"
+PRAZO_ISO = "2027-01-10T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a pessoa idosa a ESQUERDA, de perto, com o dedo nos labios pedindo segredo,
 # fundo escuro com brilho quente atras; o texto grande a DIREITA, com «100 MIL» em verde).
 CAPA = (_C, "Flat 2D cartoon on a dark background with a warm orange glow behind. LEFT half, close-up: Dona Cida (the old lady from the "

@@ -78,10 +78,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "*3% ao mês*|garantido.|Mas a 1.ª linha dizia:|*PODE PERDER TUDO*."
 REELS_EMOJI = "1f928"
-PUBLICA = "2027-01-08 10:00"
-PUBLICA_TXT = "sexta, 08/01, às 10h (Brasília, 13h em Lisboa)"
+PUBLICA = "2027-02-02 10:00"
+PUBLICA_TXT = "terça, 02/02, às 10h (Brasília, 13h em Lisboa)"
 PRAZO = "quarta, 06/01 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2027-01-06T22:00:00-03:00"
+PRAZO_ISO = "2027-01-31T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a ESQUERDA, o homem simples sentado, assustado, diante da mesa; ao centro, o
 # vendedor de terno sorrindo, caneta e contrato; por BAIXO da mesa, a mao dele passa dinheiro para uma fila de gente sorrindo a direita;
 # o texto grande no alto a esquerda).

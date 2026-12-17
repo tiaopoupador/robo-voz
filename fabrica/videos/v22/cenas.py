@@ -99,10 +99,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "*40% DE DESCONTO*|se fizer o|*CARTÃO DA LOJA*.|Olha a conta!"
 REELS_EMOJI = "1f633"
-PUBLICA = "2027-01-03 17:00"
-PUBLICA_TXT = "domingo, 03/01, às 17h (Brasília, 20h em Lisboa)"
+PUBLICA = "2027-01-24 17:00"
+PUBLICA_TXT = "domingo, 24/01, às 17h (Brasília, 20h em Lisboa)"
 PRAZO = "sexta, 01/01 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2027-01-01T22:00:00-03:00"
+PRAZO_ISO = "2027-01-22T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a DIREITA, atras do balcao, a pessoa da casa trabalhando; a ESQUERDA, debrucadas
 # no balcao, clientes animadas e confiantes; setas vermelhas apontando para os pontos do lucro; o titulo grande em cima).
 CAPA = (_JT, "Flat 2D cartoon, bright department store checkout with colorful clothes racks behind. LEFT: Jessica (the young woman from "

@@ -109,10 +109,10 @@ VINHETA = 2  # a vinheta entra depois da fala 2 («Vamos começar?»)
 REELS_DE = 0
 REELS_TOPO = "Ganha *R$ 8.700*...|e foi a 1ª da lousa|do *FIADO*|3 dias depois do 13º!"
 REELS_EMOJI = "1f631"
-PUBLICA = "2026-12-20 17:00"
-PUBLICA_TXT = "domingo, 20/12, às 17h (Brasília, 20h em Lisboa)"
+PUBLICA = "2027-01-03 17:00"
+PUBLICA_TXT = "domingo, 03/01, às 17h (Brasília, 20h em Lisboa)"
 PRAZO = "sexta, 18/12 (o robô faz as imagens sozinho)"
-PRAZO_ISO = "2026-12-18T22:00:00-03:00"
+PRAZO_ISO = "2027-01-01T22:00:00-03:00"
 # Modelagem: a capa A tem a MESMA composicao do modelo (a sala partida ao meio: a esquerda cheia de coisas e a pessoa com a mao na
 # cabeca; a direita limpa e a pessoa tranquila; o personagem do canal no meio, apontando os dois lados).
 CAPA = (_V + " + patricia-ficha.jpg", "Flat 2D cartoon, a living room SPLIT in the middle at Christmas. LEFT half, warm and messy: a giant TV, "
