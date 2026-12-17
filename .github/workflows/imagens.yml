@@ -39,5 +39,5 @@ jobs:
           mkdir -p fabrica/saida
           # 10 imagens grátis por dia (o dia da Manus vira às 21h de Brasília); o robô conta as de hoje antes de pedir,
           # por isso pode rodar de 2 em 2 horas o dia todo sem gastar crédito à toa
-          python fabrica/manus_imagens.py || echo "manus falhou (segue para a Cloudflare)"
+          python fabrica/manus_imagens.py || echo "manus falhou (tenta de novo na próxima rodada)"
       # 17/12/2026 (Ed: «nao complete com cloudflare»): o passo da Cloudflare saiu; as imagens são só da Manus.
