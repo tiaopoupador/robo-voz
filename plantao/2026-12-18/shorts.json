@@ -1,0 +1,157 @@
+{
+ "data": "2026-12-18",
+ "texto": "plantao-2026-12-18.txt",
+ "tela": [
+  "Hoje é o último dia para a empresa pagar a segunda parcela do 13º! O seu já caiu na conta?",
+  "São 99,7 milhões de trabalhadores com direito. O prazo da lei é 20 de dezembro, mas neste ano cai no domingo.",
+  "Por isso o pagamento tem que ser antecipado para hoje, sexta-feira, o último dia útil antes do prazo.",
+  "Segundo o Dieese, cada trabalhador deve receber em média R$ 3.720, somadas as duas parcelas.",
+  "Mas olha o detalhe: a primeira parcela veio cheia, sem desconto. A segunda é que leva o desconto da previdência e do Imposto de Renda.",
+  "O seu já caiu? Comenta SIM ou NÃO!",
+  "E se quiser saber por que a segunda parcela vem menor, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-18/fontes.md",
+ "shorts": [
+  {
+   "id": "01-decimo-terceiro-hoje",
+   "titulo": "13º salário: último dia para o patrão pagar a segunda parcela! 💰 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Hoje é o *último dia* do 13º",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "O seu já *caiu na conta*?",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 99.7,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de trabalhadores com direito ao 13º",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Por que é hoje?",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Prazo da lei",
+       "valor": "dia 20",
+       "linha": 1,
+       "palavra": 14
+      },
+      {
+       "emoji": "🛌",
+       "t": "Dia 20 cai no",
+       "valor": "domingo",
+       "ok": false,
+       "linha": 1,
+       "palavra": 20
+      },
+      {
+       "emoji": "✅",
+       "t": "Pagar até",
+       "valor": "sexta, 18",
+       "ok": true,
+       "linha": 2,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 3720,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "em média por trabalhador, nas duas parcelas",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Descontos no 13º",
+     "de": "sem desconto",
+     "para": "com desconto",
+     "rotuloDe": "1ª parcela",
+     "rotuloPara": "2ª parcela",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 14,
+     "tipo": "lista",
+     "titulo": "DESCONTOS DA 2ª PARCELA",
+     "itens": [
+      {
+       "t": "Contribuição previdenciária",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      },
+      {
+       "t": "Imposto de Renda",
+       "ok": false,
+       "linha": 4,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "O seu 13º já caiu?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Por que a 2ª parcela vem menor? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

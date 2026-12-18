@@ -1,0 +1,652 @@
+{
+ "shorts": [
+  {
+   "id": "01-decimo-terceiro-hoje",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o"
+    ],
+    "trechos": [
+     "Empresas e órgãos públicos têm até esta sexta-feira (18) para pagar a segunda parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício.",
+     "Pela legislação, a segunda parcela do décimo terceiro deve ser depositada até 20 de dezembro, com todos os descontos de contribuição previdenciária e de Imposto de Renda.",
+     "Em média, cada trabalhador deverá receber R$ 3.720, somadas as duas parcelas.",
+     "o salário extra injetará R$ 399,1 bilhões na economia neste ano"
+    ]
+   },
+   "titulo_yt": "13º salário: último dia para o patrão pagar a segunda parcela! 💰 #shorts",
+   "titulo_curto": "13º salário: hoje é o último dia da segunda parcela",
+   "descricao_yt": "Hoje é o último dia para empresas pagarem a segunda parcela do 13º. Já caiu na sua conta? E por que vem com desconto? Sem opinião de partido: só a conta.\n\nO seu 13º já caiu? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Dieese, 18/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #13salario #decimoterceiro #seubolso #shorts",
+   "legenda": "Hoje é o último dia para empresas pagarem a segunda parcela do 13º. O seu já caiu?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (18/12/2026).\n\n#plantaodotiao #13salario #decimoterceiro #seubolso #dinheiro",
+   "legenda_curta": "Hoje é o último dia para empresas pagarem a segunda parcela do 13º. O seu já caiu? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "13º salário",
+    "décimo terceiro",
+    "segunda parcela",
+    "tião poupador",
+    "seu bolso"
+   ],
+   "falas": [
+    {
+     "fala": "Hoje é o último dia para a empresa pagar a segunda parcela do décimo terceiro! O seu já caiu na conta?",
+     "tela": "Hoje é o último dia para a empresa pagar a segunda parcela do 13º! O seu já caiu na conta?"
+    },
+    {
+     "fala": "São noventa e nove milhões e setecentos mil trabalhadores com direito. E o prazo da lei é vinte de dezembro, mas neste ano cai no domingo.",
+     "tela": "São 99,7 milhões de trabalhadores com direito. E o prazo da lei é 20 de dezembro, mas neste ano cai no domingo."
+    },
+    {
+     "fala": "Por isso o pagamento tem que ser antecipado para hoje, sexta-feira, o último dia útil antes do prazo.",
+     "tela": "Por isso o pagamento tem que ser antecipado para hoje, sexta-feira, o último dia útil antes do prazo."
+    },
+    {
+     "fala": "Segundo o Dieese, cada trabalhador deve receber em média três mil setecentos e vinte reais, somadas as duas parcelas.",
+     "tela": "Segundo o Dieese, cada trabalhador deve receber em média R$ 3.720, somadas as duas parcelas."
+    },
+    {
+     "fala": "Mas olha o detalhe: a primeira parcela veio cheia, sem desconto. A segunda é que leva o desconto da contribuição previdenciária e do Imposto de Renda.",
+     "tela": "Mas olha o detalhe: a primeira parcela veio cheia, sem desconto. A segunda é que leva o desconto da contribuição previdenciária e do Imposto de Renda."
+    },
+    {
+     "fala": "No total, o salário extra injeta trezentos e noventa e nove bilhões de reais na economia. Dinheiro que vai direto para a mão do povo.",
+     "tela": "No total, o salário extra injeta R$ 399,1 bilhões na economia. Dinheiro que vai direto para a mão do povo."
+    },
+    {
+     "fala": "O seu já caiu? Comenta SIM ou NÃO!",
+     "tela": "O seu já caiu? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber por que a segunda parcela vem menor, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber por que a segunda parcela vem menor, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Hoje é o *último dia* do 13º",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "O seu já *caiu na conta*?",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 99.7,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de trabalhadores com direito ao 13º",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Por que é hoje?",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Prazo da lei",
+       "valor": "dia 20",
+       "linha": 1,
+       "palavra": 14
+      },
+      {
+       "emoji": "🛌",
+       "t": "Dia 20 cai no",
+       "valor": "domingo",
+       "ok": false,
+       "linha": 1,
+       "palavra": 20
+      },
+      {
+       "emoji": "✅",
+       "t": "Pagar até",
+       "valor": "sexta, 18",
+       "ok": true,
+       "linha": 2,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 3720,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "em média por trabalhador, nas duas parcelas",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Descontos no 13º",
+     "de": "sem desconto",
+     "para": "com desconto",
+     "rotuloDe": "1ª parcela",
+     "rotuloPara": "2ª parcela",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 14,
+     "tipo": "lista",
+     "titulo": "DESCONTOS DA 2ª PARCELA",
+     "itens": [
+      {
+       "t": "Contribuição previdenciária",
+       "ok": false,
+       "linha": 4,
+       "palavra": 15
+      },
+      {
+       "t": "Imposto de Renda",
+       "ok": false,
+       "linha": 4,
+       "palavra": 20
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Dinheiro do 13º na economia",
+     "barras": [
+      {
+       "rotulo": "por pessoa",
+       "valor": 3.7,
+       "txt": "R$ 3.720"
+      },
+      {
+       "rotulo": "total",
+       "valor": 399,
+       "txt": "R$ 399 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Direto para o povo!",
+     "cor": "verde"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "O seu 13º já caiu?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Por que a 2ª parcela vem menor? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-minha-casa-minha-vida",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida"
+    ],
+    "trechos": [
+     "Redução será de 10% para 9% ao ano, na modalide Classe Média.",
+     "aprovou nesta quinta-feira (17) o aumento dos limites de financiamento imobiliário do Minha Casa, Minha Vida para as Faixas 1 e 2",
+     "Faixas 1 e 2, que atendem a famílias com renda de até R$ 5 mil, os limites dos valores dos imóveis que podem ser financiados pelo programa tiveram reajuste médio de 7%, atingindo o teto máximo de R$ 290 mil.",
+     "nas grandes metrópoles: de R$ 275 mil para R$ 290 mil"
+    ]
+   },
+   "titulo_yt": "Minha Casa, Minha Vida: juros caem e o limite do imóvel sobe! 🏠 #shorts",
+   "titulo_curto": "Minha Casa, Minha Vida: juros caem e limite sobe",
+   "descricao_yt": "O Conselho do FGTS aprovou mudanças no Minha Casa, Minha Vida: limite maior para as Faixas 1 e 2 e juros menores na Classe Média. Sem opinião de partido: só a conta.\n\nVocê pensa em financiar casa? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 17/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #minhacasaminhavida #fgts #financiamento #shorts",
+   "legenda": "O Conselho do FGTS aprovou limite maior e juros menores no Minha Casa, Minha Vida. Você pensa em financiar casa?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (17/12/2026).\n\n#plantaodotiao #minhacasaminhavida #fgts #financiamento #seubolso",
+   "legenda_curta": "Conselho do FGTS aumenta o limite e reduz juros no Minha Casa, Minha Vida. Você pensa em financiar casa? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "minha casa minha vida",
+    "fgts",
+    "financiamento imobiliário",
+    "juros",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Conselho do FGTS aprovou mudança no Minha Casa, Minha Vida: o limite do imóvel sobe e os juros caem. Quem pensa em financiar casa, atenção!",
+     "tela": "O Conselho do FGTS aprovou mudança no Minha Casa, Minha Vida: o limite do imóvel sobe e os juros caem. Quem pensa em financiar casa, atenção!"
+    },
+    {
+     "fala": "Nas Faixas um e dois, para famílias com renda de até cinco mil reais, o limite do valor do imóvel teve reajuste médio de sete por cento.",
+     "tela": "Nas Faixas 1 e 2, para famílias com renda de até R$ 5 mil, o limite do valor do imóvel teve reajuste médio de 7%."
+    },
+    {
+     "fala": "O teto máximo chegou a duzentos e noventa mil reais. Nas grandes metrópoles, subiu de duzentos e setenta e cinco mil para duzentos e noventa mil.",
+     "tela": "O teto máximo chegou a R$ 290 mil. Nas grandes metrópoles, subiu de R$ 275 mil para R$ 290 mil."
+    },
+    {
+     "fala": "E tem mais: o conselho também baixou os juros da Faixa três e da modalidade Classe Média.",
+     "tela": "E tem mais: o conselho também baixou os juros da Faixa 3 e da modalidade Classe Média."
+    },
+    {
+     "fala": "Na Classe Média, os juros caíram de dez para nove por cento ao ano. Parece pouco, mas em financiamento de longo prazo pesa.",
+     "tela": "Na Classe Média, os juros caíram de 10% para 9% ao ano. Parece pouco, mas em financiamento de longo prazo pesa."
+    },
+    {
+     "fala": "Lembra que quem decide isso é o Conselho Curador do FGTS, que tem trabalhadores, empresas e governo na mesma mesa.",
+     "tela": "Lembra que quem decide isso é o Conselho Curador do FGTS, que tem trabalhadores, empresas e governo na mesma mesa."
+    },
+    {
+     "fala": "Você pensa em financiar casa? Comenta SIM ou NÃO! E se quiser saber como ficou o limite nas outras cidades, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Você pensa em financiar casa? Comenta SIM ou NÃO! E se quiser saber como ficou o limite nas outras cidades, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Minha Casa, Minha Vida: *juros caem*",
+     "emoji": "🏠"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "cards",
+     "titulo": "O que mudou?",
+     "cards": [
+      {
+       "emoji": "🏡",
+       "t": "Limite do imóvel",
+       "valor": "sobe",
+       "ok": true,
+       "linha": 0,
+       "palavra": 14
+      },
+      {
+       "emoji": "📉",
+       "t": "Juros",
+       "valor": "caem",
+       "ok": true,
+       "linha": 0,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 5,
+     "antes": "até R$ ",
+     "depois": " mil",
+     "rotulo": "de renda da família nas Faixas 1 e 2",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 18,
+     "tipo": "numero",
+     "ate": 7,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "reajuste médio do limite do imóvel",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Limite do imóvel nas grandes metrópoles",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 275,
+       "txt": "R$ 275 mil"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 290,
+       "txt": "R$ 290 mil"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Teto máximo de R$ 290 mil!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "lista",
+     "titulo": "JUROS MENORES PARA",
+     "itens": [
+      {
+       "t": "Faixa 3",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "t": "Classe Média",
+       "ok": true,
+       "linha": 3,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 2,
+     "tipo": "compara",
+     "titulo": "Juros da Classe Média",
+     "de": "10%",
+     "para": "9%",
+     "rotuloDe": "antes, ao ano",
+     "rotuloPara": "agora, ao ano",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 8,
+     "tipo": "cards",
+     "titulo": "Quem decide no Conselho do FGTS",
+     "cards": [
+      {
+       "emoji": "👷",
+       "t": "Trabalhadores",
+       "valor": "na mesa",
+       "linha": 5,
+       "palavra": 9
+      },
+      {
+       "emoji": "🏭",
+       "t": "Empresas",
+       "valor": "na mesa",
+       "linha": 5,
+       "palavra": 11
+      },
+      {
+       "emoji": "🏛️",
+       "t": "Governo",
+       "valor": "na mesa",
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você pensa em financiar casa?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 12,
+     "tipo": "pergunta",
+     "texto": "E o limite nas outras cidades? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 29,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-salario-minimo-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario"
+    ],
+    "trechos": [
+     "O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743.",
+     "O texto estabelece o salário mínimo no valor R$ 1.741, mas o valor definitivo será fixado por decreto presidencial.",
+     "A proposta será encaminhada à sanção presidencial.",
+     "O orçamento do próximo ano destina R$ 57,4 bilhões para emendas parlamentares."
+    ]
+   },
+   "titulo_yt": "Salário mínimo de 2027: o Congresso aprovou R$ 1.743! 💵 #shorts",
+   "titulo_curto": "Salário mínimo de 2027: o Congresso aprovou R$ 1.743",
+   "descricao_yt": "O Congresso aprovou o Orçamento de 2027 com salário mínimo de R$ 1.743. Mas o valor final sai por decreto. Sem opinião de partido: só a conta.\n\nO seu salário depende do mínimo? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 17/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #salariominimo #salariominimo2027 #orcamento #shorts",
+   "legenda": "O Congresso aprovou o Orçamento de 2027 com salário mínimo de R$ 1.743, mas o valor final sai por decreto. O seu salário depende do mínimo?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (17/12/2026).\n\n#plantaodotiao #salariominimo #salariominimo2027 #orcamento #seubolso",
+   "legenda_curta": "O Congresso aprovou o Orçamento de 2027 com salário mínimo de R$ 1.743. O seu salário depende do mínimo? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário mínimo",
+    "salário mínimo 2027",
+    "orçamento 2027",
+    "tião poupador",
+    "seu bolso"
+   ],
+   "falas": [
+    {
+     "fala": "O Congresso aprovou ontem à noite o Orçamento de dois mil e vinte e sete, com salário mínimo de mil setecentos e quarenta e três reais. Mas calma que tem um detalhe!",
+     "tela": "O Congresso aprovou ontem à noite o Orçamento de 2027, com salário mínimo de R$ 1.743. Mas calma que tem um detalhe!"
+    },
+    {
+     "fala": "Mais cedo, o texto que passou na comissão previa mil setecentos e quarenta e um reais. No plenário, o valor ficou em mil setecentos e quarenta e três.",
+     "tela": "Mais cedo, o texto que passou na comissão previa R$ 1.741. No plenário, o valor ficou em R$ 1.743."
+    },
+    {
+     "fala": "E o detalhe é este: o valor definitivo do salário mínimo vai ser fixado por decreto presidencial. O número do Orçamento é a previsão.",
+     "tela": "E o detalhe é este: o valor definitivo do salário mínimo vai ser fixado por decreto presidencial. O número do Orçamento é a previsão."
+    },
+    {
+     "fala": "O Orçamento todo prevê despesas de sete trilhões e meio de reais. A proposta agora segue para a sanção do presidente.",
+     "tela": "O Orçamento todo prevê despesas de R$ 7,5 trilhões. A proposta agora segue para a sanção do presidente."
+    },
+    {
+     "fala": "Desse total, cinquenta e sete bilhões e quatrocentos milhões de reais vão para as emendas parlamentares. A Saúde fica com duzentos e oitenta e três bilhões.",
+     "tela": "Desse total, R$ 57,4 bilhões vão para as emendas parlamentares. A Saúde fica com R$ 283 bilhões."
+    },
+    {
+     "fala": "Quem recebe salário mínimo, ou tem aposentadoria ou benefício ligado a ele, vai querer ver o decreto final.",
+     "tela": "Quem recebe salário mínimo, ou tem aposentadoria ou benefício ligado a ele, vai querer ver o decreto final."
+    },
+    {
+     "fala": "O seu salário depende do mínimo? Comenta SIM ou NÃO!",
+     "tela": "O seu salário depende do mínimo? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quanto vai para a Educação, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quanto vai para a Educação, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Salário mínimo de 2027: *R$ 1.743*",
+     "emoji": "💵"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "salário mínimo no Orçamento de 2027",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo previsto no Orçamento",
+     "barras": [
+      {
+       "rotulo": "comissão",
+       "valor": 1741,
+       "txt": "R$ 1.741"
+      },
+      {
+       "rotulo": "plenário",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Valor final sai por decreto!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "ANTES DE VALER",
+     "itens": [
+      {
+       "t": "Orçamento aprovado",
+       "ok": true,
+       "linha": 0,
+       "palavra": 3
+      },
+      {
+       "t": "Sanção do presidente",
+       "ok": false,
+       "linha": 3,
+       "palavra": 14
+      },
+      {
+       "t": "Decreto com valor final",
+       "ok": false,
+       "linha": 2,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 7.5,
+     "antes": "R$ ",
+     "depois": " tri",
+     "rotulo": "de despesas previstas em 2027",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Para onde vai o dinheiro",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Emendas",
+       "valor": "R$ 57,4 bi",
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "emoji": "🏥",
+       "t": "Saúde",
+       "valor": "R$ 283 bi",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem olha o decreto",
+     "cards": [
+      {
+       "emoji": "👷",
+       "t": "Salário mínimo",
+       "valor": "R$ 1.743",
+       "linha": 5,
+       "palavra": 3
+      },
+      {
+       "emoji": "👵",
+       "t": "Aposentadoria",
+       "valor": "ligada ao mínimo",
+       "linha": 5,
+       "palavra": 6
+      },
+      {
+       "emoji": "🤝",
+       "t": "Benefício",
+       "valor": "ligado ao mínimo",
+       "linha": 5,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Seu salário depende do mínimo?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Quanto vai para a Educação? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
