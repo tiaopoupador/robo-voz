@@ -1,0 +1,179 @@
+{
+ "data": "2026-12-19",
+ "texto": "plantao-2026-12-19.txt",
+ "tela": [
+  "O Banco Central vai colocar limite no dinheiro que você mexe à noite e no fim de semana! E o teto para pessoa física é R$ 7 mil.",
+  "A regra começa em março e vale para o período da noite, os fins de semana e os feriados.",
+  "O limite é acumulado: R$ 7 mil para pessoa física, e R$ 30 mil para empresa que não é instituição financeira.",
+  "E o que passar do limite? Só pode ser movimentado a partir das 6h da manhã do primeiro dia útil seguinte.",
+  "O motivo, segundo o Banco Central, é dificultar a transferência rápida de dinheiro de golpe e facilitar a recuperação dos valores.",
+  "Pense numa conta grande que você paga no domingo à noite. Vai caber no limite?",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o limite funciona, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-19/fontes.md",
+ "shorts": [
+  {
+   "id": "01-bc-limite-noite",
+   "titulo": "PIX à noite e no fim de semana vai ter limite de R$ 7 mil? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "BC limita o *dinheiro à noite*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 17,
+     "tipo": "numero",
+     "ate": 7,
+     "antes": "R$ ",
+     "depois": " mil",
+     "rotulo": "teto para pessoa física à noite e no fim de semana",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Começa em *março*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 1,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "QUANDO VALE O LIMITE",
+     "itens": [
+      {
+       "t": "À noite",
+       "ok": false,
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "t": "Fins de semana",
+       "ok": false,
+       "linha": 1,
+       "palavra": 12
+      },
+      {
+       "t": "Feriados",
+       "ok": false,
+       "linha": 1,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Limite acumulado à noite e no fim de semana",
+     "barras": [
+      {
+       "rotulo": "Pessoa física",
+       "valor": 7,
+       "txt": "R$ 7 mil"
+      },
+      {
+       "rotulo": "Empresa",
+       "valor": 30,
+       "txt": "R$ 30 mil"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Você tem o menor teto!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "O que passar do limite",
+     "de": "Hoje",
+     "para": "6h do dia útil",
+     "rotuloDe": "sem trava de horário",
+     "rotuloPara": "só no dia útil seguinte",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Por que o BC fez isso?",
+     "cards": [
+      {
+       "emoji": "🕵️",
+       "t": "Golpistas",
+       "valor": "mais difícil",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "💸",
+       "t": "Dinheiro do golpe",
+       "valor": "recuperar",
+       "ok": true,
+       "linha": 4,
+       "palavra": 15
+      },
+      {
+       "emoji": "👤",
+       "t": "Você",
+       "valor": "tem teto",
+       "linha": 4,
+       "palavra": 0
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta grande no *domingo à noite*?",
+     "emoji": "🌙"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como o limite funciona? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 26,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

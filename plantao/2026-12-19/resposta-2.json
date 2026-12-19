@@ -1,0 +1,195 @@
+{
+ "shorts": [
+  {
+   "id": "02-salario-minimo-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027"
+    ],
+    "trechos": [
+     "O salário mínimo de 2027 deve ficar em R$ 1.743",
+     "Atualmente, o salário mínimo está em R$ 1.621. Se confirmado, o reajuste será de 7,5% ou R$ 122.",
+     "o Ministério do Planejamento e Orçamento ressaltou que o valor ainda não é oficial",
+     "a confirmação do novo valor depende da edição do ato oficial que deve ocorrer na próxima semana"
+    ]
+   },
+   "titulo_yt": "Salário mínimo 2027: R$ 1.743 é oficial? Quanto sobe pra você 💰 #shorts",
+   "titulo_curto": "Salário mínimo de 2027: R$ 1.743, é oficial?",
+   "descricao_yt": "O salário mínimo de 2027 deve ficar em R$ 1.743, mas o valor ainda não é oficial. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 18/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #salariominimo #2027 #seubolso #shorts",
+   "legenda": "O salário mínimo de 2027 deve ficar em R$ 1.743, mas ainda não é oficial. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (18/12/2026).\n\n#plantaodotiao #salariominimo #2027 #seubolso #economia",
+   "legenda_curta": "O salário mínimo de 2027 deve ficar em R$ 1.743, mas ainda não é oficial. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário mínimo",
+    "salário mínimo 2027",
+    "reajuste",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O salário mínimo de dois mil e vinte e sete deve ficar em mil setecentos e quarenta e três reais. Mas calma: ainda não é oficial!",
+     "tela": "O salário mínimo de 2027 deve ficar em R$ 1.743. Mas calma: ainda não é oficial!"
+    },
+    {
+     "fala": "Hoje ele está em mil seiscentos e vinte e um reais. Se o valor for confirmado, o aumento é de cento e vinte e dois reais.",
+     "tela": "Hoje ele está em R$ 1.621. Se o valor for confirmado, o aumento é de R$ 122."
+    },
+    {
+     "fala": "Isso dá um reajuste de sete vírgula cinco por cento. A conta usa a inflação de doze meses até novembro: quatro vírgula oitenta e nove por cento.",
+     "tela": "Isso dá um reajuste de 7,5%. A conta usa a inflação de 12 meses até novembro: 4,89%."
+    },
+    {
+     "fala": "O Ministério do Planejamento avisou que o valor ainda não é oficial. Só vale depois do decreto, que deve sair na próxima semana.",
+     "tela": "O Ministério do Planejamento avisou que o valor ainda não é oficial. Só vale depois do decreto, que deve sair na próxima semana."
+    },
+    {
+     "fala": "O novo valor deve começar a valer em primeiro de janeiro. Você já fez a conta do que vai sobrar no fim do mês?",
+     "tela": "O novo valor deve começar a valer em 1º de janeiro. Você já fez a conta do que vai sobrar no fim do mês?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o governo chega nesse valor, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o governo chega nesse valor, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Salário mínimo de *2027*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 10,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "valor previsto, ainda não oficial",
+     "cor": "verde"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo: hoje e 2027",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      },
+      {
+       "rotulo": "2027",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Mais R$ 122!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 7.5,
+     "antes": "+",
+     "depois": "%",
+     "rotulo": "reajuste previsto",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 10,
+     "tipo": "cards",
+     "titulo": "Como se chega no valor",
+     "cards": [
+      {
+       "emoji": "🛒",
+       "t": "Inflação em 12 meses",
+       "valor": "4,89%",
+       "linha": 2,
+       "palavra": 18
+      },
+      {
+       "emoji": "📈",
+       "t": "Crescimento da economia",
+       "valor": "de 2 anos antes"
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE FALTA PARA VALER",
+     "itens": [
+      {
+       "t": "Valor ainda não é oficial",
+       "ok": false,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Decreto do presidente",
+       "ok": false,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "t": "Sai na próxima semana",
+       "ok": true,
+       "linha": 3,
+       "palavra": 20
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Quando o novo valor vale",
+     "de": "R$ 1.621",
+     "para": "R$ 1.743",
+     "rotuloDe": "até dezembro",
+     "rotuloPara": "a partir de janeiro",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como o governo chega no valor? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}

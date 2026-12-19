@@ -1,0 +1,594 @@
+{
+ "shorts": [
+  {
+   "id": "01-bc-limite-noite",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
+    ],
+    "trechos": [
+     "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil.",
+     "limite acumulado de R$ 7 mil para pessoas físicas, incluindo empresários individuais, e de R$ 30 mil para pessoas jurídicas",
+     "Os valores que ultrapassarem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte."
+    ]
+   },
+   "titulo_yt": "PIX à noite e no fim de semana vai ter limite de R$ 7 mil? 🚨 #shorts",
+   "titulo_curto": "BC limita dinheiro à noite e no fim de semana",
+   "descricao_yt": "O Banco Central vai limitar a movimentação de dinheiro à noite, nos fins de semana e nos feriados. Pessoa física: teto de R$ 7 mil. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central, 18/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #bancocentral #golpes #seubolso #shorts",
+   "legenda": "O Banco Central vai limitar a movimentação de dinheiro à noite, nos fins de semana e nos feriados: R$ 7 mil para pessoa física. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (18/12/2026).\n\n#plantaodotiao #bancocentral #golpes #seubolso #economia",
+   "legenda_curta": "O Banco Central vai limitar o dinheiro movimentado à noite e nos fins de semana: R$ 7 mil para pessoa física. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "banco central",
+    "limite noturno",
+    "golpes",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Banco Central vai colocar limite no dinheiro que você mexe à noite e no fim de semana! E o teto para pessoa física é sete mil reais.",
+     "tela": "O Banco Central vai colocar limite no dinheiro que você mexe à noite e no fim de semana! E o teto para pessoa física é R$ 7 mil."
+    },
+    {
+     "fala": "A regra começa em março e vale para o período da noite, os fins de semana e os feriados.",
+     "tela": "A regra começa em março e vale para o período da noite, os fins de semana e os feriados."
+    },
+    {
+     "fala": "O limite é acumulado: sete mil reais para pessoa física, e trinta mil reais para empresa que não é instituição financeira.",
+     "tela": "O limite é acumulado: R$ 7 mil para pessoa física, e R$ 30 mil para empresa que não é instituição financeira."
+    },
+    {
+     "fala": "E o que passar do limite? Só pode ser movimentado a partir das seis da manhã do primeiro dia útil seguinte.",
+     "tela": "E o que passar do limite? Só pode ser movimentado a partir das 6h da manhã do primeiro dia útil seguinte."
+    },
+    {
+     "fala": "O motivo, segundo o Banco Central, é dificultar a transferência rápida de dinheiro de golpe e facilitar a recuperação dos valores.",
+     "tela": "O motivo, segundo o Banco Central, é dificultar a transferência rápida de dinheiro de golpe e facilitar a recuperação dos valores."
+    },
+    {
+     "fala": "Pense numa conta grande que você paga no domingo à noite. Vai caber no limite?",
+     "tela": "Pense numa conta grande que você paga no domingo à noite. Vai caber no limite?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o limite funciona, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o limite funciona, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "BC limita o *dinheiro à noite*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 17,
+     "tipo": "numero",
+     "ate": 7,
+     "antes": "R$ ",
+     "depois": " mil",
+     "rotulo": "teto para pessoa física à noite e no fim de semana",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Começa em *março*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 1,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "QUANDO VALE O LIMITE",
+     "itens": [
+      {
+       "t": "À noite",
+       "ok": false,
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "t": "Fins de semana",
+       "ok": false,
+       "linha": 1,
+       "palavra": 12
+      },
+      {
+       "t": "Feriados",
+       "ok": false,
+       "linha": 1,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "grafico",
+     "titulo": "Limite acumulado à noite e no fim de semana",
+     "barras": [
+      {
+       "rotulo": "Pessoa física",
+       "valor": 7,
+       "txt": "R$ 7 mil"
+      },
+      {
+       "rotulo": "Empresa",
+       "valor": 30,
+       "txt": "R$ 30 mil"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Você tem o menor teto!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "O que passar do limite",
+     "de": "Hoje",
+     "para": "6h do dia útil",
+     "rotuloDe": "sem trava de horário",
+     "rotuloPara": "só no dia útil seguinte",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Por que o BC fez isso?",
+     "cards": [
+      {
+       "emoji": "🕵️",
+       "t": "Golpistas",
+       "valor": "mais difícil",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "💸",
+       "t": "Dinheiro do golpe",
+       "valor": "recuperar",
+       "ok": true,
+       "linha": 4,
+       "palavra": 15
+      },
+      {
+       "emoji": "👤",
+       "t": "Você",
+       "valor": "tem teto",
+       "linha": 4,
+       "palavra": 0
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta grande no *domingo à noite*?",
+     "emoji": "🌙"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como o limite funciona? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 26,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-salario-minimo-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027"
+    ],
+    "trechos": [
+     "O salário mínimo de 2027 deve ficar em R$ 1.743",
+     "Atualmente, o salário mínimo está em R$ 1.621. Se confirmado, o reajuste será de 7,5% ou R$ 122.",
+     "o Ministério do Planejamento e Orçamento ressaltou que o valor ainda não é oficial",
+     "a confirmação do novo valor depende da edição do ato oficial que deve ocorrer na próxima semana"
+    ]
+   },
+   "titulo_yt": "Salário mínimo 2027: R$ 1.743 é oficial? Quanto sobe pra você 💰 #shorts",
+   "titulo_curto": "Salário mínimo de 2027: R$ 1.743, é oficial?",
+   "descricao_yt": "O salário mínimo de 2027 deve ficar em R$ 1.743, mas o valor ainda não é oficial. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 18/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #salariominimo #2027 #seubolso #shorts",
+   "legenda": "O salário mínimo de 2027 deve ficar em R$ 1.743, mas ainda não é oficial. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (18/12/2026).\n\n#plantaodotiao #salariominimo #2027 #seubolso #economia",
+   "legenda_curta": "O salário mínimo de 2027 deve ficar em R$ 1.743, mas ainda não é oficial. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário mínimo",
+    "salário mínimo 2027",
+    "reajuste",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O salário mínimo de dois mil e vinte e sete deve ficar em mil setecentos e quarenta e três reais. Mas calma: ainda não é oficial!",
+     "tela": "O salário mínimo de 2027 deve ficar em R$ 1.743. Mas calma: ainda não é oficial!"
+    },
+    {
+     "fala": "Hoje ele está em mil seiscentos e vinte e um reais. Se o valor for confirmado, o aumento é de cento e vinte e dois reais.",
+     "tela": "Hoje ele está em R$ 1.621. Se o valor for confirmado, o aumento é de R$ 122."
+    },
+    {
+     "fala": "Isso dá um reajuste de sete vírgula cinco por cento. Quem ganha um salário mínimo vai sentir já no começo do ano.",
+     "tela": "Isso dá um reajuste de 7,5%. Quem ganha um salário mínimo vai sentir já no começo do ano."
+    },
+    {
+     "fala": "E de onde vem esse número? Da inflação de doze meses até novembro, quatro vírgula oitenta e nove por cento, mais o crescimento da economia de dois anos antes.",
+     "tela": "E de onde vem esse número? Da inflação de 12 meses até novembro, 4,89%, mais o crescimento da economia de 2 anos antes."
+    },
+    {
+     "fala": "O Ministério do Planejamento avisou que o valor ainda não é oficial. Só vale depois do decreto do presidente, que deve sair na próxima semana.",
+     "tela": "O Ministério do Planejamento avisou que o valor ainda não é oficial. Só vale depois do decreto do presidente, que deve sair na próxima semana."
+    },
+    {
+     "fala": "O novo valor deve começar a valer em primeiro de janeiro. Você já fez a conta do que vai sobrar no fim do mês?",
+     "tela": "O novo valor deve começar a valer em 1º de janeiro. Você já fez a conta do que vai sobrar no fim do mês?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o governo chega nesse valor, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o governo chega nesse valor, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Salário mínimo de *2027*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "valor previsto, ainda não oficial",
+     "cor": "verde"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo: hoje e 2027",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      },
+      {
+       "rotulo": "2027",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Mais R$ 122!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 2,
+     "tipo": "numero",
+     "ate": 7.5,
+     "antes": "+",
+     "depois": "%",
+     "rotulo": "reajuste previsto",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Como se chega no valor",
+     "cards": [
+      {
+       "emoji": "🛒",
+       "t": "Inflação 12 meses",
+       "valor": "4,89%",
+       "linha": 3,
+       "palavra": 10
+      },
+      {
+       "emoji": "📈",
+       "t": "Crescimento da economia",
+       "valor": "de 2 anos antes",
+       "linha": 3,
+       "palavra": 20
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE FALTA PARA VALER",
+     "itens": [
+      {
+       "t": "Valor ainda não é oficial",
+       "ok": false,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "t": "Decreto do presidente",
+       "ok": false,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "t": "Sai na próxima semana",
+       "ok": true,
+       "linha": 4,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "compara",
+     "titulo": "Quando o novo valor vale",
+     "de": "R$ 1.621",
+     "para": "R$ 1.743",
+     "rotuloDe": "até dezembro",
+     "rotuloPara": "a partir de janeiro",
+     "ruim": false
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como o governo chega no valor? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 29,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-emendas-68-bilhoes",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+    ],
+    "trechos": [
+     "o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares",
+     "Desse total, R$ 57,4 bilhões são de emendas individuais e R$ 11,3 bilhões de recursos que poderão ser negociados pelos parlamentares."
+    ]
+   },
+   "titulo_yt": "Orçamento de 2027: R$ 68,7 bilhões vão para emendas. E o seu bolso? 🚨 #shorts",
+   "titulo_curto": "Emendas de R$ 68,7 bi: o que isso tem a ver com você",
+   "descricao_yt": "O Congresso aprovou o orçamento de 2027 com R$ 68,7 bilhões para emendas dos parlamentares. O que isso muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 18/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #orcamento #emendas #seubolso #shorts",
+   "legenda": "O Congresso aprovou o orçamento de 2027 com R$ 68,7 bilhões para emendas dos parlamentares. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (18/12/2026).\n\n#plantaodotiao #orcamento #emendas #seubolso #economia",
+   "legenda_curta": "O Congresso aprovou o orçamento de 2027 com R$ 68,7 bilhões para emendas dos parlamentares. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "orçamento 2027",
+    "emendas parlamentares",
+    "congresso",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Congresso aprovou o orçamento de dois mil e vinte e sete com sessenta e oito vírgula sete bilhões de reais para os próprios parlamentares! Isso mexe no seu bolso?",
+     "tela": "O Congresso aprovou o orçamento de 2027 com R$ 68,7 bilhões para os próprios parlamentares! Isso mexe no seu bolso?"
+    },
+    {
+     "fala": "A votação foi ontem, dia dezessete. Esse dinheiro vai para as chamadas emendas parlamentares.",
+     "tela": "A votação foi ontem, dia 17. Esse dinheiro vai para as chamadas emendas parlamentares."
+    },
+    {
+     "fala": "Desse total, cinquenta e sete vírgula quatro bilhões de reais são de emendas individuais.",
+     "tela": "Desse total, R$ 57,4 bilhões são de emendas individuais."
+    },
+    {
+     "fala": "E onze vírgula três bilhões de reais são recursos que os parlamentares poderão negociar.",
+     "tela": "E R$ 11,3 bilhões são recursos que os parlamentares poderão negociar."
+    },
+    {
+     "fala": "O presidente Lula criticou, dizendo que o Congresso fica com mais dinheiro do que o governo. O Congresso não respondeu na reportagem.",
+     "tela": "O presidente Lula criticou, dizendo que o Congresso fica com mais dinheiro do que o governo. O Congresso não respondeu na reportagem."
+    },
+    {
+     "fala": "A conta é simples: dinheiro público é dinheiro de imposto. Quando ele vai para um lado, o outro lado tem menos para gastar.",
+     "tela": "A conta é simples: dinheiro público é dinheiro de imposto. Quando ele vai para um lado, o outro lado tem menos para gastar."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que são emendas individuais, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que são emendas individuais, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Orçamento de *2027* aprovado",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "numero",
+     "ate": 68.7,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "para as emendas dos parlamentares",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 19,
+     "tipo": "manchete",
+     "texto": "Isso mexe no *SEU BOLSO*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Emendas de 2027: como se divide",
+     "barras": [
+      {
+       "rotulo": "Individuais",
+       "valor": 57.4,
+       "txt": "R$ 57,4 bi"
+      },
+      {
+       "rotulo": "Negociáveis",
+       "valor": 11.3,
+       "txt": "R$ 11,3 bi"
+      }
+     ],
+     "destaque": 0,
+     "nota": "A maior parte é individual!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 11.3,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "podem ser negociados pelos parlamentares",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE DIZ A REPORTAGEM",
+     "itens": [
+      {
+       "t": "Lula criticou",
+       "ok": false,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Congresso: mais dinheiro que o governo",
+       "ok": false,
+       "linha": 4,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "De onde vem o dinheiro?",
+     "cards": [
+      {
+       "emoji": "🧾",
+       "t": "Imposto",
+       "valor": "de todo mundo",
+       "linha": 5,
+       "palavra": 5
+      },
+      {
+       "emoji": "🏛️",
+       "t": "Emendas",
+       "valor": "R$ 68,7 bi",
+       "ok": false,
+       "linha": 5,
+       "palavra": 11
+      },
+      {
+       "emoji": "👤",
+       "t": "Você",
+       "valor": "paga o imposto",
+       "linha": 5,
+       "palavra": 5
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que são emendas individuais? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 27,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
