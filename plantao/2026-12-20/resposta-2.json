@@ -1,0 +1,563 @@
+{
+ "shorts": [
+  {
+   "id": "01-pix-limite-noite",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
+    ],
+    "trechos": [
+     "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil",
+     "limite acumulado de R$ 7 mil para pessoas físicas, incluindo empresários individuais, e de R$ 30 mil para pessoas jurídicas",
+     "Os valores que ultrapassarem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte"
+    ]
+   },
+   "titulo_yt": "Banco Central limita dinheiro à noite e no fim de semana: e o seu? 🚨 #shorts",
+   "titulo_curto": "Limite de R$ 7 mil à noite e no fim de semana",
+   "descricao_yt": "O Banco Central aprovou limites para mexer em dinheiro à noite, nos fins de semana e nos feriados. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 18/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #bancocentral #pix #shorts",
+   "legenda": "O Banco Central aprovou limite de R$ 7 mil para pessoas físicas mexerem em dinheiro à noite, no fim de semana e no feriado. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (18/12/2026).\n\n#plantaodotiao #economia #bancocentral #pix #seubolso",
+   "legenda_curta": "O Banco Central limitou em R$ 7 mil o dinheiro que você mexe à noite e no fim de semana. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "banco central",
+    "limite noturno",
+    "pix",
+    "golpes",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Banco Central vai limitar em sete mil reais o dinheiro que você pode mexer à noite e no fim de semana. Isso vai pesar no seu bolso?",
+     "tela": "O Banco Central vai limitar em R$ 7 mil o dinheiro que você pode mexer à noite e no fim de semana. Isso vai pesar no seu bolso?"
+    },
+    {
+     "fala": "A regra vale a partir de março, à noite, nos fins de semana e nos feriados. O motivo é prevenir fraudes em pagamentos.",
+     "tela": "A regra vale a partir de março, à noite, nos fins de semana e nos feriados. O motivo é prevenir fraudes em pagamentos."
+    },
+    {
+     "fala": "Para pessoa física, o limite acumulado é de sete mil reais. Para empresa que não é instituição financeira, é de trinta mil reais.",
+     "tela": "Para pessoa física, o limite acumulado é de R$ 7 mil. Para empresa que não é instituição financeira, é de R$ 30 mil."
+    },
+    {
+     "fala": "E o que passar do limite não some, tá? Só pode ser movimentado a partir das seis da manhã do primeiro dia útil seguinte.",
+     "tela": "E o que passar do limite não some, tá? Só pode ser movimentado a partir das 6h do primeiro dia útil seguinte."
+    },
+    {
+     "fala": "O Banco Central diz que a ideia é dificultar a transferência rápida de dinheiro de golpe e aumentar a chance de recuperar o valor.",
+     "tela": "O Banco Central diz que a ideia é dificultar a transferência rápida de dinheiro de golpe e aumentar a chance de recuperar o valor."
+    },
+    {
+     "fala": "Agora, pensa: e se você precisar mexer mais que isso num sábado à noite?",
+     "tela": "Agora, pensa: e se você precisar mexer mais que isso num sábado à noite?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como funcionam esses limites, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como funcionam esses limites, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Banco Central* limita seu dinheiro",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 7,
+     "antes": "R$ ",
+     "depois": " mil",
+     "rotulo": "limite à noite e no fim de semana",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "lista",
+     "titulo": "O LIMITE VALE QUANDO?",
+     "itens": [
+      {
+       "t": "À noite",
+       "ok": false,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Fins de semana",
+       "ok": false,
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "t": "Feriados",
+       "ok": false,
+       "linha": 1,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Limite acumulado à noite e no fim de semana",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "pessoa física",
+       "valor": 7,
+       "txt": "R$ 7 mil"
+      },
+      {
+       "rotulo": "empresa",
+       "valor": 30,
+       "txt": "R$ 30 mil"
+      }
+     ],
+     "destaque": 0,
+     "nota": "O seu teto é este!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 11,
+     "tipo": "compara",
+     "titulo": "Dinheiro acima do limite",
+     "de": "à noite",
+     "para": "6h do dia útil",
+     "rotuloDe": "fica parado",
+     "rotuloPara": "volta a poder mexer",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Para que serve o limite?",
+     "cards": [
+      {
+       "emoji": "🛡️",
+       "t": "Barrar golpes",
+       "valor": "mais difícil",
+       "ok": true,
+       "linha": 4,
+       "palavra": 8
+      },
+      {
+       "emoji": "🔎",
+       "t": "Achar o golpista",
+       "valor": "mais chance",
+       "ok": true,
+       "linha": 4,
+       "palavra": 20
+      },
+      {
+       "emoji": "😬",
+       "t": "Você, com pressa",
+       "valor": "pode atrapalhar",
+       "linha": 4,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "E se você precisar de *mais*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como funcionam os limites? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 26,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-reforma-tributaria-adiada",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
+    ],
+    "trechos": [
+     "o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027",
+     "A transição para o novo modelo tributário ocorrerá de forma progressiva até 2033",
+     "Por 7 votos a 3, os ministros do STF mantiveram o cronograma original para o início da cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS)"
+    ]
+   },
+   "titulo_yt": "Reforma tributária adiada: o imposto novo muda quando? 🚨 #shorts",
+   "titulo_curto": "Reforma tributária adiada: o que muda para você?",
+   "descricao_yt": "O governo aceitou aumentar o período de testes da reforma tributária. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 19/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #reformatributaria #impostos #shorts",
+   "legenda": "O governo aceitou aumentar em dois meses o período de testes da reforma tributária. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (19/12/2026).\n\n#plantaodotiao #economia #reformatributaria #impostos #seubolso",
+   "legenda_curta": "O governo aceitou aumentar em dois meses o período de testes da reforma tributária. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "reforma tributária",
+    "cbs",
+    "ibs",
+    "impostos",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A reforma tributária ia começar em primeiro de janeiro, mas o governo aceitou dar mais dois meses de testes. Isso mexe no seu bolso?",
+     "tela": "A reforma tributária ia começar em 1º de janeiro, mas o governo aceitou dar mais 2 meses de testes. Isso mexe no seu bolso?"
+    },
+    {
+     "fala": "O pedido veio das confederações dos setores da economia. Antes, o Supremo tinha negado adiar, por sete votos a três.",
+     "tela": "O pedido veio das confederações dos setores da economia. Antes, o Supremo tinha negado adiar, por 7 votos a 3."
+    },
+    {
+     "fala": "Agora o governo propôs um acordo ao Supremo. Se ele aceitar, o período de testes vai até primeiro de março de dois mil e vinte e sete.",
+     "tela": "Agora o governo propôs um acordo ao Supremo. Se ele aceitar, o período de testes vai até 1º de março de 2027."
+    },
+    {
+     "fala": "Essa reforma traz a CBS, o IBS e o Imposto Seletivo, o chamado imposto do pecado, que vai para bens nocivos à saúde ou ao meio ambiente.",
+     "tela": "Essa reforma traz a CBS, o IBS e o Imposto Seletivo, o chamado imposto do pecado, que vai para bens nocivos à saúde ou ao meio ambiente."
+    },
+    {
+     "fala": "E calma: a transição para o novo modelo acontece aos poucos, até dois mil e trinta e três.",
+     "tela": "E calma: a transição para o novo modelo acontece aos poucos, até 2033."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que o imposto do pecado atinge, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que o imposto do pecado atinge, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Reforma tributária* ganha mais tempo",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "numero",
+     "ate": 2,
+     "antes": "+ ",
+     "depois": " meses",
+     "rotulo": "de testes da reforma tributária",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 12,
+     "tipo": "compara",
+     "titulo": "Placar do Supremo sobre adiar a reforma",
+     "de": "7 votos",
+     "para": "3 votos",
+     "rotuloDe": "mantiveram a data",
+     "rotuloPara": "queriam adiar",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Período de testes da reforma",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 2,
+       "txt": "até 1º/jan"
+      },
+      {
+       "rotulo": "se o STF aceitar",
+       "valor": 4,
+       "txt": "até 1º/mar"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Mais dois meses de testes!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "OS TRIBUTOS NOVOS",
+     "itens": [
+      {
+       "t": "CBS",
+       "ok": true,
+       "linha": 3,
+       "palavra": 3
+      },
+      {
+       "t": "IBS",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Imposto Seletivo",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 15,
+     "tipo": "cards",
+     "titulo": "Imposto do pecado atinge",
+     "cards": [
+      {
+       "emoji": "🚬",
+       "t": "Bens nocivos à saúde",
+       "valor": "imposto novo",
+       "ok": false,
+       "linha": 3,
+       "palavra": 22
+      },
+      {
+       "emoji": "🌳",
+       "t": "Bens nocivos ao ambiente",
+       "valor": "imposto novo",
+       "ok": false,
+       "linha": 3,
+       "palavra": 26
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 2033,
+     "antes": "até ",
+     "depois": "",
+     "rotulo": "a transição acontece aos poucos",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que o imposto do pecado atinge? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 5,
+     "palavra": 26,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-orcamento-emendas",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+    ],
+    "trechos": [
+     "o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares",
+     "Desse total, R$ 57,4 bilhões são de emendas individuais e R$ 11,3 bilhões de recursos que poderão ser negociados pelos parlamentares"
+    ]
+   },
+   "titulo_yt": "Congresso aprovou orçamento com R$ 68 bi para emendas: e o seu bolso? 💸 #shorts",
+   "titulo_curto": "Orçamento de 2027: R$ 68 bi para emendas",
+   "descricao_yt": "O Congresso aprovou o orçamento de 2027 com R$ 68,7 bilhões para os parlamentares. A conta, sem opinião de partido: só o que a notícia diz.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 18/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #economia #orcamento #emendas #shorts",
+   "legenda": "O orçamento de 2027 aprovado pelo Congresso prevê R$ 68,7 bilhões para os próprios parlamentares. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (18/12/2026).\n\n#plantaodotiao #economia #orcamento #emendas #seubolso",
+   "legenda_curta": "O orçamento de 2027 prevê R$ 68,7 bilhões para os próprios parlamentares. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "orçamento 2027",
+    "emendas parlamentares",
+    "congresso",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Congresso aprovou o orçamento de dois mil e vinte e sete com sessenta e oito bilhões de reais só para os parlamentares. E quem paga é você?",
+     "tela": "O Congresso aprovou o orçamento de 2027 com R$ 68 bilhões só para os parlamentares. E quem paga é você?"
+    },
+    {
+     "fala": "O valor exato é de sessenta e oito vírgula sete bilhões de reais. Desse total, cinquenta e sete vírgula quatro bilhões são emendas individuais.",
+     "tela": "O valor exato é de R$ 68,7 bilhões. Desse total, R$ 57,4 bilhões são emendas individuais."
+    },
+    {
+     "fala": "E onze vírgula três bilhões são recursos que os parlamentares poderão negociar.",
+     "tela": "E R$ 11,3 bilhões são recursos que os parlamentares poderão negociar."
+    },
+    {
+     "fala": "O presidente Lula criticou e disse que é quase que um assalto. Ele afirmou que o Congresso passa a ter mais dinheiro do que o governo.",
+     "tela": "O presidente Lula criticou e disse que é quase que um assalto. Ele afirmou que o Congresso passa a ter mais dinheiro do que o governo."
+    },
+    {
+     "fala": "Agora, presta atenção: quanto mais dinheiro já tem dono marcado no orçamento, quanto sobra para o resto?",
+     "tela": "Agora, presta atenção: quanto mais dinheiro já tem dono marcado no orçamento, quanto sobra para o resto?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que são emendas individuais, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que são emendas individuais, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Orçamento de 2027 tem *R$ 68 bi* para emendas",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 68.7,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "para os próprios parlamentares",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 24,
+     "tipo": "manchete",
+     "texto": "Quem *paga* é você?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "Como se divide o dinheiro das emendas",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "individuais",
+       "valor": 57.4,
+       "txt": "R$ 57,4 bi"
+      },
+      {
+       "rotulo": "negociáveis",
+       "valor": 11.3,
+       "txt": "R$ 11,3 bi"
+      }
+     ],
+     "destaque": 0,
+     "nota": "A maior parte é individual!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "Lula: é quase que um *assalto*",
+     "emoji": "🗣️"
+    },
+    {
+     "linha": 3,
+     "palavra": 12,
+     "tipo": "compara",
+     "titulo": "Quem tem mais dinheiro, segundo Lula",
+     "de": "Governo",
+     "para": "Congresso",
+     "rotuloDe": "tem menos",
+     "rotuloPara": "tem mais",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "Dinheiro do orçamento",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Emendas",
+       "valor": "R$ 68,7 bi",
+       "ok": false,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "emoji": "🧾",
+       "t": "O resto",
+       "valor": "quanto sobra?",
+       "linha": 4,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que são emendas individuais? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 5,
+     "palavra": 26,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}

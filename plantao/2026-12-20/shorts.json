@@ -1,0 +1,144 @@
+{
+ "data": "2026-12-20",
+ "texto": "plantao-2026-12-20.txt",
+ "tela": [
+  "O Congresso aprovou o orçamento de 2027 com R$ 68 bilhões só para os parlamentares. E quem paga é você?",
+  "O valor exato é de R$ 68,7 bilhões. Desse total, R$ 57,4 bilhões são emendas individuais.",
+  "E R$ 11,3 bilhões são recursos que os parlamentares poderão negociar.",
+  "O presidente Lula criticou e disse que é quase que um assalto. Ele afirmou que o Congresso passa a ter mais dinheiro do que o governo.",
+  "Agora, presta atenção: quanto mais dinheiro já tem dono marcado no orçamento, quanto sobra para o resto?",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que são emendas individuais, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-20/fontes.md",
+ "shorts": [
+  {
+   "id": "01-orcamento-emendas",
+   "titulo": "Congresso aprovou orçamento com R$ 68 bi para emendas: e o seu bolso? 💸 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Orçamento de 2027 tem *R$ 68 bi* para emendas",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "numero",
+     "ate": 68.7,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "para os próprios parlamentares",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 0,
+     "palavra": 24,
+     "tipo": "manchete",
+     "texto": "Quem *paga* é você?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "Como se divide o dinheiro das emendas",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "individuais",
+       "valor": 57.4,
+       "txt": "R$ 57,4 bi"
+      },
+      {
+       "rotulo": "negociáveis",
+       "valor": 11.3,
+       "txt": "R$ 11,3 bi"
+      }
+     ],
+     "destaque": 0,
+     "nota": "A maior parte é individual!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "Lula: é quase que um *assalto*",
+     "emoji": "🗣️"
+    },
+    {
+     "linha": 3,
+     "palavra": 12,
+     "tipo": "compara",
+     "titulo": "Quem tem mais dinheiro, segundo Lula",
+     "de": "Governo",
+     "para": "Congresso",
+     "rotuloDe": "tem menos",
+     "rotuloPara": "tem mais",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "Dinheiro do orçamento",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Emendas",
+       "valor": "R$ 68,7 bi",
+       "ok": false,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "emoji": "🧾",
+       "t": "O resto",
+       "valor": "quanto sobra?",
+       "linha": 4,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que são emendas individuais? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 5,
+     "palavra": 26,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
