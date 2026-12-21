@@ -1,0 +1,160 @@
+{
+ "data": "2026-12-21",
+ "texto": "plantao-2026-12-21.txt",
+ "tela": [
+  "O Pix bateu um recorde: R$ 220 bilhões passaram por ele em um único dia. Foi o seu dia de pagar?",
+  "Foi na sexta-feira, dia 18, o prazo final para pagar a segunda parcela do décimo terceiro.",
+  "Segundo o Banco Central, foram 331 milhões de transferências em 24 horas. Nunca tinha passado dessa marca.",
+  "O dinheiro que se mexeu foi de R$ 220,7 bilhões. O recorde anterior, de 4 de dezembro, era de R$ 188 bilhões.",
+  "E o Pix é de todo mundo: no fim de novembro eram 188 milhões de usuários.",
+  "Resumindo: o décimo terceiro entrou e saiu rapidinho. E o seu, durou quantos dias?",
+  "Você usou o Pix nesse dia? Comenta SIM ou NÃO! E se quiser saber quantos usuários o Pix já tem, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-21/fontes.md",
+ "shorts": [
+  {
+   "id": "01-pix-recorde-13o",
+   "titulo": "Pix bate recorde com R$ 220 bilhões em um dia: o que aconteceu? 💸 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Pix bate *recorde* em um único dia",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 220,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "passaram pelo Pix em um único dia",
+     "cor": "verde"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O DIA DO RECORDE",
+     "itens": [
+      {
+       "t": "Sexta-feira, dia 18",
+       "ok": true,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "t": "Prazo do 13º salário",
+       "ok": true,
+       "linha": 1,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 331,
+     "antes": "",
+     "depois": " milhões",
+     "rotulo": "de transferências em 24 horas",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Dinheiro movimentado em um dia (R$ bi)",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "4 de dezembro",
+       "valor": 188.2,
+       "txt": "R$ 188,2 bi"
+      },
+      {
+       "rotulo": "18 de dezembro",
+       "valor": 220.7,
+       "txt": "R$ 220,7 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Novo recorde!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem usa o Pix?",
+     "cards": [
+      {
+       "emoji": "📱",
+       "t": "Usuários",
+       "valor": "188 mi",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "🏦",
+       "t": "Banco Central",
+       "valor": "mede o recorde",
+       "linha": 3,
+       "palavra": 2
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "manchete",
+     "texto": "Seu 13º durou *quantos dias*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você usou o Pix nesse dia?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 11,
+     "tipo": "pergunta",
+     "texto": "Quantos usuários o Pix tem? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

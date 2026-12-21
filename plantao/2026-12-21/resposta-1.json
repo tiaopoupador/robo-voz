@@ -1,0 +1,617 @@
+{
+ "shorts": [
+  {
+   "id": "01-reforma-tributaria-adiada",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
+    ],
+    "trechos": [
+     "o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027",
+     "A transição para o novo modelo tributário ocorrerá de forma progressiva até 2033",
+     "Por 7 votos a 3, os ministros do STF mantiveram o cronograma original",
+     "Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS)",
+     "Acordo pedido por empresários ainda precisará ser acolhido pelo STF"
+    ]
+   },
+   "titulo_yt": "Reforma tributária: IBS e CBS adiados? O que muda no seu preço 🚨 #shorts",
+   "titulo_curto": "Reforma tributária adiada: e o preço que você paga?",
+   "descricao_yt": "O governo aceitou dar mais dois meses de testes para a reforma tributária (IBS e CBS). O que isso muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 19/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #reformatributaria #ibs #cbs #shorts",
+   "legenda": "O governo aceitou dar mais dois meses de testes para a reforma tributária. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (19/12/2026).\n\n#plantaodotiao #reformatributaria #ibs #cbs #seubolso",
+   "legenda_curta": "O governo aceitou dar mais dois meses de testes para a reforma tributária (IBS e CBS). Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "reforma tributária",
+    "IBS",
+    "CBS",
+    "impostos",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O governo aceitou dar mais dois meses de testes para a reforma tributária. O que isso muda no preço do que você compra?",
+     "tela": "O governo aceitou dar mais dois meses de testes para a reforma tributária. O que isso muda no preço do que você compra?"
+    },
+    {
+     "fala": "A cobrança dos novos impostos, CBS e IBS, estava marcada para o dia primeiro de janeiro de dois mil e vinte e sete.",
+     "tela": "A cobrança dos novos impostos, CBS e IBS, estava marcada para o dia 1º de janeiro de 2027."
+    },
+    {
+     "fala": "As confederações das empresas pediram o adiamento no Supremo. Por sete votos a três, os ministros mantiveram a data original.",
+     "tela": "As confederações das empresas pediram o adiamento no Supremo. Por 7 votos a 3, os ministros mantiveram a data original."
+    },
+    {
+     "fala": "Aí o governo disse sim ao pedido dos empresários. Se o Supremo aceitar o acordo, o período de testes vai até primeiro de março de dois mil e vinte e sete.",
+     "tela": "Aí o governo disse sim ao pedido dos empresários. Se o Supremo aceitar o acordo, o período de testes vai até 1º de março de 2027."
+    },
+    {
+     "fala": "Mas calma: o acordo ainda precisa do aval do Supremo. E a transição para o novo modelo vai de forma progressiva até dois mil e trinta e três.",
+     "tela": "Mas calma: o acordo ainda precisa do aval do Supremo. E a transição para o novo modelo vai de forma progressiva até 2033."
+    },
+    {
+     "fala": "Ou seja: o imposto novo vai chegando aos poucos nas coisas que você compra. Quem paga imposto no fim das contas, quando compra um produto?",
+     "tela": "Ou seja: o imposto novo vai chegando aos poucos nas coisas que você compra. Quem paga imposto no fim das contas, quando compra um produto?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que são CBS e IBS, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber o que são CBS e IBS, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Reforma tributária ganha *mais dois meses* de testes",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 2,
+     "antes": "",
+     "depois": " meses",
+     "rotulo": "a mais de testes da reforma tributária",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 0,
+     "palavra": 16,
+     "tipo": "manchete",
+     "texto": "O que muda no *preço* do que você compra?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 7,
+     "tipo": "lista",
+     "titulo": "OS NOVOS IMPOSTOS",
+     "itens": [
+      {
+       "t": "CBS",
+       "ok": false,
+       "linha": 1,
+       "palavra": 7
+      },
+      {
+       "t": "IBS",
+       "ok": false,
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "t": "Marcados para 1º de janeiro de 2027",
+       "ok": false,
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 11,
+     "tipo": "compara",
+     "titulo": "Placar no Supremo sobre o adiamento",
+     "de": "7 votos",
+     "para": "3 votos",
+     "rotuloDe": "mantiveram a data",
+     "rotuloPara": "queriam adiar",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 10,
+     "tipo": "grafico",
+     "titulo": "Período de testes da reforma",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "janeiro e fevereiro",
+       "valor": 2,
+       "txt": "2 meses"
+      },
+      {
+       "rotulo": "novo prazo",
+       "valor": 4,
+       "txt": "até 1º/3/2027"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Se o Supremo aceitar!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que falta decidir?",
+     "cards": [
+      {
+       "emoji": "⚖️",
+       "t": "Supremo",
+       "valor": "precisa aceitar",
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "emoji": "📅",
+       "t": "Transição",
+       "valor": "até 2033",
+       "linha": 4,
+       "palavra": 16
+      },
+      {
+       "emoji": "🛒",
+       "t": "Você, no preço?",
+       "valor": "aos poucos",
+       "linha": 5,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "Quem paga o *imposto* no fim?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O que são CBS e IBS? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-focus-inflacao-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros"
+    ],
+    "trechos": [
+     "a expectativa mediana do mercado para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) em 2027 passou de 5,32%, na semana passada, para 5,38%",
+     "Para 2026, o relatório manteve a projeção de 5,20%",
+     "O IPCA é o índice de inflação oficial do país",
+     "meta do governo, que é de 3% no acumulado de 12 meses, com margem de tolerância de 1,5 ponto percentual",
+     "o teto da meta vai a 4,5%",
+     "Focus corta projeção de alta do PIB do ano que vem para 0,6%"
+    ]
+   },
+   "titulo_yt": "Inflação de 2027 vai furar o teto? O que o Focus diz do seu bolso 📈 #shorts",
+   "titulo_curto": "Inflação 2027 acima da meta: o que o Focus prevê",
+   "descricao_yt": "O mercado aumentou a previsão de inflação de 2027 para 5,38%, acima do teto da meta. O que isso significa no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central (boletim Focus), 21/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #inflacao #ipca #focus #shorts",
+   "legenda": "O mercado aumentou a previsão de inflação de 2027 para 5,38%, acima do teto da meta. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central (21/12/2026).\n\n#plantaodotiao #inflacao #ipca #focus #seubolso",
+   "legenda_curta": "O mercado aumentou a previsão de inflação de 2027 para 5,38%, acima do teto da meta. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "inflação",
+    "IPCA",
+    "boletim Focus",
+    "preços",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O mercado acabou de piorar a previsão da inflação de dois mil e vinte e sete. E inflação é aquilo que faz o seu dinheiro comprar menos.",
+     "tela": "O mercado acabou de piorar a previsão da inflação de 2027. E inflação é aquilo que faz o seu dinheiro comprar menos."
+    },
+    {
+     "fala": "É o boletim Focus, do Banco Central, divulgado hoje. Ele pergunta toda semana a bancos e corretoras o que eles esperam da economia.",
+     "tela": "É o boletim Focus, do Banco Central, divulgado hoje. Ele pergunta toda semana a bancos e corretoras o que eles esperam da economia."
+    },
+    {
+     "fala": "A previsão da inflação oficial, o IPCA, de dois mil e vinte e sete, subiu de cinco vírgula trinta e dois para cinco vírgula trinta e oito por cento.",
+     "tela": "A previsão da inflação oficial, o IPCA, de 2027, subiu de 5,32% para 5,38%."
+    },
+    {
+     "fala": "A meta do governo é três por cento, com tolerância de um ponto e meio. Ou seja, o teto é quatro vírgula cinco por cento. E a previsão passa disso.",
+     "tela": "A meta do governo é 3%, com tolerância de 1,5 ponto. Ou seja, o teto é 4,5%. E a previsão passa disso."
+    },
+    {
+     "fala": "Para este ano, a previsão ficou em cinco vírgula vinte por cento. E o mercado também cortou o crescimento da economia de dois mil e vinte e sete para zero vírgula seis por cento.",
+     "tela": "Para este ano, a previsão ficou em 5,20%. E o mercado também cortou o crescimento da economia de 2027 para 0,6%."
+    },
+    {
+     "fala": "Na prática: o arroz, a conta e o aluguel podem subir mais do que o esperado. E o salário, vai subir junto?",
+     "tela": "Na prática: o arroz, a conta e o aluguel podem subir mais do que o esperado. E o salário, vai subir junto?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como se proteger da inflação, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como se proteger da inflação, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Mercado *piora* a previsão da inflação de 2027",
+     "emoji": "📈"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Inflação é o dinheiro *comprando menos*",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "O que é o Focus?",
+     "cards": [
+      {
+       "emoji": "🏦",
+       "t": "Banco Central",
+       "valor": "pergunta toda semana",
+       "linha": 1,
+       "palavra": 5
+      },
+      {
+       "emoji": "💼",
+       "t": "Bancos e corretoras",
+       "valor": "dão a previsão",
+       "linha": 1,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 7,
+     "tipo": "compara",
+     "titulo": "Previsão do IPCA de 2027",
+     "de": "5,32%",
+     "para": "5,38%",
+     "rotuloDe": "semana passada",
+     "rotuloPara": "hoje",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Inflação de 2027: meta x previsão",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "meta",
+       "valor": 3,
+       "txt": "3%"
+      },
+      {
+       "rotulo": "teto",
+       "valor": 4.5,
+       "txt": "4,5%"
+      },
+      {
+       "rotulo": "previsão",
+       "valor": 5.38,
+       "txt": "5,38%"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Passa do teto!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 15,
+     "tipo": "numero",
+     "ate": 0.6,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "crescimento da economia previsto para 2027",
+     "cor": "vermelho",
+     "casas": 1
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "PODE SUBIR MAIS",
+     "itens": [
+      {
+       "t": "Arroz",
+       "ok": false,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "t": "Contas",
+       "ok": false,
+       "linha": 5,
+       "palavra": 7
+      },
+      {
+       "t": "Aluguel",
+       "ok": false,
+       "linha": 5,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 20,
+     "tipo": "manchete",
+     "texto": "O *salário* vai subir junto?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como se proteger da inflação? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-pix-recorde-13o",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia"
+    ],
+    "trechos": [
+     "Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas",
+     "foram feitas 331,3 milhões de transferências via Pix para usuários finais",
+     "a movimentação em volume de dinheiro atingiu R$ 220,7 bilhões em um único dia",
+     "com 330,5 milhões de transações num único dia. Naquela data, a movimentação somou R$ 188,2 bilhões",
+     "o Pix acumulou no fim de novembro 188,4 milhões de usuários",
+     "data limite para o pagamento da segunda parcela do décimo terceiro"
+    ]
+   },
+   "titulo_yt": "Pix bate recorde com R$ 220 bilhões em um dia: o que aconteceu? 💸 #shorts",
+   "titulo_curto": "Pix bate recorde: R$ 220 bilhões em um dia",
+   "descricao_yt": "O Pix bateu recorde na sexta-feira, dia do prazo do 13º: 331,3 milhões de transferências e R$ 220,7 bilhões em um dia. Sem opinião de partido: só a conta.\n\nVocê usou o Pix nesse dia? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central, 21/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #pix #13salario #bancocentral #shorts",
+   "legenda": "O Pix bateu recorde na sexta, dia do prazo do 13º: 331,3 milhões de transferências e R$ 220,7 bilhões em um dia. Você usou o Pix nesse dia?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central (21/12/2026).\n\n#plantaodotiao #pix #13salario #seubolso",
+   "legenda_curta": "O Pix bateu recorde na sexta, dia do prazo do 13º: 331,3 milhões de transferências e R$ 220,7 bilhões em um dia. Você usou o Pix? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "pix",
+    "recorde do pix",
+    "13º salário",
+    "banco central",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Pix bateu um recorde que ninguém tinha visto: duzentos e vinte bilhões de reais passaram por ele em um único dia. Foi no seu dia de pagar?",
+     "tela": "O Pix bateu um recorde que ninguém tinha visto: R$ 220 bilhões passaram por ele em um único dia. Foi no seu dia de pagar?"
+    },
+    {
+     "fala": "Foi na sexta-feira, dia dezoito, o prazo final para pagar a segunda parcela do décimo terceiro.",
+     "tela": "Foi na sexta-feira, dia 18, o prazo final para pagar a segunda parcela do décimo terceiro."
+    },
+    {
+     "fala": "Segundo o Banco Central, foram trezentos e trinta e um milhões de transferências em vinte e quatro horas. Pela primeira vez passou dessa marca.",
+     "tela": "Segundo o Banco Central, foram 331 milhões de transferências em 24 horas. Pela primeira vez passou dessa marca."
+    },
+    {
+     "fala": "O dinheiro que se mexeu foi de duzentos e vinte vírgula sete bilhões de reais. O recorde anterior era de quatro de dezembro, com cento e oitenta e oito bilhões.",
+     "tela": "O dinheiro que se mexeu foi de R$ 220,7 bilhões. O recorde anterior era de 4 de dezembro, com R$ 188,2 bilhões."
+    },
+    {
+     "fala": "E o Pix é de todo mundo: no fim de novembro eram cento e oitenta e oito milhões de usuários. Desses, cento e sessenta e nove milhões são pessoas.",
+     "tela": "E o Pix é de todo mundo: no fim de novembro eram 188 milhões de usuários. Desses, 169 milhões são pessoas."
+    },
+    {
+     "fala": "Resumindo: o décimo terceiro entrou e saiu rapidinho. E você, seu décimo terceiro durou quantos dias?",
+     "tela": "Resumindo: o décimo terceiro entrou e saiu rapidinho. E você, seu décimo terceiro durou quantos dias?"
+    },
+    {
+     "fala": "Você usou o Pix nesse dia? Comenta SIM ou NÃO! E se quiser saber como o Pix mudou o jeito de pagar, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Você usou o Pix nesse dia? Comenta SIM ou NÃO! E se quiser saber como o Pix mudou o jeito de pagar, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Pix bate *recorde* em um único dia",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "numero",
+     "ate": 220,
+     "antes": "R$ ",
+     "depois": " bi",
+     "rotulo": "passaram pelo Pix em um único dia",
+     "cor": "verde"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O DIA DO RECORDE",
+     "itens": [
+      {
+       "t": "Sexta-feira, dia 18",
+       "ok": true,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "t": "Prazo do 13º salário",
+       "ok": true,
+       "linha": 1,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 331,
+     "antes": "",
+     "depois": " milhões",
+     "rotulo": "de transferências em 24 horas",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Dinheiro movimentado em um dia (R$ bi)",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "4 de dezembro",
+       "valor": 188.2,
+       "txt": "R$ 188,2 bi"
+      },
+      {
+       "rotulo": "18 de dezembro",
+       "valor": 220.7,
+       "txt": "R$ 220,7 bi"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Novo recorde!",
+     "cor": "verde"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem usa o Pix?",
+     "cards": [
+      {
+       "emoji": "📱",
+       "t": "Total",
+       "valor": "188 mi",
+       "ok": true,
+       "linha": 4,
+       "palavra": 8
+      },
+      {
+       "emoji": "🧑",
+       "t": "Pessoas",
+       "valor": "169 mi",
+       "ok": true,
+       "linha": 4,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "Seu 13º durou *quantos dias*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você usou o Pix nesse dia?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 11,
+     "tipo": "pergunta",
+     "texto": "Como o Pix mudou o jeito de pagar? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
