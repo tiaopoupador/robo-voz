@@ -1,0 +1,174 @@
+{
+ "data": "2026-12-22",
+ "texto": "plantao-2026-12-22.txt",
+ "tela": [
+  "Aquele produto que estraga logo depois da garantia pode virar prática abusiva! A Câmara aprovou ontem. E isso mexe direto no seu bolso.",
+  "O nome disso é obsolescência programada: quando o fabricante manipula de propósito a durabilidade de um produto ou das peças dele.",
+  "A proposta entra no Código de Defesa do Consumidor. Mas só vale de verdade se o presidente Lula sancionar.",
+  "Também vira prática abusiva recusar a manutenção de um produto só porque ele foi consertado fora da assistência autorizada.",
+  "Você ganha o direito de escolher onde consertar. E a decisão sobre manter a garantia de fábrica fica com você.",
+  "Quando seu aparelho estragou fácil demais, quem pagou o conserto, ou a troca, no fim das contas?",
+  "Essa mudança vai pesar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber como o consumidor é protegido, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-22/fontes.md",
+ "shorts": [
+  {
+   "id": "01-obsolescencia-programada",
+   "titulo": "Celular que estraga de propósito vai virar prática abusiva? Entenda 📱 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Produto que *estraga de propósito* vira prática abusiva",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 20,
+     "tipo": "manchete",
+     "texto": "Isso mexe no *SEU BOLSO*",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "OBSOLESCÊNCIA PROGRAMADA",
+     "itens": [
+      {
+       "t": "Fabricante manipula durabilidade",
+       "ok": false,
+       "linha": 1,
+       "palavra": 8
+      },
+      {
+       "t": "Vale também para as peças",
+       "ok": false,
+       "linha": 1,
+       "palavra": 17
+      },
+      {
+       "t": "Passa a ser prática abusiva",
+       "ok": true,
+       "linha": 0,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Falta só uma etapa",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Câmara",
+       "valor": "aprovou",
+       "ok": true,
+       "linha": 2,
+       "palavra": 0
+      },
+      {
+       "emoji": "✍️",
+       "t": "Lula",
+       "valor": "falta sancionar",
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "emoji": "📜",
+       "t": "Código do Consumidor",
+       "valor": "vai mudar",
+       "linha": 2,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Conserto fora da autorizada",
+     "de": "Recusar",
+     "para": "Abusivo",
+     "rotuloDe": "antes",
+     "rotuloPara": "pela nova regra",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "SEUS NOVOS DIREITOS",
+     "itens": [
+      {
+       "t": "Escolher onde consertar",
+       "ok": true,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Decidir sobre a garantia",
+       "ok": true,
+       "linha": 4,
+       "palavra": 12
+      },
+      {
+       "t": "Proteção contra a prática",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Quem *pagou a conta* até hoje?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 6,
+     "tipo": "pergunta",
+     "texto": "Como o consumidor é protegido? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 23,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
