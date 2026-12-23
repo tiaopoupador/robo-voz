@@ -1,0 +1,166 @@
+{
+ "data": "2026-12-23",
+ "texto": "plantao-2026-12-23.txt",
+ "tela": [
+  "240 mil pessoas esqueceram de sacar o abono salarial, e o prazo acaba dia 30 de dezembro. Será que o dinheiro é seu?",
+  "São R$ 263 milhões parados, em 239 mil pagamentos que ninguém foi buscar.",
+  "O valor depende do tempo trabalhado. Em 2026, vai de R$ 136 a R$ 1.621.",
+  "Para sacar, é só ir a uma agência da Caixa Econômica Federal ou do Banco do Brasil.",
+  "São Paulo tem mais gente esquecida: 33 mil pagamentos parados. Depois vêm Minas Gerais e Rio de Janeiro.",
+  "Dinheiro parado pode ser dinheiro perdido. Você conhece alguém que trabalhou de carteira assinada e talvez nem saiba disso?",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber qual estado tem mais gente esquecida, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-23/fontes.md",
+ "shorts": [
+  {
+   "id": "01-abono-salarial",
+   "titulo": "Abono salarial: 240 mil esqueceram de sacar. Você é um? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*240 mil* esqueceram o abono salarial",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "O prazo acaba dia *30 de dezembro*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 1,
+     "tipo": "numero",
+     "ate": 263,
+     "antes": "R$ ",
+     "depois": " milhões",
+     "rotulo": "parados no abono salarial",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "compara",
+     "titulo": "Abono salarial de 2026",
+     "de": "R$ 136",
+     "para": "R$ 1.621",
+     "rotuloDe": "menor valor",
+     "rotuloPara": "maior valor",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "lista",
+     "titulo": "ONDE SACAR",
+     "itens": [
+      {
+       "t": "Caixa Econômica Federal",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "t": "Banco do Brasil",
+       "ok": true,
+       "linha": 3,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Pagamentos parados por estado",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "RJ",
+       "valor": 19965,
+       "txt": "19.965"
+      },
+      {
+       "rotulo": "MG",
+       "valor": 31940,
+       "txt": "31.940"
+      },
+      {
+       "rotulo": "SP",
+       "valor": 33344,
+       "txt": "33.344"
+      }
+     ],
+     "destaque": 2,
+     "nota": "São Paulo lidera!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Dinheiro esquecido: quem perde?",
+     "cards": [
+      {
+       "emoji": "👷",
+       "t": "Quem trabalhou",
+       "valor": "não sacou",
+       "ok": false,
+       "linha": 5,
+       "palavra": 7
+      },
+      {
+       "emoji": "📅",
+       "t": "Prazo",
+       "valor": "30 de dez",
+       "ok": false,
+       "linha": 5,
+       "palavra": 0
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 11,
+     "tipo": "pergunta",
+     "texto": "Qual estado tem mais gente esquecida? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 0,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

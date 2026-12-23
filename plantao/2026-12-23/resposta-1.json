@@ -1,0 +1,600 @@
+{
+ "shorts": [
+  {
+   "id": "01-abono-salarial",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026"
+    ],
+    "trechos": [
+     "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026",
+     "239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões",
+     "Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores",
+     "Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil",
+     "variando de R$ 136,00 a R$ 1.621,00 em 2026"
+    ]
+   },
+   "titulo_yt": "Abono salarial: 240 mil esqueceram de sacar. Você é um? 🚨 #shorts",
+   "titulo_curto": "Abono salarial: último prazo é 30 de dezembro",
+   "descricao_yt": "Duzentas e quarenta mil pessoas ainda não sacaram o abono salarial de 2026, e o prazo acaba dia 30 de dezembro. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nO abono é seu? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Trabalho e Emprego, 23/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #abonosalarial #pis #dinheiro #shorts",
+   "legenda": "Duzentas e quarenta mil pessoas ainda não sacaram o abono salarial de 2026. O prazo vai até 30 de dezembro. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Trabalho e Emprego (23/12/2026).\n\n#plantaodotiao #abonosalarial #pis #dinheiro #seubolso",
+   "legenda_curta": "240 mil pessoas ainda não sacaram o abono salarial de 2026. O prazo acaba dia 30 de dezembro. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "abono salarial",
+    "pis",
+    "prazo",
+    "dinheiro esquecido",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Duzentas e quarenta mil pessoas esqueceram de sacar o abono salarial, e o prazo acaba dia trinta de dezembro. Será que o dinheiro é seu?",
+     "tela": "240 mil pessoas esqueceram de sacar o abono salarial, e o prazo acaba dia 30 de dezembro. Será que o dinheiro é seu?"
+    },
+    {
+     "fala": "São duzentos e trinta e nove mil, seiscentos e oitenta e três pagamentos parados, que somam cerca de duzentos e sessenta e três milhões de reais.",
+     "tela": "São 239.683 pagamentos parados, que somam cerca de R$ 263 milhões."
+    },
+    {
+     "fala": "O valor de cada um depende do tempo trabalhado no ano-base. Em dois mil e vinte e seis, vai de cento e trinta e seis a mil, seiscentos e vinte e um reais.",
+     "tela": "O valor de cada um depende do tempo trabalhado no ano-base. Em 2026, vai de R$ 136 a R$ 1.621."
+    },
+    {
+     "fala": "Para sacar, é só ir a uma agência da Caixa Econômica Federal ou do Banco do Brasil. O prazo final é dia trinta de dezembro.",
+     "tela": "Para sacar, é só ir a uma agência da Caixa Econômica Federal ou do Banco do Brasil. O prazo final é dia 30 de dezembro."
+    },
+    {
+     "fala": "São Paulo tem o maior número de pagamentos parados: trinta e três mil, trezentos e quarenta e quatro. Depois vêm Minas Gerais e Rio de Janeiro.",
+     "tela": "São Paulo tem o maior número de pagamentos parados: 33.344. Depois vêm Minas Gerais e Rio de Janeiro."
+    },
+    {
+     "fala": "Dinheiro parado é dinheiro que você pode perder. Você conhece alguém que trabalhou com carteira assinada e talvez nem saiba disso?",
+     "tela": "Dinheiro parado é dinheiro que você pode perder. Você conhece alguém que trabalhou com carteira assinada e talvez nem saiba disso?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber qual estado tem mais gente esquecida, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber qual estado tem mais gente esquecida, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*240 mil* esqueceram o abono salarial",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "manchete",
+     "texto": "O prazo acaba dia *30 de dezembro*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 263,
+     "antes": "R$ ",
+     "depois": " milhões",
+     "rotulo": "parados no abono salarial",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "compara",
+     "titulo": "Abono salarial de 2026",
+     "de": "R$ 136",
+     "para": "R$ 1.621",
+     "rotuloDe": "menor valor",
+     "rotuloPara": "maior valor",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "lista",
+     "titulo": "ONDE SACAR",
+     "itens": [
+      {
+       "t": "Caixa Econômica Federal",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "t": "Banco do Brasil",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Pagamentos parados por estado",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "RJ",
+       "valor": 19965,
+       "txt": "19.965"
+      },
+      {
+       "rotulo": "MG",
+       "valor": 31940,
+       "txt": "31.940"
+      },
+      {
+       "rotulo": "SP",
+       "valor": 33344,
+       "txt": "33.344"
+      }
+     ],
+     "destaque": 2,
+     "nota": "São Paulo lidera!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Dinheiro esquecido: quem perde?",
+     "cards": [
+      {
+       "emoji": "👷",
+       "t": "Quem trabalhou",
+       "valor": "não sacou",
+       "ok": false,
+       "linha": 5,
+       "palavra": 7
+      },
+      {
+       "emoji": "📅",
+       "t": "Prazo",
+       "valor": "30 de dez",
+       "ok": false,
+       "linha": 5,
+       "palavra": 0
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Qual estado tem mais gente esquecida? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-malha-fina-ipca",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda"
+    ],
+    "trechos": [
+     "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição",
+     "Ao todo, 141.594 contribuintes receberão R$ 498,5 milhões",
+     "24.690 contribuintes de 60 a 79 anos (prioridade legal)",
+     "A consulta pode ser feita na página da Receita Federal na internet"
+    ]
+   },
+   "titulo_yt": "Malha fina: Receita vai pagar R$ 498 milhões. Você está na lista? 💸 #shorts",
+   "titulo_curto": "Malha fina: a Receita vai devolver R$ 498 milhões",
+   "descricao_yt": "A Receita Federal liberou a consulta ao lote da malha fina de dezembro: cento e quarenta e um mil contribuintes vão receber restituição. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê já consultou? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Receita Federal, 22/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #malhafina #impostoderenda #restituicao #shorts",
+   "legenda": "A Receita liberou o lote da malha fina de dezembro: 141.594 contribuintes vão receber R$ 498,5 milhões. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Receita Federal (22/12/2026).\n\n#plantaodotiao #malhafina #impostoderenda #restituicao #seubolso",
+   "legenda_curta": "A Receita liberou o lote da malha fina de dezembro: 141.594 contribuintes vão receber R$ 498,5 milhões. Você já consultou? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "malha fina",
+    "imposto de renda",
+    "restituição",
+    "receita federal",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Receita Federal vai devolver quatrocentos e noventa e oito milhões de reais para quem caiu na malha fina. Será que você está nessa lista?",
+     "tela": "A Receita Federal vai devolver R$ 498 milhões para quem caiu na malha fina. Será que você está nessa lista?"
+    },
+    {
+     "fala": "É o lote de dezembro. Cento e quarenta e um mil, quinhentos e noventa e quatro contribuintes caíram na malha fina e regularizaram as pendências.",
+     "tela": "É o lote de dezembro. 141.594 contribuintes caíram na malha fina e regularizaram as pendências."
+    },
+    {
+     "fala": "O lote também inclui restituições residuais de anos anteriores. O total é de quatrocentos e noventa e oito milhões e meio de reais.",
+     "tela": "O lote também inclui restituições residuais de anos anteriores. O total é de R$ 498,5 milhões."
+    },
+    {
+     "fala": "Quem tem prioridade legal? Idosos de sessenta a setenta e nove anos, acima de oitenta, professores e quem tem deficiência ou doença grave.",
+     "tela": "Quem tem prioridade legal? Idosos de 60 a 79 anos, acima de 80, professores e quem tem deficiência ou doença grave."
+    },
+    {
+     "fala": "Quem usou a declaração pré-preenchida ou pediu a restituição via PIX também entrou na frente, mas essa prioridade não é prevista em lei.",
+     "tela": "Quem usou a declaração pré-preenchida ou pediu a restituição via PIX também entrou na frente, mas essa prioridade não é prevista em lei."
+    },
+    {
+     "fala": "Para saber se o seu dinheiro está no lote, é só consultar na página da Receita Federal na internet. Você já olhou?",
+     "tela": "Para saber se o seu dinheiro está no lote, é só consultar na página da Receita Federal na internet. Você já olhou?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quantos idosos estão no lote, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quantos idosos estão no lote, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Receita vai devolver *R$ 498 milhões*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "numero",
+     "ate": 498.5,
+     "antes": "R$ ",
+     "depois": " milhões",
+     "rotulo": "da malha fina de dezembro",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 141594,
+     "antes": "",
+     "depois": " pessoas",
+     "rotulo": "vão receber a restituição",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "PRIORIDADE LEGAL",
+     "itens": [
+      {
+       "t": "Idosos de 60 a 79 anos",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "t": "Acima de 80 anos",
+       "ok": true,
+       "linha": 3,
+       "palavra": 11
+      },
+      {
+       "t": "Professores",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      },
+      {
+       "t": "Deficiência ou doença grave",
+       "ok": true,
+       "linha": 3,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem entrou na frente?",
+     "cards": [
+      {
+       "emoji": "📋",
+       "t": "Pré-preenchida",
+       "valor": "90.968",
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "emoji": "⚡",
+       "t": "Restituição via PIX",
+       "valor": "sem prioridade legal",
+       "linha": 4,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 20,
+     "tipo": "compara",
+     "titulo": "Prioridade no reembolso",
+     "de": "R$ 332 mi",
+     "para": "R$ 498 mi",
+     "rotuloDe": "prioridade legal",
+     "rotuloPara": "total do lote",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "COMO CONSULTAR",
+     "itens": [
+      {
+       "t": "Página da Receita Federal",
+       "ok": true,
+       "linha": 5,
+       "palavra": 10
+      },
+      {
+       "t": "Pela internet",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "Você já *olhou*?",
+     "emoji": "👀"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Quantos idosos estão no lote? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 17,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-inflacao-ipca15",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro"
+    ],
+    "trechos": [
+     "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%",
+     "O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%",
+     "A alta de 5,08% fica acima do limite de tolerância do Banco Central (BC)",
+     "é o mais acentuado desde 2022 (5,90%)"
+    ]
+   },
+   "titulo_yt": "IPCA-15: inflação do ano fecha em 5,08%. O que subiu? 🚨 #shorts",
+   "titulo_curto": "Inflação fecha 2026 em 5,08%: o que isso faz com você",
+   "descricao_yt": "A prévia da inflação de dezembro ficou em zero vírgula sessenta e sete por cento, e o ano fechou em cinco vírgula zero oito por cento, acima do teto da meta. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê sentiu os preços subirem? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE, 23/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #inflacao #ipca #precos #shorts",
+   "legenda": "A prévia da inflação de dezembro ficou em 0,67%, e o ano fechou em 5,08%, acima do limite de tolerância do Banco Central. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do IBGE (23/12/2026).\n\n#plantaodotiao #inflacao #ipca #precos #seubolso",
+   "legenda_curta": "A prévia da inflação de dezembro ficou em 0,67% e o ano fechou em 5,08%, acima do limite do Banco Central. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "inflação",
+    "ipca-15",
+    "preços",
+    "banco central",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A inflação do ano fechou em cinco vírgula zero oito por cento, e dezembro foi o mês que mais acelerou. Isso mexe com o seu bolso?",
+     "tela": "A inflação do ano fechou em 5,08%, e dezembro foi o mês que mais acelerou. Isso mexe com o seu bolso?"
+    },
+    {
+     "fala": "A prévia da inflação de dezembro ficou em zero vírgula sessenta e sete por cento. Em novembro, tinha sido só zero vírgula vinte e dois por cento.",
+     "tela": "A prévia da inflação de dezembro ficou em 0,67%. Em novembro, tinha sido só 0,22%."
+    },
+    {
+     "fala": "Quem puxou a alta foram principalmente os alimentos. Ou seja: o aumento aparece no prato e no carrinho do mercado.",
+     "tela": "Quem puxou a alta foram principalmente os alimentos. Ou seja: o aumento aparece no prato e no carrinho do mercado."
+    },
+    {
+     "fala": "O índice de doze meses, de cinco vírgula zero oito por cento, passou do limite do Banco Central, que é de quatro vírgula cinco por cento.",
+     "tela": "O índice de 12 meses, de 5,08%, passou do limite do Banco Central, que é de 4,5%."
+    },
+    {
+     "fala": "É o maior acumulado para um ano fechado desde dois mil e vinte e dois, quando foi de cinco vírgula noventa por cento.",
+     "tela": "É o maior acumulado para um ano fechado desde 2022, quando foi de 5,90%."
+    },
+    {
+     "fala": "E o resultado de dezembro veio abaixo do que o mercado esperava. Mesmo assim, o preço do que você compra já subiu.",
+     "tela": "E o resultado de dezembro veio abaixo do que o mercado esperava. Mesmo assim, o preço do que você compra já subiu."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que é essa meta do Banco Central, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que é essa meta do Banco Central, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Inflação do ano fecha em *5,08%*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 5.08,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "a inflação acumulada em 12 meses",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Prévia da inflação mês a mês",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "novembro",
+       "valor": 0.22,
+       "txt": "0,22%"
+      },
+      {
+       "rotulo": "dezembro",
+       "valor": 0.67,
+       "txt": "0,67%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Acelerou no fim do ano!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "manchete",
+     "texto": "Os *alimentos* puxaram a alta",
+     "emoji": "🛒"
+    },
+    {
+     "linha": 3,
+     "palavra": 1,
+     "tipo": "compara",
+     "titulo": "Inflação de 12 meses contra o limite",
+     "de": "4,5%",
+     "para": "5,08%",
+     "rotuloDe": "limite do Banco Central",
+     "rotuloPara": "inflação de 12 meses",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Comparando os anos fechados",
+     "cards": [
+      {
+       "emoji": "📈",
+       "t": "2022",
+       "valor": "5,90%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 13
+      },
+      {
+       "emoji": "📊",
+       "t": "Agora",
+       "valor": "5,08%",
+       "ok": false,
+       "linha": 4,
+       "palavra": 0
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE ACONTECEU",
+     "itens": [
+      {
+       "t": "Dezembro veio abaixo do esperado",
+       "ok": true,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "t": "Os preços já subiram",
+       "ok": false,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "O que é a meta do Banco Central? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 17,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}
