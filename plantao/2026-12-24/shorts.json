@@ -1,0 +1,167 @@
+{
+ "data": "2026-12-24",
+ "texto": "plantao-2026-12-24.txt",
+ "tela": [
+  "240 mil pessoas esqueceram de sacar o abono salarial, e o prazo acaba dia 30 de dezembro. Será que o seu dinheiro está parado?",
+  "São 239.683 pagamentos pendentes, cerca de R$ 263 milhões parados.",
+  "O valor depende de quanto tempo você trabalhou no ano-base. Vai de R$ 136 até R$ 1.621.",
+  "O saque é nas agências da Caixa Econômica Federal e do Banco do Brasil.",
+  "O estado com mais gente esquecida é São Paulo, depois Minas Gerais e Rio de Janeiro. Tem gente na sua rua nessa lista?",
+  "Você esqueceu? Comenta SIM ou NÃO!",
+  "E se quiser saber onde fica o saque mais perto de você, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-24/fontes.md",
+ "shorts": [
+  {
+   "id": "01-abono-salarial",
+   "titulo": "Abono salarial: seu dinheiro some dia 30! Você esqueceu de sacar? 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dinheiro *esquecido* no abono salarial",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 240,
+     "antes": "",
+     "depois": " mil",
+     "rotulo": "pessoas esqueceram de sacar o abono",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Prazo acaba *dia 30*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 2,
+     "tipo": "numero",
+     "ate": 263,
+     "antes": "R$ ",
+     "depois": " mi",
+     "rotulo": "parados esperando saque",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Valor do abono em 2026",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "mínimo",
+       "valor": 136,
+       "txt": "R$ 136"
+      },
+      {
+       "rotulo": "máximo",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Pode ser o valor de um salário!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "ONDE SACAR",
+     "itens": [
+      {
+       "t": "Caixa Econômica Federal",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Banco do Brasil",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem mais esqueceu?",
+     "cards": [
+      {
+       "emoji": "🏙️",
+       "t": "São Paulo",
+       "valor": "33.344",
+       "ok": false,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "emoji": "⛰️",
+       "t": "Minas Gerais",
+       "valor": "31.940",
+       "ok": false,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "🏖️",
+       "t": "Rio de Janeiro",
+       "valor": "19.965",
+       "ok": false,
+       "linha": 4,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você esqueceu de sacar?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Onde sacar perto de você? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

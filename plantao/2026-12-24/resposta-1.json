@@ -1,0 +1,601 @@
+{
+ "shorts": [
+  {
+   "id": "01-abono-salarial",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026"
+    ],
+    "trechos": [
+     "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026",
+     "Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores",
+     "aproximadamente R$ 263,3 milhões",
+     "Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil",
+     "variando de R$ 136,00 a R$ 1.621,00 em 2026"
+    ]
+   },
+   "titulo_yt": "Abono salarial: seu dinheiro some dia 30! Você esqueceu de sacar? 🚨 #shorts",
+   "titulo_curto": "Abono salarial: último dia para sacar é 30",
+   "descricao_yt": "Cerca de duzentas e quarenta mil pessoas ainda não sacaram o abono salarial de 2026, e o prazo acaba dia 30 de dezembro. Sem opinião de partido: só a conta do seu bolso.\n\nVocê esqueceu de sacar? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Trabalho e Emprego, 23/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #abonosalarial #pis #shorts",
+   "legenda": "Cerca de 240 mil pessoas ainda não sacaram o abono salarial de 2026. O prazo acaba dia 30 de dezembro. Você é uma delas?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Trabalho e Emprego (23/12/2026).\n\n#plantaodotiao #abonosalarial #pis #seubolso #dinheiro",
+   "legenda_curta": "Cerca de 240 mil pessoas ainda não sacaram o abono salarial. O prazo acaba dia 30. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "abono salarial",
+    "pis",
+    "prazo para sacar",
+    "dinheiro esquecido",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Duzentas e quarenta mil pessoas esqueceram de sacar o abono salarial, e o prazo acaba dia trinta de dezembro. Será que o seu dinheiro está parado?",
+     "tela": "240 mil pessoas esqueceram de sacar o abono salarial, e o prazo acaba dia 30 de dezembro. Será que o seu dinheiro está parado?"
+    },
+    {
+     "fala": "São duzentos e trinta e nove mil, seiscentos e oitenta e três pagamentos pendentes, mais de duzentos e sessenta milhões de reais parados.",
+     "tela": "São 239.683 pagamentos pendentes, mais de R$ 260 milhões parados."
+    },
+    {
+     "fala": "O valor depende de quanto tempo você trabalhou no ano-base. Vai de cento e trinta e seis reais até mil seiscentos e vinte e um reais.",
+     "tela": "O valor depende de quanto tempo você trabalhou no ano-base. Vai de R$ 136 até R$ 1.621."
+    },
+    {
+     "fala": "O saque é nas agências da Caixa Econômica Federal e do Banco do Brasil.",
+     "tela": "O saque é nas agências da Caixa Econômica Federal e do Banco do Brasil."
+    },
+    {
+     "fala": "O estado com mais gente esquecida é São Paulo, depois Minas Gerais e Rio de Janeiro. Tem gente na sua rua nessa lista?",
+     "tela": "O estado com mais gente esquecida é São Paulo, depois Minas Gerais e Rio de Janeiro. Tem gente na sua rua nessa lista?"
+    },
+    {
+     "fala": "Você esqueceu? Comenta SIM ou NÃO!",
+     "tela": "Você esqueceu? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber onde fica o saque mais perto de você, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber onde fica o saque mais perto de você, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dinheiro *esquecido* no abono salarial",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 240,
+     "antes": "",
+     "depois": " mil",
+     "rotulo": "pessoas esqueceram de sacar o abono",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Prazo acaba *dia 30*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 2,
+     "tipo": "numero",
+     "ate": 263,
+     "antes": "R$ ",
+     "depois": " mi",
+     "rotulo": "parados esperando saque",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Valor do abono em 2026",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "mínimo",
+       "valor": 136,
+       "txt": "R$ 136"
+      },
+      {
+       "rotulo": "máximo",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Pode ser o valor de um salário!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "ONDE SACAR",
+     "itens": [
+      {
+       "t": "Caixa Econômica Federal",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "t": "Banco do Brasil",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem mais esqueceu?",
+     "cards": [
+      {
+       "emoji": "🏙️",
+       "t": "São Paulo",
+       "valor": "33.344",
+       "ok": false,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "emoji": "⛰️",
+       "t": "Minas Gerais",
+       "valor": "31.940",
+       "ok": false,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "🏖️",
+       "t": "Rio de Janeiro",
+       "valor": "19.965",
+       "ok": false,
+       "linha": 4,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você esqueceu de sacar?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Onde sacar perto de você? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-salario-minimo",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
+    ],
+    "trechos": [
+     "decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro",
+     "em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%",
+     "o valor diário do salário mínimo corresponderá a R$ 58,10",
+     "Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30"
+    ]
+   },
+   "titulo_yt": "Salário mínimo 2027: R$ 1.743 já saiu no decreto! Quanto sobra? 💰 #shorts",
+   "titulo_curto": "Salário mínimo de R$ 1.743: quanto aumenta?",
+   "descricao_yt": "O decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro foi publicado. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nEsse aumento vai ajudar o SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 24/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #salariominimo #economia #shorts",
+   "legenda": "O decreto do novo salário mínimo foi publicado: R$ 1.743 a partir de 1º de janeiro. Esse aumento vai ajudar o SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (24/12/2026).\n\n#plantaodotiao #salariominimo #economia #seubolso #2027",
+   "legenda_curta": "O salário mínimo vai a R$ 1.743 em janeiro. Isso vai ajudar o seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário mínimo",
+    "salário mínimo 2027",
+    "decreto",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Saiu o decreto: o salário mínimo vai para mil setecentos e quarenta e três reais em janeiro. Quanto isso muda no seu bolso?",
+     "tela": "Saiu o decreto: o salário mínimo vai para R$ 1.743 em janeiro. Quanto isso muda no seu bolso?"
+    },
+    {
+     "fala": "Hoje o mínimo é mil seiscentos e vinte e um reais. O aumento é de cento e vinte e dois reais por mês.",
+     "tela": "Hoje o mínimo é R$ 1.621. O aumento é de R$ 122 por mês."
+    },
+    {
+     "fala": "Em porcentagem, são sete vírgula cinco por cento a mais no seu salário.",
+     "tela": "Em porcentagem, são 7,5% a mais no seu salário."
+    },
+    {
+     "fala": "Se você conta por dia, o valor passa a ser cinquenta e oito reais e dez centavos por dia trabalhado.",
+     "tela": "Se você conta por dia, o valor passa a ser R$ 58,10 por dia trabalhado."
+    },
+    {
+     "fala": "E se conta por hora, numa jornada de quarenta e duas horas na semana, a hora vale oito reais e trinta centavos.",
+     "tela": "E se conta por hora, numa jornada de 42 horas na semana, a hora vale R$ 8,30."
+    },
+    {
+     "fala": "Agora presta atenção: o decreto vale a partir de primeiro de janeiro, e o dinheiro novo entra na folha do seu emprego.",
+     "tela": "Agora presta atenção: o decreto vale a partir de 1º de janeiro, e o dinheiro novo entra na folha do seu emprego."
+    },
+    {
+     "fala": "Esse aumento vai ajudar o seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Esse aumento vai ajudar o seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quanto dá por dia e por hora, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quanto dá por dia e por hora, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Saiu o *novo salário mínimo*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "o novo salário mínimo a partir de janeiro",
+     "cor": "verde"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo: antes e depois",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      },
+      {
+       "rotulo": "janeiro",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "R$ 122 a mais por mês!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Quanto sobe o mínimo",
+     "de": "R$ 1.621",
+     "para": "R$ 1.743",
+     "rotuloDe": "salário de hoje",
+     "rotuloPara": "a partir de janeiro",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 11,
+     "tipo": "numero",
+     "ate": 58.1,
+     "antes": "R$ ",
+     "depois": " por dia",
+     "rotulo": "valor do dia de trabalho",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quanto vale o seu tempo",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Por mês",
+       "valor": "R$ 1.743",
+       "ok": true,
+       "linha": 0,
+       "palavra": 9
+      },
+      {
+       "emoji": "☀️",
+       "t": "Por dia",
+       "valor": "R$ 58,10",
+       "ok": true,
+       "linha": 3,
+       "palavra": 11
+      },
+      {
+       "emoji": "⏱️",
+       "t": "Por hora",
+       "valor": "R$ 8,30",
+       "ok": true,
+       "linha": 4,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE O DECRETO DIZ",
+     "itens": [
+      {
+       "t": "Vale a partir de 1º de janeiro",
+       "ok": true,
+       "linha": 5,
+       "palavra": 5
+      },
+      {
+       "t": "Entra na folha do emprego",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Esse aumento vai ajudar o SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quanto dá por dia e por hora? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-conta-de-luz",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro"
+    ],
+    "trechos": [
+     "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros",
+     "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido",
+     "que torna menos necessário a geração de energia termelétrica, mais cara",
+     "a bandeira verde, que está em vigor desde outubro, permaneça acionada no mês de janeiro"
+    ]
+   },
+   "titulo_yt": "Conta de luz de janeiro: sem taxa extra! Mas até quando? ⚡ #shorts",
+   "titulo_curto": "Conta de luz em janeiro: sem taxa extra",
+   "descricao_yt": "A Aneel manteve a bandeira verde pelo quarto mês seguido: sem cobrança extra na conta de luz em janeiro. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nEssa notícia alivia o SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Aneel, 23/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #contadeluz #bandeiraverde #shorts",
+   "legenda": "A Aneel manteve a bandeira verde em janeiro: sem taxa extra na conta de luz pelo quarto mês seguido. Isso alivia o SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Aneel (23/12/2026).\n\n#plantaodotiao #contadeluz #bandeiraverde #aneel #seubolso",
+   "legenda_curta": "Conta de luz em janeiro: bandeira verde, sem taxa extra. Isso alivia o seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "conta de luz",
+    "bandeira verde",
+    "aneel",
+    "energia elétrica",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Boa notícia pro seu bolso: a conta de luz de janeiro vem sem taxa extra. É a bandeira verde de novo!",
+     "tela": "Boa notícia pro seu bolso: a conta de luz de janeiro vem sem taxa extra. É a bandeira verde de novo!"
+    },
+    {
+     "fala": "A Aneel manteve a bandeira verde pelo quarto mês seguido. Ela está valendo desde outubro.",
+     "tela": "A Aneel manteve a bandeira verde pelo quarto mês seguido. Ela está valendo desde outubro."
+    },
+    {
+     "fala": "Bandeira verde quer dizer que não tem cobrança extra na sua conta de energia.",
+     "tela": "Bandeira verde quer dizer que não tem cobrança extra na sua conta de energia."
+    },
+    {
+     "fala": "O motivo é que tem chuva e os reservatórios das hidrelétricas estão em bom nível, segundo a Aneel.",
+     "tela": "O motivo é que tem chuva e os reservatórios das hidrelétricas estão em bom nível, segundo a Aneel."
+    },
+    {
+     "fala": "Com isso, o país precisa menos das usinas termelétricas, que geram a energia mais cara.",
+     "tela": "Com isso, o país precisa menos das usinas termelétricas, que geram a energia mais cara."
+    },
+    {
+     "fala": "Resumindo: em janeiro, a sua conta de luz não leva acréscimo da bandeira tarifária.",
+     "tela": "Resumindo: em janeiro, a sua conta de luz não leva acréscimo da bandeira tarifária."
+    },
+    {
+     "fala": "Isso alivia o seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso alivia o seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como funcionam as cores das bandeiras, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como funcionam as cores das bandeiras, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta de luz *sem taxa extra* em janeiro",
+     "emoji": "⚡"
+    },
+    {
+     "linha": 0,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "*Bandeira verde* de novo!",
+     "emoji": "🟢"
+    },
+    {
+     "linha": 1,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "",
+     "depois": "º mês",
+     "rotulo": "seguido de bandeira verde",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "BANDEIRA VERDE",
+     "itens": [
+      {
+       "t": "Sem cobrança extra",
+       "ok": true,
+       "linha": 2,
+       "palavra": 6
+      },
+      {
+       "t": "Em vigor desde outubro",
+       "ok": true,
+       "linha": 1,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Por que ficou verde?",
+     "cards": [
+      {
+       "emoji": "🌧️",
+       "t": "Chuvas",
+       "valor": "em bom nível",
+       "ok": true,
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "emoji": "💧",
+       "t": "Reservatórios",
+       "valor": "bom nível",
+       "ok": true,
+       "linha": 3,
+       "palavra": 7
+      },
+      {
+       "emoji": "🔥",
+       "t": "Termelétricas",
+       "valor": "menos usadas",
+       "ok": true,
+       "linha": 4,
+       "palavra": 6
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "compara",
+     "titulo": "Que energia o país usa",
+     "de": "Hidrelétrica",
+     "para": "Termelétrica",
+     "rotuloDe": "mais barata",
+     "rotuloPara": "mais cara",
+     "ruim": true
+    },
+    {
+     "linha": 5,
+     "palavra": 3,
+     "tipo": "grafico",
+     "titulo": "Taxa extra na sua conta em janeiro",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "bandeira verde",
+       "valor": 0,
+       "txt": "R$ 0"
+      },
+      {
+       "rotulo": "com taxa extra",
+       "valor": 3,
+       "txt": "mais caro"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Janeiro sem acréscimo!",
+     "cor": "verde"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso alivia o SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como funcionam as cores? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
