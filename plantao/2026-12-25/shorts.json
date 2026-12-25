@@ -1,0 +1,152 @@
+{
+ "data": "2026-12-25",
+ "texto": "plantao-2026-12-25.txt",
+ "tela": [
+  "A conta de luz de janeiro vai vir com taxa extra? A Aneel acabou de decidir, e a resposta mexe direto no seu bolso.",
+  "A resposta é não. O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros.",
+  "A Aneel manteve a bandeira verde pelo quarto mês seguido. Ela está valendo desde outubro.",
+  "O motivo: as condições de geração de energia estão favoráveis no país. Com isso, é menos necessário ligar as usinas termelétricas, que são mais caras.",
+  "Quem explica é a própria agência: o volume de chuvas e o nível dos reservatórios das hidrelétricas permitem manter a bandeira verde.",
+  "Você acha que a sua conta de luz vai ficar mais leve? Comenta SIM ou NÃO!",
+  "E se quiser saber como funcionam as cores das bandeiras, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-25/fontes.md",
+ "shorts": [
+  {
+   "id": "01-conta-luz-janeiro",
+   "titulo": "Conta de luz em janeiro: vem taxa extra ou não? 💡 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta de luz em *janeiro*: tem taxa extra?",
+     "emoji": "💡"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "manchete",
+     "texto": "Bandeira *verde* em janeiro",
+     "emoji": "🟢"
+    },
+    {
+     "linha": 1,
+     "palavra": 10,
+     "tipo": "numero",
+     "ate": 0,
+     "antes": "R$ ",
+     "depois": " de taxa extra",
+     "rotulo": "cobrança extra na conta de luz em janeiro",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Bandeira verde: desde quando?",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Desde",
+       "valor": "outubro",
+       "ok": true,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "emoji": "🟢",
+       "t": "Seguida",
+       "valor": "quarto mês",
+       "ok": true,
+       "linha": 2,
+       "palavra": 6
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "POR QUE NÃO TEM TAXA EXTRA",
+     "itens": [
+      {
+       "t": "Geração de energia favorável",
+       "ok": true,
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "t": "Menos termelétrica, que é cara",
+       "ok": true,
+       "linha": 3,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "O que mantém a bandeira verde",
+     "cards": [
+      {
+       "emoji": "🌧️",
+       "t": "Chuvas",
+       "valor": "volume bom",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "💧",
+       "t": "Reservatórios",
+       "valor": "nível bom",
+       "ok": true,
+       "linha": 4,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Sua conta de luz vai ficar mais leve?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como funcionam as cores das bandeiras? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

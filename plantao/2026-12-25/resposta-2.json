@@ -1,0 +1,574 @@
+{
+ "shorts": [
+  {
+   "id": "01-salario-minimo-1743",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
+    ],
+    "trechos": [
+     "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
+     "Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10.",
+     "Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30.",
+     "Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro, será de R$ 8,72."
+    ]
+   },
+   "titulo_yt": "Salário mínimo de 1º de janeiro: R$ 1.743 e quanto sobe a sua hora 💰 #shorts",
+   "titulo_curto": "Novo salário mínimo: quanto sobe no seu bolso",
+   "descricao_yt": "O decreto do novo salário mínimo saiu: R$ 1.743 a partir de 1º de janeiro. Sem opinião de partido: só a conta do seu bolso.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 24/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #salariominimo #economia #shorts",
+   "legenda": "O novo salário mínimo será de R$ 1.743 a partir de 1º de janeiro. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (24/12/2026).\n\n#plantaodotiao #salariominimo #economia #seubolso",
+   "legenda_curta": "Novo salário mínimo: R$ 1.743 a partir de 1º de janeiro, um aumento de 7,5%. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário mínimo",
+    "novo salário mínimo",
+    "valor da hora",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Saiu o decreto: o novo salário mínimo vai ser de mil setecentos e quarenta e três reais. Quanto isso muda no seu bolso?",
+     "tela": "Saiu o decreto: o novo salário mínimo vai ser de R$ 1.743. Quanto isso muda no seu bolso?"
+    },
+    {
+     "fala": "Hoje o mínimo é mil seiscentos e vinte e um reais. O aumento é de cento e vinte e dois reais, ou seja, sete vírgula cinco por cento.",
+     "tela": "Hoje o mínimo é R$ 1.621. O aumento é de R$ 122, ou seja, 7,5%."
+    },
+    {
+     "fala": "Vale a partir do dia primeiro de janeiro. O decreto saiu em edição extra do Diário Oficial da União.",
+     "tela": "Vale a partir do dia 1º de janeiro. O decreto saiu em edição extra do Diário Oficial da União."
+    },
+    {
+     "fala": "Por dia, o mínimo vai corresponder a cinquenta e oito reais e dez centavos. É quanto vale um dia do seu trabalho.",
+     "tela": "Por dia, o mínimo vai corresponder a R$ 58,10. É quanto vale um dia do seu trabalho."
+    },
+    {
+     "fala": "E a sua hora? Na jornada de quarenta horas por semana, são oito reais e setenta e dois centavos. Na de quarenta e duas, oito reais e trinta.",
+     "tela": "E a sua hora? Na jornada de 40 horas por semana, são R$ 8,72. Na de 42, R$ 8,30."
+    },
+    {
+     "fala": "Esse aumento já cobre as suas contas? Comenta SIM ou NÃO!",
+     "tela": "Esse aumento já cobre as suas contas? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quanto vale a hora em cada jornada, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quanto vale a hora em cada jornada, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Saiu o *novo mínimo*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "salário mínimo a partir de janeiro",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo: antes e depois",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      },
+      {
+       "rotulo": "novo",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Mais R$ 122 por mês!",
+     "cor": "verde",
+     "modo": "barras"
+    },
+    {
+     "linha": 1,
+     "palavra": 13,
+     "tipo": "compara",
+     "titulo": "Reajuste do salário mínimo",
+     "de": "R$ 1.621",
+     "para": "R$ 1.743",
+     "rotuloDe": "mínimo atual",
+     "rotuloPara": "a partir de 1º de janeiro",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE SE SABE DO DECRETO",
+     "itens": [
+      {
+       "t": "Vale em 1º de janeiro",
+       "ok": true,
+       "linha": 2,
+       "palavra": 2
+      },
+      {
+       "t": "Edição extra do Diário Oficial",
+       "ok": true,
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "t": "Aumento de 7,5%",
+       "ok": true,
+       "linha": 1,
+       "palavra": 22
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 58.1,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "valor de um dia de trabalho",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quanto vale a sua hora",
+     "cards": [
+      {
+       "emoji": "⏱️",
+       "t": "40 horas por semana",
+       "valor": "R$ 8,72",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "🕐",
+       "t": "42 horas por semana",
+       "valor": "R$ 8,30",
+       "linha": 4,
+       "palavra": 20
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "O aumento cobre as suas contas?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 7,
+     "tipo": "pergunta",
+     "texto": "Quanto vale a hora em cada jornada? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 18,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-conta-luz-janeiro",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro"
+    ],
+    "trechos": [
+     "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido.",
+     "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros.",
+     "a manutenção da bandeira verde reflete as condições favoráveis de geração de energia no país, que torna menos necessário a geração de energia termelétrica, mais cara."
+    ]
+   },
+   "titulo_yt": "Conta de luz em janeiro: vem taxa extra ou não? 💡 #shorts",
+   "titulo_curto": "Conta de luz em janeiro: vem taxa extra?",
+   "descricao_yt": "A Aneel decidiu a bandeira da conta de luz de janeiro. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 23/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #contadeluz #bandeiraverde #shorts",
+   "legenda": "A Aneel manteve a bandeira verde em janeiro: sem taxa extra na conta de luz. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (23/12/2026).\n\n#plantaodotiao #contadeluz #bandeiraverde #seubolso",
+   "legenda_curta": "A Aneel manteve a bandeira verde em janeiro: sem taxa extra na conta de luz. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "conta de luz",
+    "bandeira verde",
+    "bandeira tarifária",
+    "aneel",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A conta de luz de janeiro vai vir com taxa extra? A Aneel acabou de decidir, e a resposta mexe direto no seu bolso.",
+     "tela": "A conta de luz de janeiro vai vir com taxa extra? A Aneel acabou de decidir, e a resposta mexe direto no seu bolso."
+    },
+    {
+     "fala": "A resposta é não. O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros.",
+     "tela": "A resposta é não. O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros."
+    },
+    {
+     "fala": "A Aneel manteve a bandeira verde pelo quarto mês seguido. Ela está valendo desde outubro.",
+     "tela": "A Aneel manteve a bandeira verde pelo quarto mês seguido. Ela está valendo desde outubro."
+    },
+    {
+     "fala": "O motivo: as condições de geração de energia estão favoráveis no país. Com isso, é menos necessário ligar as usinas termelétricas, que são mais caras.",
+     "tela": "O motivo: as condições de geração de energia estão favoráveis no país. Com isso, é menos necessário ligar as usinas termelétricas, que são mais caras."
+    },
+    {
+     "fala": "Quem explica é a própria agência: o volume de chuvas e o nível dos reservatórios das hidrelétricas permitem manter a bandeira verde.",
+     "tela": "Quem explica é a própria agência: o volume de chuvas e o nível dos reservatórios das hidrelétricas permitem manter a bandeira verde."
+    },
+    {
+     "fala": "Você acha que a sua conta de luz vai ficar mais leve? Comenta SIM ou NÃO!",
+     "tela": "Você acha que a sua conta de luz vai ficar mais leve? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como funcionam as cores das bandeiras, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como funcionam as cores das bandeiras, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Conta de luz em *janeiro*: tem taxa extra?",
+     "emoji": "💡"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "manchete",
+     "texto": "Bandeira *verde* em janeiro",
+     "emoji": "🟢"
+    },
+    {
+     "linha": 1,
+     "palavra": 10,
+     "tipo": "numero",
+     "ate": 0,
+     "antes": "R$ ",
+     "depois": " de taxa extra",
+     "rotulo": "cobrança extra na conta de luz em janeiro",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Bandeira verde: desde quando?",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Desde",
+       "valor": "outubro",
+       "ok": true,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "emoji": "🟢",
+       "t": "Seguida",
+       "valor": "quarto mês",
+       "ok": true,
+       "linha": 2,
+       "palavra": 6
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "POR QUE NÃO TEM TAXA EXTRA",
+     "itens": [
+      {
+       "t": "Geração de energia favorável",
+       "ok": true,
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "t": "Menos termelétrica, que é cara",
+       "ok": true,
+       "linha": 3,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "O que mantém a bandeira verde",
+     "cards": [
+      {
+       "emoji": "🌧️",
+       "t": "Chuvas",
+       "valor": "volume bom",
+       "ok": true,
+       "linha": 4,
+       "palavra": 9
+      },
+      {
+       "emoji": "💧",
+       "t": "Reservatórios",
+       "valor": "nível bom",
+       "ok": true,
+       "linha": 4,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Sua conta de luz vai ficar mais leve?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como funcionam as cores das bandeiras? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 22,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-bolsa-familia-calendario",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas"
+    ],
+    "trechos": [
+     "Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis.",
+     "Os pagamentos serão feitos a partir da terceira semana de cada mês.",
+     "As datas continuarão a ser atreladas ao Número de Identificação Social (NIS) dos responsáveis familiares.",
+     "Janeiro final 1 no dia 18/01"
+    ]
+   },
+   "titulo_yt": "Calendário do Bolsa Família: o pagamento vai mudar! 🚨 #shorts",
+   "titulo_curto": "Bolsa Família: o pagamento vai mudar",
+   "descricao_yt": "O governo divulgou as datas do Bolsa Família do ano que vem e o pagamento vai mudar. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 24/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #bolsafamilia #calendario #shorts",
+   "legenda": "O governo divulgou as datas do Bolsa Família do ano que vem: o pagamento será concentrado em quatro dias úteis. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (24/12/2026).\n\n#plantaodotiao #bolsafamilia #calendario #seubolso",
+   "legenda_curta": "Bolsa Família: o pagamento será concentrado em quatro dias úteis, e o primeiro dia é 18 de janeiro. Isso vai pesar no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "bolsa família",
+    "calendário bolsa família",
+    "datas de pagamento",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O pagamento do Bolsa Família vai mudar no ano que vem! O governo acabou de divulgar o calendário. Seu dinheiro vai cair mais cedo?",
+     "tela": "O pagamento do Bolsa Família vai mudar no ano que vem! O governo acabou de divulgar o calendário. Seu dinheiro vai cair mais cedo?"
+    },
+    {
+     "fala": "Em dois mil e vinte e seis, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, vão ficar concentrados em apenas quatro dias úteis.",
+     "tela": "Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, vão ficar concentrados em apenas quatro dias úteis."
+    },
+    {
+     "fala": "A mudança saiu em portaria publicada em edição extra do Diário Oficial, na quarta-feira.",
+     "tela": "A mudança saiu em portaria publicada em edição extra do Diário Oficial, na quarta-feira."
+    },
+    {
+     "fala": "Os pagamentos serão feitos a partir da terceira semana de cada mês. E as datas continuam atreladas ao NIS, o Número de Identificação Social.",
+     "tela": "Os pagamentos serão feitos a partir da terceira semana de cada mês. E as datas continuam atreladas ao NIS, o Número de Identificação Social."
+    },
+    {
+     "fala": "Segundo o Ministério do Desenvolvimento e Assistência Social, a ideia é agilizar: as famílias têm acesso ao benefício num intervalo menor de tempo.",
+     "tela": "Segundo o Ministério do Desenvolvimento e Assistência Social, a ideia é agilizar: as famílias têm acesso ao benefício num intervalo menor de tempo."
+    },
+    {
+     "fala": "Em janeiro, que é um período de transição, o final um recebe no dia dezoito e o final dois, no dia dezenove.",
+     "tela": "Em janeiro, que é um período de transição, o final 1 recebe no dia 18 e o final 2, no dia 19."
+    },
+    {
+     "fala": "Essa mudança ajuda a sua conta fechar? Comenta SIM ou NÃO! E se quiser saber o calendário completo, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Essa mudança ajuda a sua conta fechar? Comenta SIM ou NÃO! E se quiser saber o calendário completo, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Bolsa Família *muda* no ano que vem",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "O dinheiro vai cair *mais cedo*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Dias úteis para pagar o Bolsa Família",
+     "barras": [
+      {
+       "rotulo": "2026",
+       "valor": 10,
+       "txt": "dez dias"
+      },
+      {
+       "rotulo": "ano que vem",
+       "valor": 4,
+       "txt": "quatro dias"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Só quatro dias úteis!",
+     "cor": "verde",
+     "modo": "barras"
+    },
+    {
+     "linha": 1,
+     "palavra": 20,
+     "tipo": "compara",
+     "titulo": "Dias úteis de pagamento por mês",
+     "de": "dez dias",
+     "para": "quatro dias",
+     "rotuloDe": "em 2026",
+     "rotuloPara": "no ano que vem",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "COMO FOI A MUDANÇA",
+     "itens": [
+      {
+       "t": "Portaria em edição extra",
+       "ok": true,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "t": "Saiu na quarta-feira",
+       "ok": true,
+       "linha": 2,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que continua e o que muda",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Quando",
+       "valor": "3ª semana",
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🔢",
+       "t": "Data por NIS",
+       "valor": "continua",
+       "ok": true,
+       "linha": 3,
+       "palavra": 17
+      },
+      {
+       "emoji": "⏱️",
+       "t": "Dias de repasse",
+       "valor": "só quatro",
+       "ok": true,
+       "linha": 1,
+       "palavra": 22
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 13,
+     "tipo": "numero",
+     "ate": 18,
+     "antes": "dia ",
+     "depois": " de janeiro",
+     "rotulo": "pagamento do final 1 do NIS",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "A mudança ajuda a sua conta fechar?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 12,
+     "tipo": "pergunta",
+     "texto": "Calendário completo? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 26,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
