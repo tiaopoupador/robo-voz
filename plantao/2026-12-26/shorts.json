@@ -1,0 +1,180 @@
+{
+ "data": "2026-12-26",
+ "texto": "plantao-2026-12-26.txt",
+ "tela": [
+  "O salário mínimo vai para R$ 1.743 em janeiro. Quanto isso sobra a mais no seu bolso?",
+  "O decreto saiu no Diário Oficial. Hoje o mínimo é R$ 1.621.",
+  "São R$ 122 a mais por mês. Isso dá 7,5% de aumento.",
+  "Quem conta o dia de trabalho: o valor diário passa a ser R$ 58,10.",
+  "E a hora? Na jornada de 42 horas por semana, são R$ 8,30 por hora.",
+  "Já na jornada de 40 horas por semana, o limite máximo desde 16 de dezembro, a hora vale R$ 8,72.",
+  "Isso vai ajudar no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber a conta da hora, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-26/fontes.md",
+ "shorts": [
+  {
+   "id": "01-salario-minimo-1743",
+   "titulo": "Salário mínimo de R$ 1.743: quanto você ganha a mais? 💰 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Salário mínimo vai a *R$ 1.743*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "o novo salário mínimo em janeiro",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O decreto já saiu no *Diário Oficial*",
+     "emoji": "📜"
+    },
+    {
+     "linha": 1,
+     "palavra": 9,
+     "tipo": "compara",
+     "titulo": "Salário mínimo por mês",
+     "de": "R$ 1.621",
+     "para": "R$ 1.743",
+     "rotuloDe": "hoje",
+     "rotuloPara": "a partir de janeiro",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo por mês",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      },
+      {
+       "rotulo": "janeiro",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "R$ 122 a mais!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 13,
+     "tipo": "numero",
+     "ate": 7.5,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "de aumento no salário mínimo",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 3,
+     "palavra": 11,
+     "tipo": "manchete",
+     "texto": "Cada dia de trabalho vale *R$ 58,10*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quanto vale a sua hora?",
+     "cards": [
+      {
+       "emoji": "⏰",
+       "t": "42 horas por semana",
+       "valor": "R$ 8,30",
+       "ok": true,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "emoji": "🕘",
+       "t": "40 horas por semana",
+       "valor": "R$ 8,72",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "VALOR DA HORA",
+     "itens": [
+      {
+       "t": "42 horas: R$ 8,30",
+       "ok": true,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "t": "40 horas: R$ 8,72",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai ajudar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 3,
+     "tipo": "pergunta",
+     "texto": "A conta da hora? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 13,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

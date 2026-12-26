@@ -1,0 +1,614 @@
+{
+ "shorts": [
+  {
+   "id": "01-salario-minimo-1743",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
+    ],
+    "trechos": [
+     "fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro",
+     "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%",
+     "o valor diário do salário mínimo corresponderá a R$ 58,10",
+     "Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30",
+     "Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro, será de R$ 8,72"
+    ]
+   },
+   "titulo_yt": "Salário mínimo de R$ 1.743: quanto você ganha a mais? 💰 #shorts",
+   "titulo_curto": "Salário mínimo de R$ 1.743: quanto sobe?",
+   "descricao_yt": "O decreto do salário mínimo de R$ 1.743 foi publicado. Quanto sobe no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai ajudar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 24/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #salariominimo #economia #shorts",
+   "legenda": "O salário mínimo vai para R$ 1.743 em janeiro. Isso vai ajudar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (24/12/2026).\n\n#plantaodotiao #salariominimo #economia #seubolso",
+   "legenda_curta": "O salário mínimo vai para R$ 1.743 em janeiro. Isso vai ajudar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário mínimo",
+    "salário mínimo 2027",
+    "aumento",
+    "economia",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O salário mínimo vai para mil setecentos e quarenta e três reais em janeiro. Quanto isso sobra a mais no seu bolso?",
+     "tela": "O salário mínimo vai para R$ 1.743 em janeiro. Quanto isso sobra a mais no seu bolso?"
+    },
+    {
+     "fala": "O decreto saiu no Diário Oficial. Hoje o mínimo é mil seiscentos e vinte e um reais.",
+     "tela": "O decreto saiu no Diário Oficial. Hoje o mínimo é R$ 1.621."
+    },
+    {
+     "fala": "São cento e vinte e dois reais a mais por mês. Isso dá sete vírgula cinco por cento de aumento.",
+     "tela": "São R$ 122 a mais por mês. Isso dá 7,5% de aumento."
+    },
+    {
+     "fala": "Quem conta o dia de trabalho: o valor diário passa a ser cinquenta e oito reais e dez centavos.",
+     "tela": "Quem conta o dia de trabalho: o valor diário passa a ser R$ 58,10."
+    },
+    {
+     "fala": "E a hora? Na jornada de quarenta e duas horas por semana, são oito reais e trinta centavos por hora.",
+     "tela": "E a hora? Na jornada de 42 horas por semana, são R$ 8,30 por hora."
+    },
+    {
+     "fala": "Já na jornada de quarenta horas por semana, o limite máximo desde dezesseis de dezembro, a hora vale oito reais e setenta e dois centavos.",
+     "tela": "Já na jornada de 40 horas por semana, o limite máximo desde 16 de dezembro, a hora vale R$ 8,72."
+    },
+    {
+     "fala": "Isso vai ajudar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai ajudar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber a conta da hora, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber a conta da hora, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Salário mínimo vai a *R$ 1.743*",
+     "emoji": "💰"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "o novo salário mínimo em janeiro",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O decreto já saiu no *Diário Oficial*",
+     "emoji": "📜"
+    },
+    {
+     "linha": 1,
+     "palavra": 9,
+     "tipo": "compara",
+     "titulo": "Salário mínimo por mês",
+     "de": "R$ 1.621",
+     "para": "R$ 1.743",
+     "rotuloDe": "hoje",
+     "rotuloPara": "a partir de janeiro",
+     "ruim": false
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo por mês",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      },
+      {
+       "rotulo": "janeiro",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "R$ 122 a mais!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 13,
+     "tipo": "numero",
+     "ate": 7.5,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "de aumento no salário mínimo",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 58.1,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "o valor de cada dia de trabalho",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quanto vale a sua hora?",
+     "cards": [
+      {
+       "emoji": "⏰",
+       "t": "42 horas por semana",
+       "valor": "R$ 8,30",
+       "ok": true,
+       "linha": 4,
+       "palavra": 6
+      },
+      {
+       "emoji": "🕘",
+       "t": "40 horas por semana",
+       "valor": "R$ 8,72",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "VALOR DA HORA",
+     "itens": [
+      {
+       "t": "42 horas: R$ 8,30",
+       "ok": true,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "t": "40 horas: R$ 8,72",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai ajudar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 3,
+     "tipo": "pergunta",
+     "texto": "A conta da hora? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 13,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-bolsa-familia-calendario-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas"
+    ],
+    "trechos": [
+     "Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis",
+     "Os pagamentos serão feitos a partir da terceira semana de cada mês",
+     "As datas continuarão a ser atreladas ao Número de Identificação Social (NIS)",
+     "Janeiro final 1 no dia 18/01 final 2 no dia 19/01 final 3 no dia 20/01"
+    ]
+   },
+   "titulo_yt": "Bolsa Família 2027: pagamento em 4 dias. Seu dia mudou? 🚨 #shorts",
+   "titulo_curto": "Bolsa Família 2027: pagamento em 4 dias",
+   "descricao_yt": "O governo divulgou o calendário do Bolsa Família 2027, com pagamento concentrado em quatro dias úteis. O que muda para quem recebe, sem opinião de partido: só a conta.\n\nO seu dia de receber mudou? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 24/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #bolsafamilia #calendario #shorts",
+   "legenda": "O Bolsa Família de 2027 será pago em apenas quatro dias úteis por mês. O seu dia de receber mudou?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (24/12/2026).\n\n#plantaodotiao #bolsafamilia #calendario #seubolso",
+   "legenda_curta": "O Bolsa Família de 2027 será pago em apenas quatro dias úteis por mês. O seu dia mudou? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "bolsa família",
+    "bolsa família 2027",
+    "calendário",
+    "nis",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Bolsa Família vai mudar em dois mil e vinte e sete: o pagamento inteiro sai em apenas quatro dias úteis. O seu dia de receber mudou?",
+     "tela": "O Bolsa Família vai mudar em 2027: o pagamento inteiro sai em apenas 4 dias úteis. O seu dia de receber mudou?"
+    },
+    {
+     "fala": "Em dois mil e vinte e seis, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, serão só quatro.",
+     "tela": "Em 2026, os repasses foram feitos ao longo de 10 dias úteis. No ano que vem, serão só 4."
+    },
+    {
+     "fala": "A mudança saiu numa portaria publicada em edição extra do Diário Oficial na quarta-feira.",
+     "tela": "A mudança saiu numa portaria publicada em edição extra do Diário Oficial na quarta-feira."
+    },
+    {
+     "fala": "Os pagamentos começam na terceira semana de cada mês, e o dia continua ligado ao final do seu NIS.",
+     "tela": "Os pagamentos começam na 3ª semana de cada mês, e o dia continua ligado ao final do seu NIS."
+    },
+    {
+     "fala": "Em janeiro, por exemplo, quem tem NIS final um recebe no dia dezoito. Final dois, dia dezenove. Final três, dia vinte.",
+     "tela": "Em janeiro, por exemplo, quem tem NIS final 1 recebe no dia 18. Final 2, dia 19. Final 3, dia 20."
+    },
+    {
+     "fala": "O objetivo, segundo o ministério, é a família ter o dinheiro em menos tempo. Isso muda a sua rotina?",
+     "tela": "O objetivo, segundo o ministério, é a família ter o dinheiro em menos tempo. Isso muda a sua rotina?"
+    },
+    {
+     "fala": "Comenta SIM ou NÃO! E se quiser saber os outros finais de NIS, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Comenta SIM ou NÃO! E se quiser saber os outros finais de NIS, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Bolsa Família* muda em 2027",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 10,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "só ",
+     "depois": " dias úteis",
+     "rotulo": "para pagar todo mundo, por mês",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Dias úteis para pagar o Bolsa Família",
+     "barras": [
+      {
+       "rotulo": "2026",
+       "valor": 10,
+       "txt": "10 dias"
+      },
+      {
+       "rotulo": "2027",
+       "valor": 4,
+       "txt": "4 dias"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Bem menos dias!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "A portaria saiu no *Diário Oficial*",
+     "emoji": "📜"
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Como funciona em 2027",
+     "cards": [
+      {
+       "emoji": "📅",
+       "t": "Começa",
+       "valor": "3ª semana",
+       "ok": true,
+       "linha": 3,
+       "palavra": 2
+      },
+      {
+       "emoji": "🔢",
+       "t": "Seu dia",
+       "valor": "final do NIS",
+       "linha": 3,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "JANEIRO, PELO FINAL DO NIS",
+     "itens": [
+      {
+       "t": "Final 1: dia 18",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "t": "Final 2: dia 19",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      },
+      {
+       "t": "Final 3: dia 20",
+       "ok": true,
+       "linha": 4,
+       "palavra": 18
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Dias úteis de pagamento por mês",
+     "de": "10",
+     "para": "4",
+     "rotuloDe": "em 2026",
+     "rotuloPara": "em 2027",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 13,
+     "tipo": "pergunta",
+     "texto": "Isso muda a SUA rotina?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Os outros finais de NIS? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-perdao-divida-mei",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+    ],
+    "trechos": [
+     "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação",
+     "O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes",
+     "Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026",
+     "Juros e multas também serão abatidos",
+     "basta acessar a página Regularize e verificar se o código de receita 1573 consta no extrato detalhado",
+     "A PGFN recomenda que o contribuinte aguarde até 10 de janeiro para consultar se o saldo foi zerado no portal"
+    ]
+   },
+   "titulo_yt": "Perdão da dívida do MEI: o seu débito vai ser zerado? 🚨 #shorts",
+   "titulo_curto": "Perdão da dívida do MEI: o seu vai ser zerado?",
+   "descricao_yt": "O perdão das dívidas previdenciárias do MEI começa em 1º de janeiro de 2027. Quem é atingido e como conferir, sem opinião de partido: só a conta.\n\nVocê é MEI e tem dívida? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 25/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #mei #perdaodedivida #shorts",
+   "legenda": "O perdão das dívidas previdenciárias do MEI começa em 1º de janeiro de 2027. Você tem dívida de MEI?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (25/12/2026).\n\n#plantaodotiao #mei #perdaodedivida #seubolso",
+   "legenda_curta": "O perdão das dívidas do MEI com o INSS começa em 1º de janeiro. Você tem dívida de MEI? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "mei",
+    "perdão de dívidas",
+    "dívida mei",
+    "inss",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Quase quatro milhões de MEIs vão ter dívida zerada em janeiro. Você é um deles?",
+     "tela": "Quase 4 milhões de MEIs vão ter dívida zerada em janeiro. Você é um deles?"
+    },
+    {
+     "fala": "É o perdão das dívidas do MEI com o INSS. Vai ser automático e gratuito, sem precisar pedir nada.",
+     "tela": "É o perdão das dívidas do MEI com o INSS. Vai ser automático e gratuito, sem precisar pedir nada."
+    },
+    {
+     "fala": "O cancelamento começa em primeiro de janeiro de dois mil e vinte e sete e atinge cerca de quatro milhões de contribuintes.",
+     "tela": "O cancelamento começa em 1º de janeiro de 2027 e atinge cerca de 4 milhões de contribuintes."
+    },
+    {
+     "fala": "Entram os débitos com o INSS vencidos até treze de outubro de dois mil e vinte e seis. Juros e multas também são abatidos.",
+     "tela": "Entram os débitos com o INSS vencidos até 13 de outubro de 2026. Juros e multas também são abatidos."
+    },
+    {
+     "fala": "Para conferir, entra na página Regularize e procura o código de receita mil quinhentos e setenta e três no extrato detalhado.",
+     "tela": "Para conferir, entra na página Regularize e procura o código de receita 1573 no extrato detalhado."
+    },
+    {
+     "fala": "A Procuradoria recomenda esperar até dez de janeiro para ver o saldo zerado no portal.",
+     "tela": "A Procuradoria recomenda esperar até 10 de janeiro para ver o saldo zerado no portal."
+    },
+    {
+     "fala": "Você tem dívida de MEI? Comenta SIM ou NÃO!",
+     "tela": "Você tem dívida de MEI? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber onde consultar as dívidas que a Receita administra, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber onde consultar as dívidas que a Receita administra, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dívida do *MEI* vai ser zerada",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 1,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "quase ",
+     "depois": " milhões",
+     "rotulo": "de MEIs com a dívida zerada",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O PERDÃO DO MEI",
+     "itens": [
+      {
+       "t": "Automático",
+       "ok": true,
+       "linha": 1,
+       "palavra": 7
+      },
+      {
+       "t": "Gratuito",
+       "ok": true,
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "t": "Sem pedir nada",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Começa em *1º de janeiro*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que entra no perdão",
+     "cards": [
+      {
+       "emoji": "🧾",
+       "t": "Débitos com o INSS",
+       "valor": "zerados",
+       "ok": true,
+       "linha": 3,
+       "palavra": 0
+      },
+      {
+       "emoji": "📉",
+       "t": "Juros e multas",
+       "valor": "abatidos",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "cards",
+     "titulo": "Como conferir",
+     "cards": [
+      {
+       "emoji": "🔎",
+       "t": "Página Regularize",
+       "valor": "extrato",
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "emoji": "🔢",
+       "t": "Código de receita",
+       "valor": "1573",
+       "linha": 4,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Quando ver o saldo zerado",
+     "de": "1º de janeiro",
+     "para": "10 de janeiro",
+     "rotuloDe": "começa o perdão",
+     "rotuloPara": "hora de consultar",
+     "ruim": false
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você tem dívida de MEI?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Onde consultar as da Receita? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 23,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
