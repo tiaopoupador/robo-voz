@@ -1,0 +1,578 @@
+{
+ "shorts": [
+  {
+   "id": "01-bolsa-familia-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas"
+    ],
+    "trechos": [
+     "Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis.",
+     "Os pagamentos serão feitos a partir da terceira semana de cada mês.",
+     "As datas continuarão a ser atreladas ao Número de Identificação Social (NIS) dos responsáveis familiares."
+    ]
+   },
+   "titulo_yt": "Bolsa Família 2027: o pagamento mudou, veja quando você recebe 🚨 #shorts",
+   "titulo_curto": "Bolsa Família 2027: o pagamento mudou",
+   "descricao_yt": "O governo mudou o calendário do Bolsa Família em 2027: o pagamento vai acabar em quatro dias úteis. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê recebe Bolsa Família? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Ministério do Desenvolvimento e Assistência Social, 24/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #bolsafamilia #calendario #shorts",
+   "legenda": "O pagamento do Bolsa Família em 2027 vai acabar em quatro dias úteis, e não mais em dez. Você recebe Bolsa Família?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (24/12/2026).\n\n#plantaodotiao #bolsafamilia #calendario #seubolso #economia",
+   "legenda_curta": "O Bolsa Família em 2027 vai ser pago em apenas quatro dias úteis, e não mais em dez. Você recebe? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "bolsa família",
+    "bolsa família 2027",
+    "calendário",
+    "nis",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Bolsa Família mudou de data! Em dois mil e vinte e sete, o pagamento vai acabar em apenas quatro dias úteis. E o seu dia, será que mudou?",
+     "tela": "O Bolsa Família mudou de data! Em 2027, o pagamento vai acabar em apenas 4 dias úteis. E o seu dia, será que mudou?"
+    },
+    {
+     "fala": "Em dois mil e vinte e seis, o governo pagava ao longo de dez dias úteis. Agora vai concentrar tudo em quatro dias.",
+     "tela": "Em 2026, o governo pagava ao longo de 10 dias úteis. Agora vai concentrar tudo em 4 dias."
+    },
+    {
+     "fala": "A mudança saiu numa portaria publicada em edição extra do Diário Oficial, na quarta-feira.",
+     "tela": "A mudança saiu numa portaria publicada em edição extra do Diário Oficial, na quarta-feira."
+    },
+    {
+     "fala": "Os pagamentos vão começar na terceira semana de cada mês. E a regra continua a mesma: a data depende do final do seu NIS.",
+     "tela": "Os pagamentos vão começar na 3ª semana de cada mês. E a regra continua a mesma: a data depende do final do seu NIS."
+    },
+    {
+     "fala": "Segundo o Ministério do Desenvolvimento e Assistência Social, a ideia é o dinheiro chegar mais rápido na mão das famílias.",
+     "tela": "Segundo o Ministério do Desenvolvimento e Assistência Social, a ideia é o dinheiro chegar mais rápido na mão das famílias."
+    },
+    {
+     "fala": "Você recebe Bolsa Família? Comenta SIM ou NÃO! E se quiser saber o dia de janeiro de cada final de NIS, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Você recebe Bolsa Família? Comenta SIM ou NÃO! E se quiser saber o dia de janeiro de cada final de NIS, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Bolsa Família* mudou de data",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "só ",
+     "depois": " dias úteis",
+     "rotulo": "para pagar todo mundo em 2027",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 19,
+     "tipo": "manchete",
+     "texto": "E o *SEU DIA* mudou?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Dias úteis para pagar o Bolsa Família",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "2026",
+       "valor": 10,
+       "txt": "10 dias"
+      },
+      {
+       "rotulo": "2027",
+       "valor": 4,
+       "txt": "4 dias"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Bem mais rápido!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "manchete",
+     "texto": "Portaria no *Diário Oficial*",
+     "emoji": "📰"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "COMO VAI SER EM 2027",
+     "itens": [
+      {
+       "t": "Começa na 3ª semana do mês",
+       "ok": true,
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "t": "Pago em 4 dias úteis",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "t": "Data pelo final do NIS",
+       "ok": true,
+       "linha": 3,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Por que mudar?",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Governo",
+       "valor": "paga em 4 dias",
+       "linha": 4,
+       "palavra": 8
+      },
+      {
+       "emoji": "👨‍👩‍👧",
+       "t": "Famílias",
+       "valor": "dinheiro mais rápido",
+       "ok": true,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você recebe Bolsa Família?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "O dia de cada final de NIS? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-perdao-mei",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+    ],
+    "trechos": [
+     "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação.",
+     "O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes",
+     "Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026.",
+     "Juros e multas também serão abatidos.",
+     "basta acessar a página Regularize e verificar se o código de receita 1573 consta no extrato detalhado",
+     "A PGFN recomenda que o contribuinte aguarde até 10 de janeiro para consultar se o saldo foi zerado no portal."
+    ]
+   },
+   "titulo_yt": "Perdão de dívida do MEI: a sua vai ser zerada? 🚨 #shorts",
+   "titulo_curto": "Perdão de dívida do MEI: a sua vai ser zerada?",
+   "descricao_yt": "A dívida do MEI com o INSS vai ser perdoada a partir de 1º de janeiro de 2027. Veja quem entra, o que é zerado e onde conferir, sem opinião de partido: só a conta.\n\nVocê é MEI e tem dívida? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional, 25/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #mei #perdaodedividas #shorts",
+   "legenda": "A dívida do MEI com o INSS vai ser zerada a partir de 1º de janeiro de 2027, sem precisar pedir nada. Você é MEI e tem dívida?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (25/12/2026).\n\n#plantaodotiao #mei #perdaodedividas #seubolso #economia",
+   "legenda_curta": "A dívida do MEI com o INSS vai ser zerada a partir de 1º de janeiro, sem precisar pedir. Você é MEI e tem dívida? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "mei",
+    "perdão de dívidas",
+    "dívida mei",
+    "inss",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Quase quatro milhões de MEIs vão ter a dívida com o INSS zerada a partir de primeiro de janeiro! A sua entra nessa conta?",
+     "tela": "Quase 4 milhões de MEIs vão ter a dívida com o INSS zerada a partir de 1º de janeiro! A sua entra nessa conta?"
+    },
+    {
+     "fala": "O perdão é automático e gratuito. Você não precisa pedir nada, nem pagar ninguém para fazer isso.",
+     "tela": "O perdão é automático e gratuito. Você não precisa pedir nada, nem pagar ninguém para fazer isso."
+    },
+    {
+     "fala": "Entram os débitos com o INSS vencidos até treze de outubro de dois mil e vinte e seis. Juros e multas também são abatidos.",
+     "tela": "Entram os débitos com o INSS vencidos até 13 de outubro de 2026. Juros e multas também são abatidos."
+    },
+    {
+     "fala": "Para conferir uma dívida inscrita na Dívida Ativa da União, entra na página Regularize e procura o código de receita mil quinhentos e setenta e três.",
+     "tela": "Para conferir uma dívida inscrita na Dívida Ativa da União, entra na página Regularize e procura o código de receita 1573."
+    },
+    {
+     "fala": "A Procuradoria-Geral da Fazenda Nacional recomenda esperar até dez de janeiro para ver se o saldo foi zerado.",
+     "tela": "A Procuradoria-Geral da Fazenda Nacional recomenda esperar até 10 de janeiro para ver se o saldo foi zerado."
+    },
+    {
+     "fala": "Você é MEI e tem dívida? Comenta SIM ou NÃO! E se quiser saber como conferir as dívidas que não estão na Dívida Ativa, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Você é MEI e tem dívida? Comenta SIM ou NÃO! E se quiser saber como conferir as dívidas que não estão na Dívida Ativa, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Dívida do MEI* vai ser zerada",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 1,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "quase ",
+     "depois": " milhões",
+     "rotulo": "de MEIs com a dívida do INSS zerada",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "A *SUA* dívida entra?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O PERDÃO É",
+     "itens": [
+      {
+       "t": "Automático",
+       "ok": true,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "t": "Gratuito",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "t": "Sem precisar pedir",
+       "ok": true,
+       "linha": 1,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que é zerado",
+     "cards": [
+      {
+       "emoji": "🏛️",
+       "t": "Dívida com o INSS",
+       "valor": "até 13/10/2026",
+       "ok": true,
+       "linha": 2,
+       "palavra": 2
+      },
+      {
+       "emoji": "💸",
+       "t": "Juros e multas",
+       "valor": "também saem",
+       "ok": true,
+       "linha": 2,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Como conferir no Regularize",
+     "de": "Código 1573",
+     "para": "Está no extrato?",
+     "rotuloDe": "procure este código",
+     "rotuloPara": "então sua dívida entra",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Espere até *10 de janeiro*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você é MEI e tem dívida?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como conferir as outras dívidas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-troca-presentes-natal",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas"
+    ],
+    "trechos": [
+     "O consumidor também deve guardar a nota fiscal, recibos, termos de garantia e manter a etiqueta do produto intacta.",
+     "Nas compras de bens duráveis, como eletrodomésticos, o consumidor tem o prazo de 90 dias para comunicar a falha ao vendedor.",
+     "Para bens não duráveis, como cosméticos, o prazo é de 30 dias.",
+     "Caso o problema não seja solucionado dentro de 30 dias após a reclamação, o consumidor tem direito à troca, à devolução do valor ou ao abatimento do preço."
+    ]
+   },
+   "titulo_yt": "Presente de Natal com defeito? Veja seu prazo para trocar 🎁 #shorts",
+   "titulo_curto": "Presente de Natal com defeito: o prazo para trocar",
+   "descricao_yt": "Ganhou presente com defeito no Natal? Veja os prazos do Código de Defesa do Consumidor, sem opinião de partido: só a conta.\n\nVocê já trocou o seu presente? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com base no Código de Defesa do Consumidor, 25/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #consumidor #trocadepresente #shorts",
+   "legenda": "Presente de Natal com defeito: você tem 90 dias para eletrodoméstico e 30 dias para cosmético. Já trocou o seu?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (25/12/2026).\n\n#plantaodotiao #consumidor #trocadepresente #seubolso #natal",
+   "legenda_curta": "Presente de Natal com defeito: 90 dias para eletrodoméstico, 30 dias para cosmético. Já trocou o seu? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "troca de presente",
+    "direito do consumidor",
+    "código de defesa do consumidor",
+    "natal",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Ganhou presente de Natal com defeito? Calma, que você tem prazo para reclamar, e ele muda de acordo com o produto!",
+     "tela": "Ganhou presente de Natal com defeito? Calma, que você tem prazo para reclamar, e ele muda de acordo com o produto!"
+    },
+    {
+     "fala": "Se for eletrodoméstico, que é um bem durável, são noventa dias para avisar a loja da falha.",
+     "tela": "Se for eletrodoméstico, que é um bem durável, são 90 dias para avisar a loja da falha."
+    },
+    {
+     "fala": "Se for cosmético, que não é durável, o prazo cai para trinta dias.",
+     "tela": "Se for cosmético, que não é durável, o prazo cai para 30 dias."
+    },
+    {
+     "fala": "E se a loja não resolver em trinta dias depois da sua reclamação, você pode pedir a troca, o dinheiro de volta ou um desconto no preço.",
+     "tela": "E se a loja não resolver em 30 dias depois da sua reclamação, você pode pedir a troca, o dinheiro de volta ou um desconto no preço."
+    },
+    {
+     "fala": "Guarda a nota fiscal, os recibos e o termo de garantia, e não tira a etiqueta do produto. Sem isso, a loja complica.",
+     "tela": "Guarda a nota fiscal, os recibos e o termo de garantia, e não tira a etiqueta do produto. Sem isso, a loja complica."
+    },
+    {
+     "fala": "Você já trocou o seu presente? Comenta SIM ou NÃO! E se quiser saber a regra para quem comprou pela internet, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Você já trocou o seu presente? Comenta SIM ou NÃO! E se quiser saber a regra para quem comprou pela internet, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Presente com *defeito*?",
+     "emoji": "🎁"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "O *prazo* muda por produto",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Prazo para avisar a loja do defeito",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "Cosmético",
+       "valor": 30,
+       "txt": "30 dias"
+      },
+      {
+       "rotulo": "Eletrodoméstico",
+       "valor": 90,
+       "txt": "90 dias"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Três vezes mais tempo!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Prazo para reclamar do defeito",
+     "de": "30 dias",
+     "para": "90 dias",
+     "rotuloDe": "não durável (cosmético)",
+     "rotuloPara": "durável (eletrodoméstico)",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 30,
+     "antes": "",
+     "depois": " dias",
+     "rotulo": "para a loja resolver depois da reclamação",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 18,
+     "tipo": "cards",
+     "titulo": "Se não resolver, você escolhe",
+     "cards": [
+      {
+       "emoji": "🔄",
+       "t": "Troca",
+       "valor": "do produto",
+       "ok": true,
+       "linha": 3,
+       "palavra": 18
+      },
+      {
+       "emoji": "💵",
+       "t": "Dinheiro de volta",
+       "valor": "valor pago",
+       "ok": true,
+       "linha": 3,
+       "palavra": 22
+      },
+      {
+       "emoji": "🏷️",
+       "t": "Desconto",
+       "valor": "no preço",
+       "ok": true,
+       "linha": 3,
+       "palavra": 29
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "GUARDE SEMPRE",
+     "itens": [
+      {
+       "t": "Nota fiscal",
+       "ok": true,
+       "linha": 4,
+       "palavra": 1
+      },
+      {
+       "t": "Recibos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "t": "Termo de garantia",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "t": "Etiqueta intacta",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já trocou o seu presente?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "E quem comprou pela internet? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}

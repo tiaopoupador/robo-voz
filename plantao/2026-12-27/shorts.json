@@ -1,0 +1,180 @@
+{
+ "data": "2026-12-27",
+ "texto": "plantao-2026-12-27.txt",
+ "tela": [
+  "Ganhou presente de Natal com defeito? Calma, que você tem prazo para reclamar, e ele muda de acordo com o produto!",
+  "Se for eletrodoméstico, que é um bem durável, são 90 dias para avisar a loja da falha.",
+  "Se for cosmético, que não é durável, o prazo cai para 30 dias.",
+  "E se a loja não resolver em 30 dias depois da sua reclamação, você pode pedir a troca, o dinheiro de volta ou um desconto no preço.",
+  "Guarda a nota fiscal, os recibos e o termo de garantia, e não tira a etiqueta do produto. Sem isso, a loja complica.",
+  "Você já trocou o seu presente? Comenta SIM ou NÃO! E se quiser saber a regra para quem comprou pela internet, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-27/fontes.md",
+ "shorts": [
+  {
+   "id": "01-troca-presentes-natal",
+   "titulo": "Presente de Natal com defeito? Veja seu prazo para trocar 🎁 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Presente com *defeito*?",
+     "emoji": "🎁"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "O *prazo* muda por produto",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Prazo para avisar a loja do defeito",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "Cosmético",
+       "valor": 30,
+       "txt": "30 dias"
+      },
+      {
+       "rotulo": "Eletrodoméstico",
+       "valor": 90,
+       "txt": "90 dias"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Três vezes mais tempo!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Prazo para reclamar do defeito",
+     "de": "30 dias",
+     "para": "90 dias",
+     "rotuloDe": "não durável (cosmético)",
+     "rotuloPara": "durável (eletrodoméstico)",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 30,
+     "antes": "",
+     "depois": " dias",
+     "rotulo": "para a loja resolver depois da reclamação",
+     "cor": "vermelho",
+     "casas": 0
+    },
+    {
+     "linha": 3,
+     "palavra": 18,
+     "tipo": "cards",
+     "titulo": "Se não resolver, você escolhe",
+     "cards": [
+      {
+       "emoji": "🔄",
+       "t": "Troca",
+       "valor": "do produto",
+       "ok": true,
+       "linha": 3,
+       "palavra": 18
+      },
+      {
+       "emoji": "💵",
+       "t": "Dinheiro de volta",
+       "valor": "valor pago",
+       "ok": true,
+       "linha": 3,
+       "palavra": 22
+      },
+      {
+       "emoji": "🏷️",
+       "t": "Desconto",
+       "valor": "no preço",
+       "ok": true,
+       "linha": 3,
+       "palavra": 29
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "GUARDE SEMPRE",
+     "itens": [
+      {
+       "t": "Nota fiscal",
+       "ok": true,
+       "linha": 4,
+       "palavra": 1
+      },
+      {
+       "t": "Recibos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "t": "Termo de garantia",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "t": "Etiqueta intacta",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já trocou o seu presente?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "E quem comprou pela internet? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}
