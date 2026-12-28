@@ -1,0 +1,161 @@
+{
+ "data": "2026-12-28",
+ "texto": "plantao-2026-12-28.txt",
+ "tela": [
+  "O prazo do CNPJ técnico acabava dia 31 de dezembro e foi adiado para 1º de março. E você vai deixar para a última hora?",
+  "A regra vale para pessoas físicas que exercem certas atividades econômicas. O adiamento ajuda principalmente o autônomo de alta renda.",
+  "O adiamento veio porque o período de testes da reforma tributária foi estendido em dois meses.",
+  "O cadastro é feito no serviço Pessoa Física com Atividade Econômica, no portal Gov.br. E exige conta nível prata ou ouro.",
+  "Quem faz precisa também declarar que está regular na profissão. Mesmo com o prazo maior, o comitê pede para não deixar para a última hora.",
+  "Você já fez o seu cadastro? Comenta SIM ou NÃO!",
+  "E se quiser saber como a regra funciona na prática, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-28/fontes.md",
+ "shorts": [
+  {
+   "id": "01-cnpj-tecnico",
+   "titulo": "CNPJ técnico: o prazo que acabava dia 31 foi adiado 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Prazo do *CNPJ técnico* foi adiado",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "compara",
+     "titulo": "Prazo do CNPJ técnico",
+     "de": "31 de dezembro",
+     "para": "1º de março",
+     "rotuloDe": "prazo antigo",
+     "rotuloPara": "prazo novo, em 2027",
+     "ruim": false
+    },
+    {
+     "linha": 0,
+     "palavra": 20,
+     "tipo": "manchete",
+     "texto": "Vai deixar para a *última hora*?",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 2,
+     "tipo": "cards",
+     "titulo": "Quem é atingido",
+     "cards": [
+      {
+       "emoji": "👤",
+       "t": "Pessoa física",
+       "valor": "com atividade",
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "emoji": "💼",
+       "t": "Autônomo",
+       "valor": "de alta renda",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Testes da reforma: prazo estendido",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 1,
+       "txt": "prazo normal"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 3,
+       "txt": "+ 2 meses"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Mais dois meses de teste!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "lista",
+     "titulo": "PARA FAZER O CADASTRO",
+     "itens": [
+      {
+       "t": "Portal Gov.br",
+       "ok": true,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "t": "Conta prata ou ouro",
+       "ok": true,
+       "linha": 3,
+       "palavra": 20
+      },
+      {
+       "t": "Declarar regularidade",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "O comitê pede: *não deixe* para depois",
+     "emoji": "⚠️"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já fez o seu cadastro?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 6,
+     "tipo": "pergunta",
+     "texto": "Como a regra funciona? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 21,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

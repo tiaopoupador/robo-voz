@@ -1,0 +1,587 @@
+{
+ "shorts": [
+  {
+   "id": "01-bolsa-familia-2027",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas"
+    ],
+    "trechos": [
+     "Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis.",
+     "Os pagamentos serão feitos a partir da terceira semana de cada mês. As datas continuarão a ser atreladas ao Número de Identificação Social (NIS) dos responsáveis familiares.",
+     "Janeiro final 1 no dia 18/01 final 2 no dia 19/01 final 3 no dia 20/01"
+    ]
+   },
+   "titulo_yt": "Bolsa Família 2027: o pagamento mudou e muita gente não viu 🚨 #shorts",
+   "titulo_curto": "Bolsa Família 2027: o pagamento mudou",
+   "descricao_yt": "O governo divulgou as datas do Bolsa Família 2027 e o pagamento vai ser concentrado em menos dias. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai ajudar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 24/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #bolsafamilia #calendario2027 #shorts",
+   "legenda": "O Bolsa Família 2027 vai ser pago em apenas quatro dias úteis por mês. Isso vai ajudar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (24/12/2026).\n\n#plantaodotiao #bolsafamilia #calendario2027 #seubolso",
+   "legenda_curta": "O Bolsa Família 2027 vai ser pago em apenas quatro dias úteis por mês. Isso vai ajudar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "bolsa família",
+    "bolsa família 2027",
+    "calendário bolsa família",
+    "nis",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O Bolsa Família mudou o jeito de pagar em dois mil e vinte e sete: de dez dias úteis para só quatro. E o seu dia vai chegar mais rápido?",
+     "tela": "O Bolsa Família mudou o jeito de pagar em 2027: de dez dias úteis para só quatro. E o seu dia vai chegar mais rápido?"
+    },
+    {
+     "fala": "Em dois mil e vinte e seis, o governo pagou todo mundo ao longo de dez dias úteis. Ano que vem, vai ser em apenas quatro.",
+     "tela": "Em 2026, o governo pagou todo mundo ao longo de dez dias úteis. Ano que vem, vai ser em apenas quatro."
+    },
+    {
+     "fala": "O pagamento começa na terceira semana de cada mês. E a data continua ligada ao final do seu NIS.",
+     "tela": "O pagamento começa na terceira semana de cada mês. E a data continua ligada ao final do seu NIS."
+    },
+    {
+     "fala": "Em janeiro, por exemplo: final um recebe dia dezoito. Final dois, dia dezenove. Final três, dia vinte.",
+     "tela": "Em janeiro, por exemplo: final 1 recebe dia 18. Final 2, dia 19. Final 3, dia 20."
+    },
+    {
+     "fala": "O objetivo, segundo o ministério, é a família ter o dinheiro em menos tempo para pagar as suas necessidades.",
+     "tela": "O objetivo, segundo o ministério, é a família ter o dinheiro em menos tempo para pagar as suas necessidades."
+    },
+    {
+     "fala": "Isso vai ajudar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai ajudar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como fica o calendário dos outros finais de NIS, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como fica o calendário dos outros finais de NIS, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Bolsa Família 2027: *pagamento mudou*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "compara",
+     "titulo": "Dias úteis para pagar todo mundo",
+     "de": "dez dias",
+     "para": "quatro dias",
+     "rotuloDe": "em 2026",
+     "rotuloPara": "em 2027",
+     "ruim": false
+    },
+    {
+     "linha": 1,
+     "palavra": 11,
+     "tipo": "grafico",
+     "titulo": "Dias úteis de pagamento",
+     "barras": [
+      {
+       "rotulo": "2026",
+       "valor": 10,
+       "txt": "dez dias"
+      },
+      {
+       "rotulo": "2027",
+       "valor": 4,
+       "txt": "quatro dias"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Bem mais rápido!",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 7,
+     "tipo": "lista",
+     "titulo": "COMO FUNCIONA",
+     "itens": [
+      {
+       "t": "Começa na 3ª semana",
+       "ok": true,
+       "linha": 2,
+       "palavra": 4
+      },
+      {
+       "t": "Cada mês tem a sua data",
+       "ok": true,
+       "linha": 2,
+       "palavra": 6
+      },
+      {
+       "t": "Vale o final do seu NIS",
+       "ok": true,
+       "linha": 2,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Janeiro por final de NIS",
+     "cards": [
+      {
+       "emoji": "1️⃣",
+       "t": "Final 1",
+       "valor": "dia 18",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "2️⃣",
+       "t": "Final 2",
+       "valor": "dia 19",
+       "ok": true,
+       "linha": 3,
+       "palavra": 10
+      },
+      {
+       "emoji": "3️⃣",
+       "t": "Final 3",
+       "valor": "dia 20",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Dinheiro em *menos tempo* na mão",
+     "emoji": "💸"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai ajudar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 6,
+     "tipo": "pergunta",
+     "texto": "Calendário dos outros finais? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 24,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-divida-mei",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+    ],
+    "trechos": [
+     "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação.",
+     "O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN).",
+     "Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026.",
+     "Juros e multas também serão abatidos.",
+     "basta acessar a página Regularize e verificar se o código de receita 1573 consta no extrato detalhado. A PGFN recomenda que o contribuinte aguarde até 10 de janeiro"
+    ]
+   },
+   "titulo_yt": "Dívida do MEI vai ser PERDOADA em janeiro: a sua entra? 🚨 #shorts",
+   "titulo_curto": "Dívida do MEI vai ser perdoada: a sua entra?",
+   "descricao_yt": "O perdão das dívidas do INSS dos MEIs começa em 1º de janeiro de 2027. Quem entra e como conferir, sem opinião de partido: só a conta.\n\nSua dívida entra nessa lista? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional, 25/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #mei #perdaodedividas #shorts",
+   "legenda": "O perdão das dívidas do INSS dos MEIs começa em 1º de janeiro de 2027 e vale para cerca de 4 milhões de pessoas. A sua entra?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da PGFN (25/12/2026).\n\n#plantaodotiao #mei #perdaodedividas #seubolso",
+   "legenda_curta": "O perdão das dívidas do INSS dos MEIs começa em 1º de janeiro de 2027. A sua entra? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "mei",
+    "perdão de dívidas",
+    "dívida do mei",
+    "inss",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Quatro milhões de MEIs vão ter a dívida do INSS zerada em janeiro. E a pergunta do bolso é: a sua entra nessa lista?",
+     "tela": "4 milhões de MEIs vão ter a dívida do INSS zerada em janeiro. E a pergunta do bolso é: a sua entra nessa lista?"
+    },
+    {
+     "fala": "O perdão começa em primeiro de janeiro de dois mil e vinte e sete e é automático. Não precisa pedir nem pagar nada.",
+     "tela": "O perdão começa em 1º de janeiro de 2027 e é automático. Não precisa pedir nem pagar nada."
+    },
+    {
+     "fala": "Vale para os débitos do MEI com o INSS vencidos até treze de outubro de dois mil e vinte e seis.",
+     "tela": "Vale para os débitos do MEI com o INSS vencidos até 13 de outubro de 2026."
+    },
+    {
+     "fala": "E tem mais: os juros e as multas também serão abatidos. Entram as dívidas inscritas na Dívida Ativa e as que a Receita cobra.",
+     "tela": "E tem mais: os juros e as multas também serão abatidos. Entram as dívidas inscritas na Dívida Ativa e as que a Receita cobra."
+    },
+    {
+     "fala": "Para conferir, entra na página Regularize e procura o código de receita mil quinhentos e setenta e três no extrato. Mas espera até dez de janeiro.",
+     "tela": "Para conferir, entra na página Regularize e procura o código de receita 1573 no extrato. Mas espera até 10 de janeiro."
+    },
+    {
+     "fala": "Sua dívida entra nessa? Comenta SIM ou NÃO!",
+     "tela": "Sua dívida entra nessa? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como conferir as dívidas que a Receita Federal cobra, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como conferir as dívidas que a Receita Federal cobra, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dívida do MEI com o INSS será *zerada*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "",
+     "depois": " milhões",
+     "rotulo": "de MEIs com a dívida do INSS zerada",
+     "cor": "verde"
+    },
+    {
+     "linha": 0,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "A *sua dívida* entra na lista?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 11,
+     "tipo": "lista",
+     "titulo": "O PERDÃO É",
+     "itens": [
+      {
+       "t": "Automático",
+       "ok": true,
+       "linha": 1,
+       "palavra": 11
+      },
+      {
+       "t": "Não precisa pedir",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      },
+      {
+       "t": "Não paga nada",
+       "ok": true,
+       "linha": 1,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 11,
+     "tipo": "compara",
+     "titulo": "Dívida do MEI com o INSS vencida até 13/10/2026",
+     "de": "com dívida",
+     "para": "zerada",
+     "rotuloDe": "hoje",
+     "rotuloPara": "a partir de janeiro",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "O que sai da conta",
+     "cards": [
+      {
+       "emoji": "💰",
+       "t": "Dívida do INSS",
+       "valor": "zerada",
+       "ok": true,
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "emoji": "📈",
+       "t": "Juros",
+       "valor": "abatidos",
+       "ok": true,
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "emoji": "⚠️",
+       "t": "Multas",
+       "valor": "abatidas",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 7,
+     "tipo": "lista",
+     "titulo": "COMO CONFERIR",
+     "itens": [
+      {
+       "t": "Entra no Regularize",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "t": "Procura o código 1573",
+       "ok": true,
+       "linha": 4,
+       "palavra": 8
+      },
+      {
+       "t": "Espera até 10 de janeiro",
+       "ok": true,
+       "linha": 4,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Sua dívida entra nessa?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 6,
+     "tipo": "pergunta",
+     "texto": "Dívidas da Receita? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 26,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-cnpj-tecnico",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco"
+    ],
+    "trechos": [
+     "postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas.",
+     "A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro.",
+     "Mesmo com o adiamento, o CGIBS recomenda que os contribuintes não deixem o cadastro para a última hora.",
+     "O cadastro do CNPJ técnico exige conta de nível prata ou ouro e autodeclaração de regularidade profissional."
+    ]
+   },
+   "titulo_yt": "CNPJ técnico: o prazo que acabava dia 31 foi adiado 🚨 #shorts",
+   "titulo_curto": "CNPJ técnico: prazo de 31 de dezembro adiado",
+   "descricao_yt": "O prazo do CNPJ técnico para autônomos de alta renda foi adiado de 31 de dezembro para 1º de março de 2027. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê já fez o seu cadastro? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 27/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #cnpj #autonomo #shorts",
+   "legenda": "O prazo do CNPJ técnico para autônomos de alta renda foi adiado de 31 de dezembro para 1º de março de 2027. Você já fez o seu?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (27/12/2026).\n\n#plantaodotiao #cnpj #autonomo #seubolso",
+   "legenda_curta": "O prazo do CNPJ técnico foi adiado de 31 de dezembro para 1º de março de 2027. Você já fez o seu? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "cnpj técnico",
+    "autônomo",
+    "reforma tributária",
+    "gov.br",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O prazo do CNPJ técnico acabava dia trinta e um de dezembro e foi adiado para primeiro de março. E você vai deixar para a última hora?",
+     "tela": "O prazo do CNPJ técnico acabava dia 31 de dezembro e foi adiado para 1º de março. E você vai deixar para a última hora?"
+    },
+    {
+     "fala": "A regra vale para pessoas físicas que exercem certas atividades econômicas. O adiamento ajuda principalmente o autônomo de alta renda.",
+     "tela": "A regra vale para pessoas físicas que exercem certas atividades econômicas. O adiamento ajuda principalmente o autônomo de alta renda."
+    },
+    {
+     "fala": "O adiamento veio porque o período de testes da reforma tributária foi estendido em dois meses.",
+     "tela": "O adiamento veio porque o período de testes da reforma tributária foi estendido em dois meses."
+    },
+    {
+     "fala": "O cadastro é feito no serviço Pessoa Física com Atividade Econômica, no portal Gov.br. E exige conta nível prata ou ouro.",
+     "tela": "O cadastro é feito no serviço Pessoa Física com Atividade Econômica, no portal Gov.br. E exige conta nível prata ou ouro."
+    },
+    {
+     "fala": "Quem faz precisa também declarar que está regular na profissão. Mesmo com o prazo maior, o comitê pede para não deixar para a última hora.",
+     "tela": "Quem faz precisa também declarar que está regular na profissão. Mesmo com o prazo maior, o comitê pede para não deixar para a última hora."
+    },
+    {
+     "fala": "Você já fez o seu cadastro? Comenta SIM ou NÃO!",
+     "tela": "Você já fez o seu cadastro? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como a regra funciona na prática, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como a regra funciona na prática, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Prazo do *CNPJ técnico* foi adiado",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 11,
+     "tipo": "compara",
+     "titulo": "Prazo do CNPJ técnico",
+     "de": "31 de dezembro",
+     "para": "1º de março",
+     "rotuloDe": "prazo antigo",
+     "rotuloPara": "prazo novo, em 2027",
+     "ruim": false
+    },
+    {
+     "linha": 0,
+     "palavra": 20,
+     "tipo": "manchete",
+     "texto": "Vai deixar para a *última hora*?",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 2,
+     "tipo": "cards",
+     "titulo": "Quem é atingido",
+     "cards": [
+      {
+       "emoji": "👤",
+       "t": "Pessoa física",
+       "valor": "com atividade",
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "emoji": "💼",
+       "t": "Autônomo",
+       "valor": "de alta renda",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Testes da reforma: prazo estendido",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 1,
+       "txt": "prazo normal"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 3,
+       "txt": "+ 2 meses"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Mais dois meses de teste!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "lista",
+     "titulo": "PARA FAZER O CADASTRO",
+     "itens": [
+      {
+       "t": "Portal Gov.br",
+       "ok": true,
+       "linha": 3,
+       "palavra": 12
+      },
+      {
+       "t": "Conta prata ou ouro",
+       "ok": true,
+       "linha": 3,
+       "palavra": 20
+      },
+      {
+       "t": "Declarar regularidade",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "O comitê pede: *não deixe* para depois",
+     "emoji": "⚠️"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já fez o seu cadastro?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 6,
+     "tipo": "pergunta",
+     "texto": "Como a regra funciona? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 21,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
