@@ -1,0 +1,579 @@
+{
+ "shorts": [
+  {
+   "id": "01-mei-perdao-dividas",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+    ],
+    "trechos": [
+     "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação",
+     "O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN)",
+     "Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026",
+     "Juros e multas também serão abatidos",
+     "basta acessar a página Regularize e verificar se o código de receita 1573 consta no extrato detalhado",
+     "A PGFN recomenda que o contribuinte aguarde até 10 de janeiro para consultar se o saldo foi zerado no portal"
+    ]
+   },
+   "titulo_yt": "Perdão de dívida do MEI: a sua vai ser zerada? 🚨 #shorts",
+   "titulo_curto": "Perdão de dívida do MEI: a sua vai ser zerada?",
+   "descricao_yt": "Quatro milhões de MEIs vão ter dívida com o INSS zerada a partir de 1º de janeiro de 2027. Sem pedir nada, sem pagar nada. Veja como conferir se a sua entrou.\n\nIsso vai ajudar o SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional, 25/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #mei #dividas #shorts",
+   "legenda": "Quatro milhões de MEIs vão ter dívida com o INSS zerada a partir de 1º de janeiro de 2027. Automático e gratuito. Isso vai ajudar o SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (25/12/2026).\n\n#plantaodotiao #mei #dividas #inss #seubolso",
+   "legenda_curta": "Quatro milhões de MEIs vão ter dívida com o INSS zerada em 2027, de graça e sem pedir. Isso vai ajudar o SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "mei",
+    "perdão de dívidas",
+    "inss",
+    "dívida mei",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Quatro milhões de MEIs vão ter a dívida com o INSS zerada a partir de primeiro de janeiro. Será que a sua entra nessa?",
+     "tela": "4 milhões de MEIs vão ter a dívida com o INSS zerada a partir de 1º de janeiro. Será que a sua entra nessa?"
+    },
+    {
+     "fala": "O melhor: é automático e gratuito. Você não precisa pedir nada, e juros e multas também são abatidos.",
+     "tela": "O melhor: é automático e gratuito. Você não precisa pedir nada, e juros e multas também são abatidos."
+    },
+    {
+     "fala": "Entram as dívidas do MEI com o INSS vencidas até treze de outubro de dois mil e vinte e seis. Depois dessa data, não entra.",
+     "tela": "Entram as dívidas do MEI com o INSS vencidas até 13 de outubro de 2026. Depois dessa data, não entra."
+    },
+    {
+     "fala": "Para conferir, entre no site Regularize e procure no extrato detalhado o código de receita mil quinhentos e setenta e três.",
+     "tela": "Para conferir, entre no site Regularize e procure no extrato detalhado o código de receita 1573."
+    },
+    {
+     "fala": "E calma, porque o prazo de conferir é depois: a Procuradoria recomenda esperar até dez de janeiro para ver o saldo zerado no portal.",
+     "tela": "E calma, porque o prazo de conferir é depois: a Procuradoria recomenda esperar até 10 de janeiro para ver o saldo zerado no portal."
+    },
+    {
+     "fala": "Isso vai ajudar o seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai ajudar o seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como conferir as dívidas que não estão na Dívida Ativa, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como conferir as dívidas que não estão na Dívida Ativa, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Dívida do MEI* com o INSS vai ser zerada",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "",
+     "depois": " milhões",
+     "rotulo": "de MEIs com dívida zerada no INSS",
+     "cor": "verde"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "A *sua dívida* entra nessa?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "COMO FUNCIONA",
+     "itens": [
+      {
+       "t": "Automático",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "t": "Gratuito",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Juros e multas abatidos",
+       "ok": true,
+       "linha": 1,
+       "palavra": 13
+      },
+      {
+       "t": "Precisa pedir?",
+       "ok": false,
+       "linha": 1,
+       "palavra": 9
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Qual dívida do MEI entra?",
+     "de": "até 13/10",
+     "para": "depois fica",
+     "rotuloDe": "vencida até 2026: zerada",
+     "rotuloPara": "vencida depois: não entra",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Passo a passo para conferir",
+     "cards": [
+      {
+       "emoji": "💻",
+       "t": "Site",
+       "valor": "Regularize",
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "emoji": "📄",
+       "t": "Extrato",
+       "valor": "detalhado",
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "emoji": "🔢",
+       "t": "Código",
+       "valor": "1573",
+       "ok": true,
+       "linha": 3,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Quando conferir o saldo",
+     "barras": [
+      {
+       "rotulo": "perdão começa",
+       "valor": 1,
+       "txt": "1º de jan"
+      },
+      {
+       "rotulo": "conferir no portal",
+       "valor": 10,
+       "txt": "10 de jan"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Aguarde até 10 de janeiro!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai ajudar o SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como conferir outras dívidas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 25,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-pix-emprestimo",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+    ],
+    "trechos": [
+     "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor",
+     "As instituições financeiras deverão informar claramente os custos e as condições do crédito, evitar estímulos à contratação por impulso e assegurar que o cliente saiba que está assumindo uma dívida",
+     "deverão ser implementadas a partir de 1º de julho de 2027",
+     "as instituições financeiras só poderão apresentar ofertas de empréstimo durante um pagamento por Pix se o cliente tiver autorizado previamente o recebimento dessas propostas",
+     "será necessário esperar pelo menos 24 horas para apresentar a primeira oferta"
+    ]
+   },
+   "titulo_yt": "Empréstimo no Pix: o banco não pode mais te empurrar? 💸 #shorts",
+   "titulo_curto": "Empréstimo no Pix: o banco não pode mais empurrar",
+   "descricao_yt": "O Banco Central criou novas regras para o banco te oferecer empréstimo na hora de pagar com Pix. Sem autorização sua, nada de oferta. O que muda no seu bolso.\n\nVocê já caiu nessa oferta? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central, 28/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #pix #emprestimo #shorts",
+   "legenda": "O Banco Central criou regras novas para empréstimo oferecido na hora do Pix. Sem sua autorização, o banco não pode oferecer. Você já caiu nessa oferta?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (28/12/2026).\n\n#plantaodotiao #pix #emprestimo #bancocentral #seubolso",
+   "legenda_curta": "O Banco Central criou regras novas para o empréstimo oferecido na hora do Pix. Você já caiu nessa oferta? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "pix",
+    "empréstimo",
+    "banco central",
+    "crédito",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Sabe quando você vai pagar no Pix e o banco já te oferece um empréstimo? O Banco Central acaba de criar regra nova contra isso. Quer ver?",
+     "tela": "Sabe quando você vai pagar no Pix e o banco já te oferece um empréstimo? O Banco Central acaba de criar regra nova contra isso. Quer ver?"
+    },
+    {
+     "fala": "Primeira regra: o banco só pode oferecer empréstimo durante o Pix se você tiver autorizado antes. Sem sua autorização, nada de oferta.",
+     "tela": "Primeira regra: o banco só pode oferecer empréstimo durante o Pix se você tiver autorizado antes. Sem sua autorização, nada de oferta."
+    },
+    {
+     "fala": "Segunda: mesmo com a autorização, o banco tem de esperar pelo menos vinte e quatro horas para fazer a primeira oferta.",
+     "tela": "Segunda: mesmo com a autorização, o banco tem de esperar pelo menos 24 horas para fazer a primeira oferta."
+    },
+    {
+     "fala": "Terceira: o banco precisa informar claramente os custos e as condições do crédito, e deixar claro que você está assumindo uma dívida.",
+     "tela": "Terceira: o banco precisa informar claramente os custos e as condições do crédito, e deixar claro que você está assumindo uma dívida."
+    },
+    {
+     "fala": "E o banco não pode estimular a contratação por impulso. Só que atenção: essas regras só valem a partir de primeiro de julho de dois mil e vinte e sete.",
+     "tela": "E o banco não pode estimular a contratação por impulso. Só que atenção: essas regras só valem a partir de 1º de julho de 2027."
+    },
+    {
+     "fala": "Você já contratou empréstimo no impulso, na hora do Pix? Comenta SIM ou NÃO!",
+     "tela": "Você já contratou empréstimo no impulso, na hora do Pix? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber o que mais muda no Pix Automático, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber o que mais muda no Pix Automático, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Banco Central muda *empréstimo no Pix*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "*Regra nova* do Banco Central",
+     "emoji": "🏦"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "OFERTA DURANTE O PIX",
+     "itens": [
+      {
+       "t": "Com sua autorização",
+       "ok": true,
+       "linha": 1,
+       "palavra": 11
+      },
+      {
+       "t": "Sem sua autorização",
+       "ok": false,
+       "linha": 1,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 24,
+     "antes": "",
+     "depois": " horas",
+     "rotulo": "de espera antes da 1ª oferta",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O banco tem de avisar",
+     "cards": [
+      {
+       "emoji": "💰",
+       "t": "Custo total",
+       "valor": "claro",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "📋",
+       "t": "Condições",
+       "valor": "claras",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "emoji": "⚠️",
+       "t": "Isso é dívida",
+       "valor": "avisar",
+       "ok": true,
+       "linha": 3,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Compra por impulso no crédito",
+     "de": "hoje",
+     "para": "1º/7/2027",
+     "rotuloDe": "banco oferece na hora",
+     "rotuloPara": "regra nova começa",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já pegou empréstimo por impulso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "O que muda no Pix Automático? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 25,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-troca-natal",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas"
+    ],
+    "trechos": [
+     "O consumidor também deve guardar a nota fiscal, recibos, termos de garantia e manter a etiqueta do produto intacta",
+     "Nas compras de bens duráveis, como eletrodomésticos, o consumidor tem o prazo de 90 dias para comunicar a falha ao vendedor",
+     "Para bens não duráveis, como cosméticos, o prazo é de 30 dias",
+     "Caso o problema não seja solucionado dentro de 30 dias após a reclamação, o consumidor tem direito à troca, à devolução do valor ou ao abatimento do preço"
+    ]
+   },
+   "titulo_yt": "Presente de Natal com defeito: quantos dias você tem? 🎁 #shorts",
+   "titulo_curto": "Presente de Natal com defeito: quantos dias você tem?",
+   "descricao_yt": "Ganhou presente com defeito? O prazo muda: noventa dias para eletrodoméstico, trinta para cosmético. Veja o que guardar para não perder o direito.\n\nVocê já perdeu o prazo de uma troca? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 25/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #consumidor #troca #shorts",
+   "legenda": "Presente com defeito? Eletrodoméstico tem noventa dias para reclamar, cosmético tem trinta. Você já perdeu o prazo de uma troca?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (25/12/2026).\n\n#plantaodotiao #consumidor #troca #natal #seubolso",
+   "legenda_curta": "Presente com defeito? Eletrodoméstico: 90 dias para reclamar. Cosmético: 30. Você já perdeu o prazo de uma troca? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "troca de presente",
+    "defeito",
+    "direito do consumidor",
+    "natal",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O presente de Natal veio com defeito? Cuidado: o prazo para reclamar muda de acordo com o tipo de produto, e muita gente perde o direito.",
+     "tela": "O presente de Natal veio com defeito? Cuidado: o prazo para reclamar muda de acordo com o tipo de produto, e muita gente perde o direito."
+    },
+    {
+     "fala": "Se for bem durável, como um eletrodoméstico, você tem noventa dias para avisar o vendedor da falha.",
+     "tela": "Se for bem durável, como um eletrodoméstico, você tem 90 dias para avisar o vendedor da falha."
+    },
+    {
+     "fala": "Se for bem não durável, como um cosmético, o prazo é bem menor: só trinta dias.",
+     "tela": "Se for bem não durável, como um cosmético, o prazo é bem menor: só 30 dias."
+    },
+    {
+     "fala": "E se a loja não resolver o problema em trinta dias depois da reclamação, você tem direito a escolher: troca, dinheiro de volta ou abatimento no preço.",
+     "tela": "E se a loja não resolver o problema em 30 dias depois da reclamação, você tem direito a escolher: troca, dinheiro de volta ou abatimento no preço."
+    },
+    {
+     "fala": "Agora o segredo: guarde a nota fiscal, os recibos e o termo de garantia, e não arranque a etiqueta do produto.",
+     "tela": "Agora o segredo: guarde a nota fiscal, os recibos e o termo de garantia, e não arranque a etiqueta do produto."
+    },
+    {
+     "fala": "Você já perdeu o prazo de uma troca? Comenta SIM ou NÃO!",
+     "tela": "Você já perdeu o prazo de uma troca? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como é a troca de compras feitas pela internet, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como é a troca de compras feitas pela internet, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Presente de Natal *com defeito*?",
+     "emoji": "🎁"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "O *prazo* muda por produto!",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 90,
+     "antes": "",
+     "depois": " dias",
+     "rotulo": "prazo para eletrodoméstico com defeito",
+     "cor": "verde"
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Prazo para reclamar do defeito",
+     "barras": [
+      {
+       "rotulo": "cosmético",
+       "valor": 30,
+       "txt": "30 dias"
+      },
+      {
+       "rotulo": "eletrodoméstico",
+       "valor": 90,
+       "txt": "90 dias"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Cosmético: prazo curto!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Loja não resolveu? Você escolhe",
+     "cards": [
+      {
+       "emoji": "🔄",
+       "t": "Troca",
+       "valor": "do produto",
+       "ok": true,
+       "linha": 3,
+       "palavra": 20
+      },
+      {
+       "emoji": "💵",
+       "t": "Dinheiro",
+       "valor": "de volta",
+       "ok": true,
+       "linha": 3,
+       "palavra": 22
+      },
+      {
+       "emoji": "🏷️",
+       "t": "Abatimento",
+       "valor": "no preço",
+       "ok": true,
+       "linha": 3,
+       "palavra": 26
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "GUARDE ISSO",
+     "itens": [
+      {
+       "t": "Nota fiscal",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      },
+      {
+       "t": "Recibos",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "t": "Termo de garantia",
+       "ok": true,
+       "linha": 4,
+       "palavra": 10
+      },
+      {
+       "t": "Arrancar a etiqueta",
+       "ok": false,
+       "linha": 4,
+       "palavra": 15
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já perdeu o prazo de uma troca?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "E troca de compra online? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 25,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

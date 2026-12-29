@@ -1,0 +1,146 @@
+{
+ "data": "2026-12-29",
+ "texto": "plantao-2026-12-29.txt",
+ "tela": [
+  "Sabe quando você vai pagar no Pix e o banco já te oferece um empréstimo? O Banco Central acaba de criar regra nova contra isso. Quer ver?",
+  "Primeira regra: o banco só pode oferecer empréstimo durante o Pix se você tiver autorizado antes. Sem sua autorização, nada de oferta.",
+  "Segunda: mesmo com a autorização, o banco tem de esperar pelo menos 24 horas para fazer a primeira oferta.",
+  "Terceira: o banco precisa informar claramente os custos e as condições do crédito, e deixar claro que você está assumindo uma dívida.",
+  "E o banco não pode estimular a contratação por impulso. Só que atenção: essas regras só valem a partir de 1º de julho de 2027.",
+  "Você já contratou empréstimo no impulso, na hora do Pix? Comenta SIM ou NÃO!",
+  "E se quiser saber o que mais muda no Pix Automático, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-29/fontes.md",
+ "shorts": [
+  {
+   "id": "01-pix-emprestimo",
+   "titulo": "Empréstimo no Pix: o banco não pode mais te empurrar? 💸 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Banco Central muda *empréstimo no Pix*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "*Regra nova* do Banco Central",
+     "emoji": "🏦"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "OFERTA DURANTE O PIX",
+     "itens": [
+      {
+       "t": "Com sua autorização",
+       "ok": true,
+       "linha": 1,
+       "palavra": 11
+      },
+      {
+       "t": "Sem sua autorização",
+       "ok": false,
+       "linha": 1,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "numero",
+     "ate": 24,
+     "antes": "",
+     "depois": " horas",
+     "rotulo": "de espera antes da 1ª oferta",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O banco tem de avisar",
+     "cards": [
+      {
+       "emoji": "💰",
+       "t": "Custo total",
+       "valor": "claro",
+       "ok": true,
+       "linha": 3,
+       "palavra": 6
+      },
+      {
+       "emoji": "📋",
+       "t": "Condições",
+       "valor": "claras",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "emoji": "⚠️",
+       "t": "Isso é dívida",
+       "valor": "avisar",
+       "ok": true,
+       "linha": 3,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Compra por impulso no crédito",
+     "de": "hoje",
+     "para": "1º/7/2027",
+     "rotuloDe": "banco oferece na hora",
+     "rotuloPara": "regra nova começa",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você já pegou empréstimo por impulso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "O que muda no Pix Automático? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 25,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

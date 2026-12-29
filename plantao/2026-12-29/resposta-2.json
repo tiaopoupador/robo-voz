@@ -1,0 +1,211 @@
+{
+ "shorts": [
+  {
+   "id": "01-mei-perdao-dividas",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+    ],
+    "trechos": [
+     "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação",
+     "O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN)",
+     "Serão zerados os débitos federais do empreendedor com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026",
+     "Juros e multas também serão abatidos",
+     "basta acessar a página Regularize e verificar se o código de receita 1573 consta no extrato detalhado",
+     "A PGFN recomenda que o contribuinte aguarde até 10 de janeiro para consultar se o saldo foi zerado no portal"
+    ]
+   },
+   "titulo_yt": "Perdão de dívida do MEI: a sua vai ser zerada? 🚨 #shorts",
+   "titulo_curto": "Perdão de dívida do MEI: a sua vai ser zerada?",
+   "descricao_yt": "Quatro milhões de MEIs vão ter dívida com o INSS zerada a partir de 1º de janeiro de 2027. Sem pedir nada, sem pagar nada. Veja como conferir se a sua entrou.\n\nIsso vai ajudar o SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional, 25/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #mei #dividas #shorts",
+   "legenda": "Quatro milhões de MEIs vão ter dívida com o INSS zerada a partir de 1º de janeiro de 2027. Automático e gratuito. Isso vai ajudar o SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (25/12/2026).\n\n#plantaodotiao #mei #dividas #inss #seubolso",
+   "legenda_curta": "Quatro milhões de MEIs vão ter dívida com o INSS zerada em 2027, de graça e sem pedir. Isso vai ajudar o SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "mei",
+    "perdão de dívidas",
+    "inss",
+    "dívida mei",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Quatro milhões de MEIs vão ter a dívida com o INSS zerada a partir de primeiro de janeiro. Será que a sua entra nessa?",
+     "tela": "4 milhões de MEIs vão ter a dívida com o INSS zerada a partir de 1º de janeiro. Será que a sua entra nessa?"
+    },
+    {
+     "fala": "O melhor: é automático e gratuito. Você não precisa pedir nada, e juros e multas também são abatidos.",
+     "tela": "O melhor: é automático e gratuito. Você não precisa pedir nada, e juros e multas também são abatidos."
+    },
+    {
+     "fala": "Entram as dívidas do MEI com o INSS vencidas até treze de outubro de dois mil e vinte e seis. Depois dessa data, não entra.",
+     "tela": "Entram as dívidas do MEI com o INSS vencidas até 13 de outubro de 2026. Depois dessa data, não entra."
+    },
+    {
+     "fala": "Para conferir, entre no site Regularize e procure no extrato detalhado o código de receita mil quinhentos e setenta e três.",
+     "tela": "Para conferir, entre no site Regularize e procure no extrato detalhado o código de receita 1573."
+    },
+    {
+     "fala": "E calma, que o saldo não zera na hora: a Procuradoria recomenda esperar até dez de janeiro para ver o saldo zerado no portal.",
+     "tela": "E calma, que o saldo não zera na hora: a Procuradoria recomenda esperar até 10 de janeiro para ver o saldo zerado no portal."
+    },
+    {
+     "fala": "Isso vai ajudar o seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai ajudar o seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como conferir as dívidas que não estão na Dívida Ativa, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como conferir as dívidas que não estão na Dívida Ativa, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*Dívida do MEI* com o INSS vai ser zerada",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 1,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "",
+     "depois": " milhões",
+     "rotulo": "de MEIs com dívida zerada no INSS",
+     "cor": "verde"
+    },
+    {
+     "linha": 0,
+     "palavra": 18,
+     "tipo": "manchete",
+     "texto": "A *sua dívida* entra nessa?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "COMO FUNCIONA",
+     "itens": [
+      {
+       "t": "Automático",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "t": "Gratuito",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Precisa pedir?",
+       "ok": false,
+       "linha": 1,
+       "palavra": 9
+      },
+      {
+       "t": "Juros e multas abatidos",
+       "ok": true,
+       "linha": 1,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Qual dívida do MEI entra?",
+     "de": "até 13/10",
+     "para": "depois",
+     "rotuloDe": "vencida até 2026: zerada",
+     "rotuloPara": "vencida depois: não entra",
+     "ruim": false
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Passo a passo para conferir",
+     "cards": [
+      {
+       "emoji": "💻",
+       "t": "Site",
+       "valor": "Regularize",
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "emoji": "📄",
+       "t": "Extrato",
+       "valor": "detalhado",
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "emoji": "🔢",
+       "t": "Código",
+       "valor": "1573",
+       "ok": true,
+       "linha": 3,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Quando conferir o saldo",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "perdão começa",
+       "valor": 1,
+       "txt": "1º de jan"
+      },
+      {
+       "rotulo": "conferir no portal",
+       "valor": 10,
+       "txt": "10 de jan"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Aguarde até 10 de janeiro!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai ajudar o SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Como conferir outras dívidas? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 25,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
