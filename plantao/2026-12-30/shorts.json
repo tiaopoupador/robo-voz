@@ -1,0 +1,167 @@
+{
+ "data": "2026-12-30",
+ "texto": "plantao-2026-12-30.txt",
+ "tela": [
+  "Hoje acaba o prazo do abono salarial, e tem gente com dinheiro parado na Caixa. Será que é você?",
+  "Quem tem direito ao abono de 2026, ano-base 2024, pode sacar só até hoje.",
+  "Segundo a Caixa, ainda sobram uns R$ 63 milhões, em cerca de 66 mil parcelas que ninguém retirou.",
+  "São 64 mil trabalhadores que ainda não pegaram o que é deles.",
+  "E depois de hoje, o dinheiro que ninguém sacou volta para o Fundo de Amparo ao Trabalhador.",
+  "Por isso, quem não recebeu deve consultar já se o pagamento está disponível e ver como retirar.",
+  "Você esqueceu esse dinheiro? Comenta SIM ou NÃO!",
+  "E se quiser saber quem pode receber o abono, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-30/fontes.md",
+ "shorts": [
+  {
+   "id": "01-abono-salarial-prazo-hoje",
+   "titulo": "Abono salarial: o prazo acaba HOJE e tem dinheiro parado 🚨 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O prazo do *abono salarial* acaba HOJE",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "manchete",
+     "texto": "Dinheiro *parado* na Caixa",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Pode sacar só até *hoje*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 63,
+     "antes": "R$ ",
+     "depois": " milhões",
+     "rotulo": "ainda não sacados",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 1,
+     "tipo": "numero",
+     "ate": 64,
+     "antes": "",
+     "depois": " mil",
+     "rotulo": "trabalhadores sem sacar o abono",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Abono não sacado",
+     "barras": [
+      {
+       "rotulo": "parcelas",
+       "valor": 66,
+       "txt": "66 mil"
+      },
+      {
+       "rotulo": "pessoas",
+       "valor": 64,
+       "txt": "64 mil"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Ainda dá tempo!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "Para onde vai o que sobrar?",
+     "cards": [
+      {
+       "emoji": "👷",
+       "t": "Você",
+       "valor": "saca hoje",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "🏛️",
+       "t": "Fundo (FAT)",
+       "valor": "fica com o resto",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "FAÇA HOJE",
+     "itens": [
+      {
+       "t": "Consultar se tem pagamento",
+       "ok": true,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "t": "Ver como retirar",
+       "ok": true,
+       "linha": 5,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você esqueceu esse dinheiro?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quem pode receber o abono? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

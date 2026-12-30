@@ -1,0 +1,197 @@
+{
+ "shorts": [
+  {
+   "id": "03-malha-fina-restituicao",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta"
+    ],
+    "trechos": [
+     "A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro",
+     "141.594 contribuintes recebem R$ 498,5 milhões",
+     "90.968 contribuintes que usaram a declaração pré-preenchida e/ou optaram simultaneamente por receber a restituição via Pix",
+     "24.690 contribuintes de 60 a 79 anos (prioridade legal)",
+     "Aberta no último dia 22, a consulta pode ser feita na página da Receita Federal na internet"
+    ]
+   },
+   "titulo_yt": "Malha fina: a Receita paga HOJE. Seu nome está no lote? 💸 #shorts",
+   "titulo_curto": "Malha fina: Receita paga lote hoje, veja se é você",
+   "descricao_yt": "A Receita Federal paga hoje o lote da malha fina de dezembro. Veja quem recebe, sem opinião de partido: só a conta.\n\nVocê está no lote? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Receita Federal, 30/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #malhafina #restituicao #impostoderenda #shorts",
+   "legenda": "A Receita Federal paga hoje o lote da malha fina de dezembro. Seu nome está no lote?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Receita Federal (30/12/2026).\n\n#plantaodotiao #malhafina #restituicao #impostoderenda #seubolso",
+   "legenda_curta": "A Receita Federal paga hoje o lote da malha fina de dezembro. Seu nome está no lote? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "malha fina",
+    "restituição",
+    "imposto de renda",
+    "receita federal",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Receita paga hoje o lote da malha fina de dezembro. Quem caiu na malha e se acertou pode receber ainda hoje!",
+     "tela": "A Receita paga hoje o lote da malha fina de dezembro. Quem caiu na malha e se acertou pode receber ainda hoje!"
+    },
+    {
+     "fala": "Ao todo, cento e quarenta e um mil contribuintes recebem quatrocentos e noventa e oito milhões e quinhentos mil reais.",
+     "tela": "Ao todo, 141 mil contribuintes recebem R$ 498,5 milhões."
+    },
+    {
+     "fala": "O lote também traz restituições residuais de anos anteriores, e o pagamento sai ao longo do dia.",
+     "tela": "O lote também traz restituições residuais de anos anteriores, e o pagamento sai ao longo do dia."
+    },
+    {
+     "fala": "Quem tem prioridade na fila? Noventa mil, novecentos e sessenta e oito usaram a declaração pré-preenchida ou escolheram receber pelo Pix.",
+     "tela": "Quem tem prioridade na fila? 90.968 usaram a declaração pré-preenchida ou escolheram receber pelo Pix."
+    },
+    {
+     "fala": "Tem também vinte e quatro mil, seiscentos e noventa contribuintes de sessenta a setenta e nove anos, com prioridade legal.",
+     "tela": "Tem também 24.690 contribuintes de 60 a 79 anos, com prioridade legal."
+    },
+    {
+     "fala": "A consulta abriu no dia vinte e dois, e dá para fazer na página da Receita Federal na internet.",
+     "tela": "A consulta abriu no dia 22, e dá para fazer na página da Receita Federal na internet."
+    },
+    {
+     "fala": "Você está nesse lote? Comenta SIM ou NÃO!",
+     "tela": "Você está nesse lote? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quem mais tem prioridade para receber, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quem mais tem prioridade para receber, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Receita paga a *malha fina* HOJE",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "Quem se acertou pode *receber*",
+     "emoji": "💸"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 498.5,
+     "antes": "R$ ",
+     "depois": " mi",
+     "rotulo": "pagos a 141 mil contribuintes",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 2,
+     "tipo": "manchete",
+     "texto": "Pagamento sai *ao longo do dia*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Quem recebe, por grupo",
+     "barras": [
+      {
+       "rotulo": "pré-preench./Pix",
+       "valor": 90968,
+       "txt": "90.968"
+      },
+      {
+       "rotulo": "60 a 79 anos",
+       "valor": 24690,
+       "txt": "24.690"
+      },
+      {
+       "rotulo": "sem prioridade",
+       "valor": 11402,
+       "txt": "11.402"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Pix e pré-preenchida na frente!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "cards",
+     "titulo": "Quem tem prioridade?",
+     "cards": [
+      {
+       "emoji": "⚡",
+       "t": "Pré-preenchida/Pix",
+       "valor": "na frente",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🧓",
+       "t": "60 a 79 anos",
+       "valor": "prioridade legal",
+       "ok": true,
+       "linha": 4,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "COMO CONSULTAR",
+     "itens": [
+      {
+       "t": "Página da Receita Federal",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      },
+      {
+       "t": "Consulta aberta desde o dia 22",
+       "ok": true,
+       "linha": 5,
+       "palavra": 4
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você está nesse lote?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quem mais tem prioridade? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,593 @@
+{
+ "shorts": [
+  {
+   "id": "01-abono-salarial-prazo-hoje",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira"
+    ],
+    "trechos": [
+     "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício",
+     "ainda existem aproximadamente R$ 63 milhões disponíveis, distribuídos em cerca de 66 mil parcelas que não foram retiradas por 64 mil beneficiários",
+     "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT)"
+    ]
+   },
+   "titulo_yt": "Abono salarial: o prazo acaba HOJE e tem dinheiro parado 🚨 #shorts",
+   "titulo_curto": "Abono salarial: o prazo para sacar acaba hoje",
+   "descricao_yt": "O prazo para sacar o abono salarial termina hoje, 30 de dezembro. Tem dinheiro parado na Caixa. Sem opinião de partido: só a conta.\n\nVocê esqueceu algum dinheiro? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Caixa Econômica Federal, 30/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #abonosalarial #seubolso #shorts",
+   "legenda": "O prazo para sacar o abono salarial acaba hoje. Tem dinheiro parado na Caixa. Esqueceu o seu?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (30/12/2026).\n\n#plantaodotiao #abonosalarial #pis #caixa #seubolso",
+   "legenda_curta": "O prazo para sacar o abono salarial acaba hoje, e tem dinheiro parado na Caixa. Esqueceu o seu? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "abono salarial",
+    "abono salarial 2026",
+    "prazo abono",
+    "caixa",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Hoje acaba o prazo do abono salarial, e tem gente com dinheiro parado na Caixa. Será que é você?",
+     "tela": "Hoje acaba o prazo do abono salarial, e tem gente com dinheiro parado na Caixa. Será que é você?"
+    },
+    {
+     "fala": "Quem tem direito ao abono de dois mil e vinte e seis, ano-base dois mil e vinte e quatro, pode sacar só até hoje.",
+     "tela": "Quem tem direito ao abono de 2026, ano-base 2024, pode sacar só até hoje."
+    },
+    {
+     "fala": "Segundo a Caixa, ainda sobram uns sessenta e três milhões de reais, em cerca de sessenta e seis mil parcelas que ninguém retirou.",
+     "tela": "Segundo a Caixa, ainda sobram uns R$ 63 milhões, em cerca de 66 mil parcelas que ninguém retirou."
+    },
+    {
+     "fala": "São sessenta e quatro mil trabalhadores que ainda não pegaram o que é deles.",
+     "tela": "São 64 mil trabalhadores que ainda não pegaram o que é deles."
+    },
+    {
+     "fala": "E depois de hoje, o dinheiro que ninguém sacou volta para o Fundo de Amparo ao Trabalhador.",
+     "tela": "E depois de hoje, o dinheiro que ninguém sacou volta para o Fundo de Amparo ao Trabalhador."
+    },
+    {
+     "fala": "Por isso, quem não recebeu deve consultar já se o pagamento está disponível e ver como retirar.",
+     "tela": "Por isso, quem não recebeu deve consultar já se o pagamento está disponível e ver como retirar."
+    },
+    {
+     "fala": "Você esqueceu esse dinheiro? Comenta SIM ou NÃO!",
+     "tela": "Você esqueceu esse dinheiro? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quem pode receber o abono, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quem pode receber o abono, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O prazo do *abono salarial* acaba HOJE",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "manchete",
+     "texto": "Dinheiro *parado* na Caixa",
+     "emoji": "💰"
+    },
+    {
+     "linha": 1,
+     "palavra": 14,
+     "tipo": "manchete",
+     "texto": "Pode sacar só até *hoje*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 2,
+     "palavra": 6,
+     "tipo": "numero",
+     "ate": 63,
+     "antes": "R$ ",
+     "depois": " milhões",
+     "rotulo": "ainda não sacados",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 3,
+     "palavra": 1,
+     "tipo": "numero",
+     "ate": 64,
+     "antes": "",
+     "depois": " mil",
+     "rotulo": "trabalhadores sem sacar o abono",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Abono não sacado",
+     "barras": [
+      {
+       "rotulo": "parcelas",
+       "valor": 66,
+       "txt": "66 mil"
+      },
+      {
+       "rotulo": "pessoas",
+       "valor": 64,
+       "txt": "64 mil"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Ainda dá tempo!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 5,
+     "tipo": "cards",
+     "titulo": "Para onde vai o que sobrar?",
+     "cards": [
+      {
+       "emoji": "👷",
+       "t": "Você",
+       "valor": "saca hoje",
+       "ok": true,
+       "linha": 4,
+       "palavra": 7
+      },
+      {
+       "emoji": "🏛️",
+       "t": "Fundo (FAT)",
+       "valor": "fica com o resto",
+       "ok": false,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "FAÇA HOJE",
+     "itens": [
+      {
+       "t": "Consultar se tem pagamento",
+       "ok": true,
+       "linha": 5,
+       "palavra": 4
+      },
+      {
+       "t": "Ver como retirar",
+       "ok": true,
+       "linha": 5,
+       "palavra": 12
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você esqueceu esse dinheiro?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quem pode receber o abono? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-lci-lca-imposto",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda"
+    ],
+    "trechos": [
+     "quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos",
+     "A cobrança será feita diretamente na fonte e incidirá apenas sobre os ganhos",
+     "Os títulos emitidos e integralizados (efetivamente pagos pelo investidor) até 31 de dezembro de 2026 continuarão isentos"
+    ]
+   },
+   "titulo_yt": "LCI e LCA vão pagar imposto em 2027: o seu rendimento muda? 💸 #shorts",
+   "titulo_curto": "LCI e LCA passam a pagar imposto em 2027",
+   "descricao_yt": "A partir de 1º de janeiro, LCI e LCA novas pagam 5% de Imposto de Renda. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no seu bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 30/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #lci #lca #investimentos #shorts",
+   "legenda": "LCI e LCA novas vão pagar 5% de Imposto de Renda a partir de 1º de janeiro. Isso vai pesar no seu bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (30/12/2026).\n\n#plantaodotiao #lci #lca #imposto #seubolso",
+   "legenda_curta": "LCI e LCA novas vão pagar 5% de Imposto de Renda a partir de 1º de janeiro. Isso pesa no seu bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "lci",
+    "lca",
+    "imposto de renda",
+    "renda fixa",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "LCI e LCA, que não pagavam imposto, vão passar a pagar cinco por cento de Imposto de Renda. E o prazo é curto!",
+     "tela": "LCI e LCA, que não pagavam imposto, vão passar a pagar 5% de Imposto de Renda. E o prazo é curto!"
+    },
+    {
+     "fala": "A regra vale a partir de primeiro de janeiro e está na Lei quinze mil quinhentos e oitenta e oito, de dois mil e vinte e seis.",
+     "tela": "A regra vale a partir de 1º de janeiro e está na Lei 15.588, de 2026."
+    },
+    {
+     "fala": "A cobrança também alcança CRI, CRA e Letras Imobiliárias Garantidas.",
+     "tela": "A cobrança também alcança CRI, CRA e Letras Imobiliárias Garantidas."
+    },
+    {
+     "fala": "O imposto é cobrado na fonte e só incide sobre os ganhos, não sobre o dinheiro que você aplicou.",
+     "tela": "O imposto é cobrado na fonte e só incide sobre os ganhos, não sobre o dinheiro que você aplicou."
+    },
+    {
+     "fala": "E a notícia boa: o título emitido e pago por você até trinta e um de dezembro de dois mil e vinte e seis continua isento.",
+     "tela": "E a notícia boa: o título emitido e pago por você até 31 de dezembro de 2026 continua isento."
+    },
+    {
+     "fala": "Ou seja, quem aplicar a partir de janeiro vai ficar com um rendimento líquido menor.",
+     "tela": "Ou seja, quem aplicar a partir de janeiro vai ficar com um rendimento líquido menor."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quais outros títulos entram na regra, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quais outros títulos entram na regra, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "*LCI e LCA* vão pagar imposto",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "numero",
+     "ate": 5,
+     "antes": "",
+     "depois": "%",
+     "rotulo": "de Imposto de Renda sobre o rendimento",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Imposto de Renda no rendimento",
+     "de": "0%",
+     "para": "5%",
+     "rotuloDe": "até 2026",
+     "rotuloPara": "títulos novos de 2027",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "TAMBÉM ENTRAM",
+     "itens": [
+      {
+       "t": "CRI",
+       "ok": false,
+       "linha": 2,
+       "palavra": 4
+      },
+      {
+       "t": "CRA",
+       "ok": false,
+       "linha": 2,
+       "palavra": 6
+      },
+      {
+       "t": "Letras Imobiliárias Garantidas",
+       "ok": false,
+       "linha": 2,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Onde bate o imposto?",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Seus ganhos",
+       "valor": "5% de IR",
+       "ok": false,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🏦",
+       "t": "O que você aplicou",
+       "valor": "sem imposto",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Título pago até *31 de dezembro* continua isento",
+     "emoji": "✅"
+    },
+    {
+     "linha": 4,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Quem paga o imposto?",
+     "barras": [
+      {
+       "rotulo": "título antigo",
+       "valor": 0,
+       "txt": "0%"
+      },
+      {
+       "rotulo": "título novo",
+       "valor": 5,
+       "txt": "5%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Rende menos!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 5,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "Rendimento líquido *menor*",
+     "emoji": "📉"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no seu bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 9,
+     "tipo": "pergunta",
+     "texto": "Quais outros títulos entram? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-malha-fina-restituicao",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta"
+    ],
+    "trechos": [
+     "A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro",
+     "141.594 contribuintes recebem R$ 498,5 milhões",
+     "90.968 contribuintes que usaram a declaração pré-preenchida e/ou optaram simultaneamente por receber a restituição via Pix",
+     "Aberta no último dia 22, a consulta pode ser feita na página da Receita Federal na internet"
+    ]
+   },
+   "titulo_yt": "Malha fina: a Receita paga HOJE. Seu nome está no lote? 💸 #shorts",
+   "titulo_curto": "Malha fina: Receita paga lote hoje, veja se é você",
+   "descricao_yt": "A Receita Federal paga hoje o lote da malha fina de dezembro. Veja quem recebe, sem opinião de partido: só a conta.\n\nVocê está no lote? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 30/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #malhafina #restituicao #impostoderenda #shorts",
+   "legenda": "A Receita Federal paga hoje o lote da malha fina de dezembro. Seu nome está no lote?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (30/12/2026).\n\n#plantaodotiao #malhafina #restituicao #impostoderenda #seubolso",
+   "legenda_curta": "A Receita Federal paga hoje o lote da malha fina de dezembro. Seu nome está no lote? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "malha fina",
+    "restituição",
+    "imposto de renda",
+    "receita federal",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A Receita paga hoje o lote da malha fina de dezembro. Quem caiu na malha e se acertou pode receber ainda hoje!",
+     "tela": "A Receita paga hoje o lote da malha fina de dezembro. Quem caiu na malha e se acertou pode receber ainda hoje!"
+    },
+    {
+     "fala": "Ao todo, cento e quarenta e um mil contribuintes recebem quatrocentos e noventa e oito milhões e quinhentos mil reais.",
+     "tela": "Ao todo, 141 mil contribuintes recebem R$ 498,5 milhões."
+    },
+    {
+     "fala": "O lote também traz restituições residuais de anos anteriores, e o pagamento sai ao longo do dia.",
+     "tela": "O lote também traz restituições residuais de anos anteriores, e o pagamento sai ao longo do dia."
+    },
+    {
+     "fala": "Quem tem prioridade na fila? Noventa mil, novecentos e sessenta e oito usaram a declaração pré-preenchida ou escolheram receber pelo Pix.",
+     "tela": "Quem tem prioridade na fila? 90.968 usaram a declaração pré-preenchida ou escolheram receber pelo Pix."
+    },
+    {
+     "fala": "Tem também vinte e quatro mil, seiscentos e noventa contribuintes de sessenta a setenta e nove anos, com prioridade legal.",
+     "tela": "Tem também 24.690 contribuintes de 60 a 79 anos, com prioridade legal."
+    },
+    {
+     "fala": "A consulta abriu no dia vinte e dois, e dá para fazer na página da Receita Federal na internet.",
+     "tela": "A consulta abriu no dia 22, e dá para fazer na página da Receita Federal na internet."
+    },
+    {
+     "fala": "Você está nesse lote? Comenta SIM ou NÃO!",
+     "tela": "Você está nesse lote? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quem mais tem prioridade para receber, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quem mais tem prioridade para receber, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Receita paga a *malha fina* HOJE",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 12,
+     "tipo": "manchete",
+     "texto": "Quem se acertou pode *receber*",
+     "emoji": "💸"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 498.5,
+     "antes": "R$ ",
+     "depois": " mi",
+     "rotulo": "pagos a 141 mil contribuintes",
+     "cor": "verde",
+     "casas": 1
+    },
+    {
+     "linha": 2,
+     "palavra": 2,
+     "tipo": "manchete",
+     "texto": "Pagamento sai *ao longo do dia*",
+     "emoji": "⏰"
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Quem recebe, por grupo",
+     "barras": [
+      {
+       "rotulo": "pré-preench./Pix",
+       "valor": 91,
+       "txt": "90.968"
+      },
+      {
+       "rotulo": "60 a 79 anos",
+       "valor": 25,
+       "txt": "24.690"
+      },
+      {
+       "rotulo": "sem prioridade",
+       "valor": 11,
+       "txt": "11.402"
+      }
+     ],
+     "destaque": 0,
+     "nota": "Pix e pré-preenchida na frente!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "cards",
+     "titulo": "Quem tem prioridade?",
+     "cards": [
+      {
+       "emoji": "⚡",
+       "t": "Pré-preenchida/Pix",
+       "valor": "na frente",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "emoji": "🧓",
+       "t": "60 a 79 anos",
+       "valor": "prioridade legal",
+       "ok": true,
+       "linha": 4,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "COMO CONSULTAR",
+     "itens": [
+      {
+       "t": "Página da Receita Federal",
+       "ok": true,
+       "linha": 5,
+       "palavra": 13
+      },
+      {
+       "t": "Consulta aberta desde o dia 22",
+       "ok": true,
+       "linha": 5,
+       "palavra": 4
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você está nesse lote?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 8,
+     "tipo": "pergunta",
+     "texto": "Quem mais tem prioridade? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 19,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
