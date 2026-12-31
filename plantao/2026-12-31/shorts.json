@@ -1,0 +1,152 @@
+{
+ "data": "2026-12-31",
+ "texto": "plantao-2026-12-31.txt",
+ "tela": [
+  "Trabalhou na colheita e tinha medo de perder o Bolsa Família? Uma lei nova mudou isso, e saiu agora!",
+  "É a Lei 15.600, publicada terça-feira no Diário Oficial da União.",
+  "Ela diz que o salário de quem é contratado por safra não entra no cálculo da renda mensal da família.",
+  "Ou seja: dá para continuar recebendo benefícios sociais, como o Bolsa Família, mesmo durante o contrato de safra.",
+  "Safrista é o trabalhador temporário da colheita. E contrato de safra é aquele que dura conforme a atividade agrária, do preparo do solo até a colheita.",
+  "E tem mais um alívio: o patrão fica dispensado de lançar o contrato de safra no sistema e-Social para manter o benefício.",
+  "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o projeto virou lei, comenta QUERO, que eu faço a parte 2.",
+  "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2026-12-31/fontes.md",
+ "shorts": [
+  {
+   "id": "01-bolsa-familia-safrista",
+   "titulo": "Bolsa Família e trabalho na safra: nova lei muda a regra 🌾 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Safra não derruba mais o *Bolsa Família*",
+     "emoji": "🌾"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Lei nova *saiu agora*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "numero",
+     "ate": 15600,
+     "antes": "Lei ",
+     "depois": "",
+     "rotulo": "publicada no Diário Oficial da União",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 2,
+     "palavra": 5,
+     "tipo": "lista",
+     "titulo": "SALÁRIO DA SAFRA",
+     "itens": [
+      {
+       "t": "Não entra na renda familiar",
+       "ok": true,
+       "linha": 2,
+       "palavra": 8
+      },
+      {
+       "t": "Bolsa Família mantido",
+       "ok": true,
+       "linha": 3,
+       "palavra": 10
+      },
+      {
+       "t": "Outros benefícios sociais",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Salário da safra na renda da família",
+     "de": "contava",
+     "para": "não conta",
+     "rotuloDe": "risco antes",
+     "rotuloPara": "pela Lei 15.600",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem é quem na lei",
+     "cards": [
+      {
+       "emoji": "🧑‍🌾",
+       "t": "Safrista",
+       "valor": "temporário na colheita",
+       "ok": true,
+       "linha": 4,
+       "palavra": 0
+      },
+      {
+       "emoji": "📄",
+       "t": "Contrato de safra",
+       "valor": "dura conforme a safra",
+       "linha": 4,
+       "palavra": 5
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "Patrão *dispensado* do e-Social",
+     "emoji": "📋"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como o projeto virou lei? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "shorts": [
+  {
+   "id": "01-gasolina-desoneracao",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
+    ],
+    "trechos": [
+     "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina.",
+     "o desconto teve redução de R$ 0,10 por litro",
+     "O abatimento, que antes era de R$ 0,89 por litro de gasolina A",
+     "passa a ser agora de R$ 0,79 por litro",
+     "O etanol hidratado também terá a desoneração prorrogada, sem mudança: o PIS/Cofins continua zerado."
+    ]
+   },
+   "titulo_yt": "Gasolina: o desconto de imposto encolheu hoje, e agora? ⛽ #shorts",
+   "titulo_curto": "Gasolina: o desconto de imposto encolheu",
+   "descricao_yt": "O governo prorrogou até 31 de janeiro a desoneração da gasolina, mas o desconto por litro ficou menor. O que isso pode mudar na bomba, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do decreto publicado no Diário Oficial da União, 31/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #gasolina #combustivel #shorts",
+   "legenda": "O desconto de imposto na gasolina foi prorrogado até 31 de janeiro, mas ficou R$ 0,10 por litro menor. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do decreto no Diário Oficial da União (31/12/2026).\n\n#plantaodotiao #gasolina #combustivel #seubolso",
+   "legenda_curta": "O desconto de imposto na gasolina foi prorrogado, mas ficou R$ 0,10 por litro menor. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "gasolina",
+    "desoneração",
+    "combustível",
+    "preço da gasolina",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O desconto de imposto da gasolina foi prorrogado, mas diminuiu hoje! Será que isso chega na bomba do posto onde você abastece?",
+     "tela": "O desconto de imposto da gasolina foi prorrogado, mas diminuiu hoje! Será que isso chega na bomba do posto onde você abastece?"
+    },
+    {
+     "fala": "A notícia boa: o governo prorrogou até trinta e um de janeiro a desoneração dos tributos federais sobre a gasolina.",
+     "tela": "A notícia boa: o governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina."
+    },
+    {
+     "fala": "A notícia ruim: o desconto encolheu. Antes era de oitenta e nove centavos por litro de gasolina A, e agora passa a ser de setenta e nove centavos.",
+     "tela": "A notícia ruim: o desconto encolheu. Antes era de R$ 0,89 por litro de gasolina A, e agora passa a ser de R$ 0,79."
+    },
+    {
+     "fala": "Ou seja, o abatimento caiu dez centavos por litro. Gasolina A é a que sai das refinarias e entra na mistura da gasolina vendida nos postos.",
+     "tela": "Ou seja, o abatimento caiu R$ 0,10 por litro. Gasolina A é a que sai das refinarias e entra na mistura da gasolina dos postos."
+    },
+    {
+     "fala": "E o etanol hidratado? Segue sem mudança: o PIS e Cofins continuam zerados.",
+     "tela": "E o etanol hidratado? Segue sem mudança: o PIS e Cofins continuam zerados."
+    },
+    {
+     "fala": "Menos desconto de imposto significa mais custo pra quem vende. E no fim, quem costuma sentir isso é quem abastece, não é?",
+     "tela": "Menos desconto de imposto significa mais custo pra quem vende. E no fim, quem costuma sentir isso é quem abastece, não é?"
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o etanol entra nessa conta, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o etanol entra nessa conta, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O desconto da *gasolina* encolheu",
+     "emoji": "⛽"
+    },
+    {
+     "linha": 0,
+     "palavra": 15,
+     "tipo": "manchete",
+     "texto": "Vai chegar na *BOMBA*?",
+     "emoji": "😱"
+    },
+    {
+     "linha": 1,
+     "palavra": 8,
+     "tipo": "lista",
+     "titulo": "GASOLINA: O QUE MUDOU",
+     "itens": [
+      {
+       "t": "Desoneração prorrogada",
+       "ok": true,
+       "linha": 1,
+       "palavra": 8
+      },
+      {
+       "t": "Prazo: até 31 de janeiro",
+       "ok": true,
+       "linha": 1,
+       "palavra": 5
+      },
+      {
+       "t": "Desconto por litro menor",
+       "ok": false,
+       "linha": 2,
+       "palavra": 5
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 8,
+     "tipo": "compara",
+     "titulo": "Desconto por litro de gasolina A",
+     "de": "R$ 0,89",
+     "para": "R$ 0,79",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 0.1,
+     "antes": "- R$ ",
+     "depois": " por litro",
+     "rotulo": "o que o desconto perdeu",
+     "cor": "vermelho",
+     "casas": 2
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "grafico",
+     "titulo": "Desconto de imposto por litro",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 89,
+       "txt": "R$ 0,89"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 79,
+       "txt": "R$ 0,79"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Dez centavos a menos!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Combustíveis no desconto",
+     "cards": [
+      {
+       "emoji": "⛽",
+       "t": "Gasolina",
+       "valor": "- R$ 0,10",
+       "ok": false,
+       "linha": 4,
+       "palavra": 0
+      },
+      {
+       "emoji": "🌽",
+       "t": "Etanol",
+       "valor": "sem mudança",
+       "ok": true,
+       "linha": 4,
+       "palavra": 4
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Quem costuma sentir é quem *abastece*",
+     "emoji": "🚗"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "E o etanol nessa conta? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-bolsa-familia-safrista",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra"
+    ],
+    "trechos": [
+     "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família.",
+     "Lei 15.600, publicada na última terça-feira (29) no Diário Oficial da União",
+     "São considerados safristas trabalhadores temporários em colheitas.",
+     "os contratos de safra são aqueles cuja duração varia conforme a atividade agrária, desde o preparo do solo até a colheita"
+    ]
+   },
+   "titulo_yt": "Bolsa Família e trabalho na safra: nova lei muda a regra 🌾 #shorts",
+   "titulo_curto": "Trabalhou na safra e perde o Bolsa Família?",
+   "descricao_yt": "Uma nova lei diz que o salário de quem é contratado por safra não entra na conta da renda da família para manter o Bolsa Família. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Lei 15.600 publicada no Diário Oficial da União, 30/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #bolsafamilia #safra #shorts",
+   "legenda": "A Lei 15.600 diz que o salário de quem trabalha por safra não entra no cálculo da renda da família para manter o Bolsa Família. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Lei 15.600 no Diário Oficial da União (30/12/2026).\n\n#plantaodotiao #bolsafamilia #safra #seubolso",
+   "legenda_curta": "Nova lei: o salário de quem trabalha por safra não conta na renda da família para manter o Bolsa Família. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "bolsa família",
+    "trabalhador rural",
+    "safrista",
+    "lei 15.600",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Trabalhou na colheita e tinha medo de perder o Bolsa Família? Uma lei nova mudou isso, e saiu agora!",
+     "tela": "Trabalhou na colheita e tinha medo de perder o Bolsa Família? Uma lei nova mudou isso, e saiu agora!"
+    },
+    {
+     "fala": "É a Lei quinze mil e seiscentos, publicada terça-feira no Diário Oficial da União.",
+     "tela": "É a Lei 15.600, publicada terça-feira no Diário Oficial da União."
+    },
+    {
+     "fala": "Ela diz que o salário de quem é contratado por safra não entra no cálculo da renda mensal da família.",
+     "tela": "Ela diz que o salário de quem é contratado por safra não entra no cálculo da renda mensal da família."
+    },
+    {
+     "fala": "Ou seja: dá para continuar recebendo benefícios sociais, como o Bolsa Família, mesmo durante o contrato de safra.",
+     "tela": "Ou seja: dá para continuar recebendo benefícios sociais, como o Bolsa Família, mesmo durante o contrato de safra."
+    },
+    {
+     "fala": "Safrista é o trabalhador temporário da colheita. E contrato de safra é aquele que dura conforme a atividade agrária, do preparo do solo até a colheita.",
+     "tela": "Safrista é o trabalhador temporário da colheita. E contrato de safra é aquele que dura conforme a atividade agrária, do preparo do solo até a colheita."
+    },
+    {
+     "fala": "E tem mais um alívio: o patrão fica dispensado de lançar o contrato de safra no sistema e-Social para manter o benefício.",
+     "tela": "E tem mais um alívio: o patrão fica dispensado de lançar o contrato de safra no sistema e-Social para manter o benefício."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o projeto virou lei, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o projeto virou lei, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Safra não derruba mais o *Bolsa Família*",
+     "emoji": "🌾"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Lei nova *saiu agora*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 1,
+     "palavra": 3,
+     "tipo": "numero",
+     "ate": 15600,
+     "antes": "Lei ",
+     "depois": "",
+     "rotulo": "publicada no Diário Oficial da União",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 2,
+     "palavra": 5,
+     "tipo": "lista",
+     "titulo": "SALÁRIO DA SAFRA",
+     "itens": [
+      {
+       "t": "Não entra na renda familiar",
+       "ok": true,
+       "linha": 2,
+       "palavra": 8
+      },
+      {
+       "t": "Bolsa Família mantido",
+       "ok": true,
+       "linha": 3,
+       "palavra": 10
+      },
+      {
+       "t": "Outros benefícios sociais",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 6,
+     "tipo": "compara",
+     "titulo": "Salário da safra na renda da família",
+     "de": "contava",
+     "para": "não conta",
+     "rotuloDe": "risco antes",
+     "rotuloPara": "pela Lei 15.600",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "Quem é quem na lei",
+     "cards": [
+      {
+       "emoji": "🧑‍🌾",
+       "t": "Safrista",
+       "valor": "temporário na colheita",
+       "ok": true,
+       "linha": 4,
+       "palavra": 0
+      },
+      {
+       "emoji": "📄",
+       "t": "Contrato de safra",
+       "valor": "dura conforme a safra",
+       "linha": 4,
+       "palavra": 5
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 4,
+     "tipo": "manchete",
+     "texto": "Patrão *dispensado* do e-Social",
+     "emoji": "📋"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Como o projeto virou lei? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-minha-casa-minha-vida-juros",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida"
+    ],
+    "trechos": [
+     "famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600",
+     "a taxa nominal passa de 8,16% para 7,50% ao ano para não cotistas do Fundo de Garantia do Tempo de Serviço (FGTS) e de 7,66% para 7% ao ano para cotistas",
+     "Para renda de R$ 7.600,01 a R$ 9.600, as taxas não mudam."
+    ]
+   },
+   "titulo_yt": "Minha Casa Minha Vida: os juros caíram, e o seu? 🏠 #shorts",
+   "titulo_curto": "Minha Casa Minha Vida: juros menores, e o seu?",
+   "descricao_yt": "O Conselho Monetário Nacional reduziu os juros do Minha Casa, Minha Vida para parte da Faixa 3. Veja se a sua renda entrou. Sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Conselho Monetário Nacional, 31/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #minhacasaminhavida #juros #shorts",
+   "legenda": "O Conselho Monetário Nacional reduziu os juros do Minha Casa, Minha Vida para famílias da Faixa 3 com renda de R$ 5.000,01 a R$ 7.600. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Conselho Monetário Nacional (31/12/2026).\n\n#plantaodotiao #minhacasaminhavida #juros #seubolso",
+   "legenda_curta": "Os juros do Minha Casa, Minha Vida caíram para parte da Faixa 3. Sua renda entrou? Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "minha casa minha vida",
+    "juros",
+    "financiamento",
+    "faixa 3",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Os juros do Minha Casa, Minha Vida caíram para parte das famílias. A sua renda está nessa faixa?",
+     "tela": "Os juros do Minha Casa, Minha Vida caíram para parte das famílias. A sua renda está nessa faixa?"
+    },
+    {
+     "fala": "O Conselho Monetário Nacional reduziu os juros dos financiamentos com dinheiro do Fundo Social para a Faixa três.",
+     "tela": "O Conselho Monetário Nacional reduziu os juros dos financiamentos com dinheiro do Fundo Social para a Faixa 3."
+    },
+    {
+     "fala": "Vale para famílias com renda bruta por mês de cinco mil reais e um centavo até sete mil e seiscentos reais.",
+     "tela": "Vale para famílias com renda bruta por mês de R$ 5.000,01 até R$ 7.600."
+    },
+    {
+     "fala": "Quem não tem saldo no FGTS: a taxa nominal passa de oito vírgula dezesseis para sete vírgula cinquenta por cento ao ano.",
+     "tela": "Quem não tem saldo no FGTS: a taxa nominal passa de 8,16% para 7,50% ao ano."
+    },
+    {
+     "fala": "Quem é cotista do FGTS: a taxa passa de sete vírgula sessenta e seis para sete por cento ao ano.",
+     "tela": "Quem é cotista do FGTS: a taxa passa de 7,66% para 7% ao ano."
+    },
+    {
+     "fala": "Mas atenção: para renda de sete mil e seiscentos reais e um centavo até nove mil e seiscentos, as taxas não mudam.",
+     "tela": "Mas atenção: para renda de R$ 7.600,01 até R$ 9.600, as taxas não mudam."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o Conselho Monetário Nacional decide isso, comenta QUERO, que eu faço a parte dois.",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO! E se quiser saber como o Conselho Monetário Nacional decide isso, comenta QUERO, que eu faço a parte 2."
+    },
+    {
+     "fala": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Juros do *Minha Casa* caíram",
+     "emoji": "🏠"
+    },
+    {
+     "linha": 0,
+     "palavra": 13,
+     "tipo": "manchete",
+     "texto": "A SUA renda está nessa *faixa*?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 9,
+     "tipo": "lista",
+     "titulo": "QUEM GANHOU JURO MENOR",
+     "itens": [
+      {
+       "t": "Faixa 3: R$ 5.000,01 a R$ 7.600",
+       "ok": true,
+       "linha": 2,
+       "palavra": 5
+      },
+      {
+       "t": "Cotistas do FGTS",
+       "ok": true,
+       "linha": 4,
+       "palavra": 3
+      },
+      {
+       "t": "Não cotistas do FGTS",
+       "ok": true,
+       "linha": 3,
+       "palavra": 1
+      },
+      {
+       "t": "Renda de R$ 7.600,01 a R$ 9.600",
+       "ok": false,
+       "linha": 5,
+       "palavra": 3
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 8,
+     "tipo": "compara",
+     "titulo": "Juros por ano: sem saldo no FGTS",
+     "de": "8,16%",
+     "para": "7,50%",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 8,
+     "tipo": "compara",
+     "titulo": "Juros por ano: cotista do FGTS",
+     "de": "7,66%",
+     "para": "7%",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 14,
+     "tipo": "grafico",
+     "titulo": "Taxa por ano: não cotista",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 8.16,
+       "txt": "8,16%"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 7.5,
+       "txt": "7,50%"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Juro mais baixo!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 6,
+     "tipo": "cards",
+     "titulo": "Quem tem juro novo?",
+     "cards": [
+      {
+       "emoji": "✅",
+       "t": "Renda até R$ 7.600",
+       "valor": "juro menor",
+       "ok": true,
+       "linha": 5,
+       "palavra": 6
+      },
+      {
+       "emoji": "➖",
+       "t": "Renda até R$ 9.600",
+       "valor": "não mudou",
+       "linha": 5,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 10,
+     "tipo": "pergunta",
+     "texto": "Quem decide os juros? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 2,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}
