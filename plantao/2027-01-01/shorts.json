@@ -1,0 +1,183 @@
+{
+ "data": "2027-01-01",
+ "texto": "plantao-2027-01-01.txt",
+ "tela": [
+  "O salário mínimo novo já vale desde hoje, R$ 1.743. Mas o dinheiro a mais só chega em fevereiro!",
+  "O reajuste foi de 7,53%. São R$ 122 a mais do que o valor de 2026.",
+  "Quem espera o pagamento de janeiro vai receber o valor velho. Esse pagamento é referente a dezembro, e vem com R$ 1.621.",
+  "E não é só o salário. Benefício do INSS, BPC, abono salarial, seguro-desemprego e seguro-defeso também sobem junto.",
+  "Quem trabalha 40 horas por semana passa a ganhar R$ 8,72 por hora. O dia trabalhado vale R$ 58,10.",
+  "O novo valor mexe no seu bolso? Comenta SIM ou NÃO!",
+  "E se quiser saber quais benefícios sobem junto, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+ ],
+ "fontes": "plantao/2027-01-01/fontes.md",
+ "shorts": [
+  {
+   "id": "01-salario-minimo-1743",
+   "titulo": "Salário mínimo de R$ 1.743: quando o dinheiro cai? 💰 #shorts",
+   "linhas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Salário mínimo *novo* já vale!",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "o novo salário mínimo",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 17,
+     "tipo": "manchete",
+     "texto": "O dinheiro só cai em *fevereiro*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 7.53,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "reajuste sobre o valor de 2026",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Pagamento de janeiro",
+     "de": "R$ 1.621",
+     "para": "R$ 1.743",
+     "rotuloDe": "vem em janeiro",
+     "rotuloPara": "só em fevereiro",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo por ano",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "2026",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      },
+      {
+       "rotulo": "2027",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "R$ 122 a mais!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "SOBEM JUNTO",
+     "itens": [
+      {
+       "t": "Benefícios do INSS",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "t": "BPC",
+       "ok": true,
+       "linha": 3,
+       "palavra": 7
+      },
+      {
+       "t": "Abono salarial",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "t": "Seguro-desemprego",
+       "ok": true,
+       "linha": 3,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O novo valor na prática",
+     "cards": [
+      {
+       "emoji": "⏰",
+       "t": "Por hora",
+       "valor": "R$ 8,72",
+       "ok": true,
+       "linha": 4,
+       "palavra": 8
+      },
+      {
+       "emoji": "📆",
+       "t": "Dia trabalhado",
+       "valor": "R$ 58,10",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso mexe no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 5,
+     "tipo": "pergunta",
+     "texto": "Quais benefícios sobem junto? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 13,
+     "tipo": "inscrever"
+    }
+   ],
+   "loop": true
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "shorts": [
+  {
+   "id": "01-salario-minimo-1743",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
+    ],
+    "trechos": [
+     "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+     "O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122",
+     "os trabalhadores só vão receber o novo valor em fevereiro",
+     "O pagamento de janeiro, referente a dezembro, ainda vem com o valor de 2026, de R$ 1.621",
+     "benefícios do Instituto Nacional do Seguro Social (INSS) Benefício de Prestação Continuada (BPC) abono salarial PIS/Pasep seguro-desemprego seguro-defeso"
+    ]
+   },
+   "titulo_yt": "Salário mínimo de R$ 1.743: quando o dinheiro cai? 💰 #shorts",
+   "titulo_curto": "Salário mínimo de R$ 1.743: quando o dinheiro cai?",
+   "descricao_yt": "O salário mínimo novo já vale, mas o dinheiro só chega em fevereiro. Entenda o que muda no seu bolso, sem opinião de partido: só a conta.\n\nO novo valor mexe no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 01/01/2027.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #salariominimo #inss #shorts",
+   "legenda": "O salário mínimo novo é de R$ 1.743, mas só cai na conta em fevereiro. Isso mexe no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (01/01/2027).\n\n#plantaodotiao #salariominimo #inss #bpc #seubolso",
+   "legenda_curta": "O salário mínimo novo é de R$ 1.743, mas só cai na conta em fevereiro. Isso mexe no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário mínimo",
+    "salário mínimo 2027",
+    "inss",
+    "bpc",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "O salário mínimo novo já vale desde hoje, mil setecentos e quarenta e três reais. Mas o dinheiro a mais só chega em fevereiro!",
+     "tela": "O salário mínimo novo já vale desde hoje, R$ 1.743. Mas o dinheiro a mais só chega em fevereiro!"
+    },
+    {
+     "fala": "O reajuste foi de sete vírgula cinco três por cento. São cento e vinte e dois reais a mais do que o valor de dois mil e vinte e seis.",
+     "tela": "O reajuste foi de 7,53%. São R$ 122 a mais do que o valor de 2026."
+    },
+    {
+     "fala": "Quem espera o pagamento de janeiro vai receber o valor velho. Esse pagamento é referente a dezembro, e vem com mil seiscentos e vinte e um reais.",
+     "tela": "Quem espera o pagamento de janeiro vai receber o valor velho. Esse pagamento é referente a dezembro, e vem com R$ 1.621."
+    },
+    {
+     "fala": "E não é só o salário. Benefício do INSS, BPC, abono salarial, seguro-desemprego e seguro-defeso também sobem junto.",
+     "tela": "E não é só o salário. Benefício do INSS, BPC, abono salarial, seguro-desemprego e seguro-defeso também sobem junto."
+    },
+    {
+     "fala": "Quem trabalha quarenta horas por semana passa a ganhar oito reais e setenta e dois centavos por hora. O dia trabalhado vale cinquenta e oito reais e dez centavos.",
+     "tela": "Quem trabalha 40 horas por semana passa a ganhar R$ 8,72 por hora. O dia trabalhado vale R$ 58,10."
+    },
+    {
+     "fala": "O novo valor mexe no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "O novo valor mexe no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quais benefícios sobem junto, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quais benefícios sobem junto, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Salário mínimo *novo* já vale!",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 7,
+     "tipo": "numero",
+     "ate": 1743,
+     "antes": "R$ ",
+     "depois": "",
+     "rotulo": "o novo salário mínimo",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 0,
+     "palavra": 17,
+     "tipo": "manchete",
+     "texto": "O dinheiro só cai em *fevereiro*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "numero",
+     "ate": 7.53,
+     "antes": "+ ",
+     "depois": "%",
+     "rotulo": "reajuste sobre o valor de 2026",
+     "cor": "verde",
+     "casas": 2
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Pagamento de janeiro",
+     "de": "R$ 1.621",
+     "para": "R$ 1.743",
+     "rotuloDe": "vem em janeiro",
+     "rotuloPara": "só em fevereiro",
+     "ruim": true
+    },
+    {
+     "linha": 2,
+     "palavra": 7,
+     "tipo": "grafico",
+     "titulo": "Salário mínimo por ano",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "2026",
+       "valor": 1621,
+       "txt": "R$ 1.621"
+      },
+      {
+       "rotulo": "2027",
+       "valor": 1743,
+       "txt": "R$ 1.743"
+      }
+     ],
+     "destaque": 1,
+     "nota": "R$ 122 a mais!",
+     "cor": "verde"
+    },
+    {
+     "linha": 3,
+     "palavra": 4,
+     "tipo": "lista",
+     "titulo": "SOBEM JUNTO",
+     "itens": [
+      {
+       "t": "Benefícios do INSS",
+       "ok": true,
+       "linha": 3,
+       "palavra": 5
+      },
+      {
+       "t": "BPC",
+       "ok": true,
+       "linha": 3,
+       "palavra": 7
+      },
+      {
+       "t": "Abono salarial",
+       "ok": true,
+       "linha": 3,
+       "palavra": 8
+      },
+      {
+       "t": "Seguro-desemprego",
+       "ok": true,
+       "linha": 3,
+       "palavra": 10
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O novo valor na prática",
+     "cards": [
+      {
+       "emoji": "⏰",
+       "t": "Por hora",
+       "valor": "R$ 8,72",
+       "ok": true,
+       "linha": 4,
+       "palavra": 8
+      },
+      {
+       "emoji": "📆",
+       "t": "Dia trabalhado",
+       "valor": "R$ 58,10",
+       "ok": true,
+       "linha": 4,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso mexe no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 6,
+     "palavra": 5,
+     "tipo": "pergunta",
+     "texto": "Quais benefícios sobem junto? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 13,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "02-cartao-rotativo",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro"
+    ],
+    "trechos": [
+     "As instituições financeiras terão novas obrigações para acompanhar o uso do crédito rotativo do cartão a partir desta sexta-feira, 1º de janeiro",
+     "A medida integra um pacote do BC para conter o superendividamento das famílias",
+     "A norma determina que bancos e instituições de pagamento considerem informações consolidadas sobre as operações de crédito dos clientes, incluindo o uso do rotativo em diferentes instituições",
+     "Após a identificação do perfil dos superendividados, o BC diminuirá os limites de crédito no rotativo do cartão",
+     "Bancos cruzarão dados de clientes; limites caem a partir de julho"
+    ]
+   },
+   "titulo_yt": "Cartão de crédito: o banco vai cruzar seus dados e baixar seu limite? 💳 #shorts",
+   "titulo_curto": "Cartão de crédito: seu limite pode cair em julho?",
+   "descricao_yt": "Desde 1º de janeiro, os bancos passam a cruzar dados de quem usa o rotativo do cartão. O que isso muda no seu bolso, sem opinião de partido: só a conta.\n\nO rotativo pesa no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, 01/01/2027.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #cartaodecredito #rotativo #shorts",
+   "legenda": "Desde 1º de janeiro, os bancos cruzam dados de quem usa o rotativo do cartão, e os limites caem a partir de julho. Isso pesa no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil (01/01/2027).\n\n#plantaodotiao #cartaodecredito #rotativo #bancocentral #seubolso",
+   "legenda_curta": "Desde 1º de janeiro, os bancos cruzam dados de quem usa o rotativo do cartão, e os limites caem a partir de julho. Isso pesa no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "cartão de crédito",
+    "rotativo",
+    "banco central",
+    "superendividamento",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "A partir de hoje, os bancos vão olhar o quanto você usa o rotativo do cartão em todos os bancos. E o seu limite pode cair!",
+     "tela": "A partir de hoje, os bancos vão olhar o quanto você usa o rotativo do cartão em todos os bancos. E o seu limite pode cair!"
+    },
+    {
+     "fala": "A regra é do Banco Central e começou a valer hoje, primeiro de janeiro. Faz parte de um pacote para conter o superendividamento das famílias.",
+     "tela": "A regra é do Banco Central e começou a valer hoje, 1º de janeiro. Faz parte de um pacote para conter o superendividamento das famílias."
+    },
+    {
+     "fala": "Na prática, bancos e instituições de pagamento vão juntar informações do seu crédito, inclusive do rotativo em diferentes instituições.",
+     "tela": "Na prática, bancos e instituições de pagamento vão juntar informações do seu crédito, inclusive do rotativo em diferentes instituições."
+    },
+    {
+     "fala": "O objetivo é identificar quem recorre com frequência ao rotativo. Depois de identificar esse perfil, o Banco Central vai diminuir os limites de crédito no rotativo.",
+     "tela": "O objetivo é identificar quem recorre com frequência ao rotativo. Depois de identificar esse perfil, o Banco Central vai diminuir os limites de crédito no rotativo."
+    },
+    {
+     "fala": "Mas calma, essa redução não começa agora. Os limites caem a partir de julho.",
+     "tela": "Mas calma, essa redução não começa agora. Os limites caem a partir de julho."
+    },
+    {
+     "fala": "Você usa o rotativo do cartão? Comenta SIM ou NÃO!",
+     "tela": "Você usa o rotativo do cartão? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como o Banco Central vai olhar os seus dados, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como o Banco Central vai olhar os seus dados, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Seu *limite do cartão* pode cair",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 10,
+     "tipo": "manchete",
+     "texto": "Bancos vão *cruzar seus dados*",
+     "emoji": "🔎"
+    },
+    {
+     "linha": 1,
+     "palavra": 4,
+     "tipo": "cards",
+     "titulo": "Quem faz o quê",
+     "cards": [
+      {
+       "emoji": "🏦",
+       "t": "Banco Central",
+       "valor": "criou a regra",
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "emoji": "💳",
+       "t": "Bancos",
+       "valor": "cruzam dados",
+       "ok": false,
+       "linha": 2,
+       "palavra": 0
+      },
+      {
+       "emoji": "👨‍👩‍👧",
+       "t": "Famílias",
+       "valor": "menos dívida",
+       "ok": true,
+       "linha": 1,
+       "palavra": 17
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 3,
+     "tipo": "lista",
+     "titulo": "O QUE OS BANCOS VÃO JUNTAR",
+     "itens": [
+      {
+       "t": "Todo o seu crédito",
+       "ok": true,
+       "linha": 2,
+       "palavra": 9
+      },
+      {
+       "t": "Rotativo de cada banco",
+       "ok": true,
+       "linha": 2,
+       "palavra": 14
+      },
+      {
+       "t": "Uso frequente do rotativo",
+       "ok": false,
+       "linha": 3,
+       "palavra": 7
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 14,
+     "tipo": "compara",
+     "titulo": "Limite do rotativo",
+     "de": "hoje",
+     "para": "menor",
+     "rotuloDe": "quem usa sempre",
+     "rotuloPara": "depois da identificação",
+     "ruim": true
+    },
+    {
+     "linha": 4,
+     "palavra": 3,
+     "tipo": "grafico",
+     "titulo": "Quando cada coisa acontece",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "1º de janeiro",
+       "valor": 1,
+       "txt": "cruzam dados"
+      },
+      {
+       "rotulo": "julho",
+       "valor": 7,
+       "txt": "limite cai"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Limite cai em julho!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "Os limites caem em *julho*",
+     "emoji": "📉"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você usa o rotativo do cartão?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "💳"
+    },
+    {
+     "linha": 6,
+     "palavra": 5,
+     "tipo": "pergunta",
+     "texto": "Como o Banco Central olha seus dados? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 6,
+     "palavra": 17,
+     "tipo": "inscrever"
+    }
+   ]
+  },
+  {
+   "id": "03-mei-divida-perdoada",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
+    ],
+    "trechos": [
+     "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro",
+     "a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício",
+     "a elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI",
+     "Em 2028, o limite sobe para R$ 140 mil de faturamento anual",
+     "A remissão contempla débitos vencidos até 13 de outubro de 2026, incluindo valores originais, multas, juros e encargos",
+     "cerca de 4 milhões de contribuintes poderão ser beneficiados"
+    ]
+   },
+   "titulo_yt": "Dívida do MEI perdoada: você está nessa lista de 4 milhões? 🚨 #shorts",
+   "titulo_curto": "Dívida do MEI perdoada: você está na lista?",
+   "descricao_yt": "A dívida de Previdência do MEI começa a ser perdoada hoje, sem pedir nada. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nVocê é MEI ou conhece um? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional, 31/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #mei #dividas #shorts",
+   "legenda": "Dívidas de Previdência do MEI começam a ser perdoadas hoje, sem pedir nada, e o teto sobe para R$ 110 mil. Você é MEI ou conhece um?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional (31/12/2026).\n\n#plantaodotiao #mei #dividas #microempreendedor #seubolso",
+   "legenda_curta": "Dívidas de Previdência do MEI começam a ser perdoadas hoje, sem pedir nada, e o teto sobe para R$ 110 mil. Você é MEI ou conhece um? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "mei",
+    "dívida do mei",
+    "microempreendedor individual",
+    "perdão de dívidas",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Hoje começa o perdão automático das dívidas de Previdência do MEI. Cerca de quatro milhões de pessoas podem ser beneficiadas!",
+     "tela": "Hoje começa o perdão automático das dívidas de Previdência do MEI. Cerca de 4 milhões de pessoas podem ser beneficiadas!"
+    },
+    {
+     "fala": "E não precisa pedir nada. Não precisa pagar taxa e nem contratar ninguém para garantir o benefício.",
+     "tela": "E não precisa pedir nada. Não precisa pagar taxa e nem contratar ninguém para garantir o benefício."
+    },
+    {
+     "fala": "O perdão vale para débitos vencidos até treze de outubro de dois mil e vinte e seis. Entram o valor original, as multas, os juros e os encargos.",
+     "tela": "O perdão vale para débitos vencidos até 13 de outubro de 2026. Entram o valor original, as multas, os juros e os encargos."
+    },
+    {
+     "fala": "Outra mudança que começa hoje: o teto do MEI sobe de oitenta e um mil para cento e dez mil reais de faturamento por ano.",
+     "tela": "Outra mudança que começa hoje: o teto do MEI sobe de R$ 81 mil para R$ 110 mil de faturamento por ano."
+    },
+    {
+     "fala": "Em dois mil e vinte e oito, o limite sobe de novo, para cento e quarenta mil reais.",
+     "tela": "Em 2028, o limite sobe de novo, para R$ 140 mil."
+    },
+    {
+     "fala": "O cancelamento começa em janeiro, mas a orientação é esperar até o dia dez para consultar a situação atualizada.",
+     "tela": "O cancelamento começa em janeiro, mas a orientação é esperar até o dia 10 para consultar a situação atualizada."
+    },
+    {
+     "fala": "Você é MEI ou conhece um? Comenta SIM ou NÃO!",
+     "tela": "Você é MEI ou conhece um? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber onde consultar a sua dívida, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber onde consultar a sua dívida, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dívida do MEI *perdoada* hoje",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 10,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "cerca de ",
+     "depois": " milhões",
+     "rotulo": "de contribuintes podem ser beneficiados",
+     "cor": "verde",
+     "casas": 0
+    },
+    {
+     "linha": 1,
+     "palavra": 2,
+     "tipo": "lista",
+     "titulo": "NÃO PRECISA",
+     "itens": [
+      {
+       "t": "Pedir nada",
+       "ok": true,
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "t": "Pagar taxa",
+       "ok": true,
+       "linha": 1,
+       "palavra": 7
+      },
+      {
+       "t": "Contratar ninguém",
+       "ok": true,
+       "linha": 1,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 9,
+     "tipo": "cards",
+     "titulo": "O que entra no perdão",
+     "cards": [
+      {
+       "emoji": "💰",
+       "t": "Valor original",
+       "valor": "perdoado",
+       "ok": true,
+       "linha": 2,
+       "palavra": 15
+      },
+      {
+       "emoji": "⚠️",
+       "t": "Multas",
+       "valor": "perdoadas",
+       "ok": true,
+       "linha": 2,
+       "palavra": 18
+      },
+      {
+       "emoji": "📈",
+       "t": "Juros",
+       "valor": "perdoados",
+       "ok": true,
+       "linha": 2,
+       "palavra": 21
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 5,
+     "tipo": "compara",
+     "titulo": "Teto de faturamento do MEI",
+     "de": "R$ 81 mil",
+     "para": "R$ 110 mil",
+     "rotuloDe": "até ontem",
+     "rotuloPara": "a partir de hoje",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Teto anual do MEI",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 81,
+       "txt": "R$ 81 mil"
+      },
+      {
+       "rotulo": "hoje",
+       "valor": 110,
+       "txt": "R$ 110 mil"
+      },
+      {
+       "rotulo": "2028",
+       "valor": 140,
+       "txt": "R$ 140 mil"
+      }
+     ],
+     "destaque": 2,
+     "nota": "Em 2028 sobe de novo!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "manchete",
+     "texto": "Espere até o *dia 10* para consultar",
+     "emoji": "📅"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Você é MEI ou conhece um?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 6,
+     "tipo": "pergunta",
+     "texto": "Onde consultar sua dívida? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 18,
+     "tipo": "inscrever"
+    }
+   ]
+  }
+ ]
+}
