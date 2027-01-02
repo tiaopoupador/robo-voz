@@ -1,0 +1,16 @@
+[
+ {
+  "id": "plantao-01-cartao-rotativo",
+  "quando": "2027-01-02T12:30:00-03:00",
+  "redes": {
+   "youtube": "https://youtube.com/shorts/nlzfhq9Z8ZA",
+   "instagram-story": "agendado 12:34",
+   "facebook-story": "agendado 12:37",
+   "instagram": "agendado 12:32",
+   "facebook": "agendado 12:35",
+   "zernio-tiktok": "agendado 12:39",
+   "pinterest": "agendado 12:43",
+   "bluesky": "agendado 12:47"
+  }
+ }
+]
