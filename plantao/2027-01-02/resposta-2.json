@@ -1,0 +1,220 @@
+{
+ "shorts": [
+  {
+   "id": "01-dividas-mei",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
+    ],
+    "trechos": [
+     "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro",
+     "dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício",
+     "elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI",
+     "A remissão contempla débitos vencidos até 13 de outubro de 2026, incluindo valores originais, multas, juros e encargos",
+     "cerca de 4 milhões de contribuintes poderão ser beneficiados",
+     "a orientação é que os empreendedores aguardem até o dia 10 do mês para consultar a situação atualizada"
+    ]
+   },
+   "titulo_yt": "Dívida do MEI perdoada sozinha: a sua entrou? 🚨 #shorts",
+   "titulo_curto": "Dívida do MEI perdoada: a sua entrou?",
+   "descricao_yt": "A dívida do MEI com a Previdência começou a ser perdoada automaticamente. Sem pedir nada, sem pagar taxa. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional, 31/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #mei #microempreendedor #dividas #shorts",
+   "legenda": "A dívida do MEI com a Previdência começou a ser perdoada automaticamente. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional (31/12/2026).\n\n#plantaodotiao #mei #microempreendedor #dividas #seubolso",
+   "legenda_curta": "A dívida do MEI com a Previdência começou a ser perdoada automaticamente, sem pedir nada. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "mei",
+    "dívida do mei",
+    "microempreendedor individual",
+    "perdão de dívidas",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Desde ontem, a dívida do MEI com a Previdência começou a ser perdoada sozinha. E a pergunta é: a sua entrou?",
+     "tela": "Desde ontem, a dívida do MEI com a Previdência começou a ser perdoada sozinha. E a pergunta é: a sua entrou?"
+    },
+    {
+     "fala": "Não precisa pedir nada, não precisa pagar taxa e nem contratar ninguém. O perdão é automático.",
+     "tela": "Não precisa pedir nada, não precisa pagar taxa e nem contratar ninguém. O perdão é automático."
+    },
+    {
+     "fala": "Vale para dívida vencida até treze de outubro de dois mil e vinte e seis. Entram o valor original, as multas, os juros e os encargos.",
+     "tela": "Vale para dívida vencida até 13 de outubro de 2026. Entram o valor original, as multas, os juros e os encargos."
+    },
+    {
+     "fala": "Pela estimativa do governo, cerca de quatro milhões de contribuintes podem ser beneficiados.",
+     "tela": "Pela estimativa do governo, cerca de 4 milhões de contribuintes podem ser beneficiados."
+    },
+    {
+     "fala": "E tem mais: o teto para ser MEI subiu de oitenta e um mil para cento e dez mil reais de faturamento por ano.",
+     "tela": "E tem mais: o teto para ser MEI subiu de R$ 81 mil para R$ 110 mil de faturamento por ano."
+    },
+    {
+     "fala": "Mas calma: a orientação é esperar até o dia dez do mês para consultar sua situação atualizada.",
+     "tela": "Mas calma: a orientação é esperar até o dia 10 do mês para consultar sua situação atualizada."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber onde consultar sua situação, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber onde consultar sua situação, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dívida do MEI *perdoada sozinha*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de contribuintes podem ser beneficiados",
+     "cor": "verde"
+    },
+    {
+     "linha": 0,
+     "palavra": 16,
+     "tipo": "manchete",
+     "texto": "A *SUA* dívida entrou?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE VOCÊ NÃO PRECISA FAZER",
+     "itens": [
+      {
+       "t": "Pedir o perdão",
+       "ok": true,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "t": "Pagar taxa",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Contratar ninguém",
+       "ok": true,
+       "linha": 1,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que o perdão apaga",
+     "cards": [
+      {
+       "emoji": "💰",
+       "t": "Valor original",
+       "valor": "perdoado",
+       "ok": true,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "emoji": "⚠️",
+       "t": "Multas",
+       "valor": "perdoadas",
+       "ok": true,
+       "linha": 2,
+       "palavra": 16
+      },
+      {
+       "emoji": "📈",
+       "t": "Juros e encargos",
+       "valor": "perdoados",
+       "ok": true,
+       "linha": 2,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Teto de faturamento do MEI por ano",
+     "de": "R$ 81 mil",
+     "para": "R$ 110 mil",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Teto anual do MEI",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 81,
+       "txt": "R$ 81 mil"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 110,
+       "txt": "R$ 110 mil"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Teto maior para faturar!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 10,
+     "antes": "dia ",
+     "depois": "",
+     "rotulo": "do mês para consultar a situação atualizada",
+     "cor": "verde"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 5,
+     "tipo": "pergunta",
+     "texto": "Onde consultar sua situação? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 17,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}

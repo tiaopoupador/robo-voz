@@ -1,0 +1,644 @@
+{
+ "shorts": [
+  {
+   "id": "01-dividas-mei",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
+    ],
+    "trechos": [
+     "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro",
+     "dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício",
+     "elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI",
+     "A remissão contempla débitos vencidos até 13 de outubro de 2026, incluindo valores originais, multas, juros e encargos",
+     "cerca de 4 milhões de contribuintes poderão ser beneficiados",
+     "a orientação é que os empreendedores aguardem até o dia 10 do mês para consultar a situação atualizada"
+    ]
+   },
+   "titulo_yt": "Dívida do MEI perdoada sozinha: a sua entrou? 🚨 #shorts",
+   "titulo_curto": "Dívida do MEI perdoada: a sua entrou?",
+   "descricao_yt": "A dívida do MEI com a Previdência começou a ser perdoada automaticamente. Sem pedir nada, sem pagar taxa. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional, 31/12/2026.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #mei #microempreendedor #dividas #shorts",
+   "legenda": "A dívida do MEI com a Previdência começou a ser perdoada automaticamente. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados da Procuradoria-Geral da Fazenda Nacional (31/12/2026).\n\n#plantaodotiao #mei #microempreendedor #dividas #seubolso",
+   "legenda_curta": "A dívida do MEI com a Previdência começou a ser perdoada automaticamente, sem pedir nada. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "mei",
+    "dívida do mei",
+    "microempreendedor individual",
+    "perdão de dívidas",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Desde ontem, a dívida do MEI com a Previdência começou a ser perdoada sozinha. E a pergunta é: a sua entrou?",
+     "tela": "Desde ontem, a dívida do MEI com a Previdência começou a ser perdoada sozinha. E a pergunta é: a sua entrou?"
+    },
+    {
+     "fala": "Não precisa pedir nada, não precisa pagar taxa e nem contratar ninguém. O perdão é automático.",
+     "tela": "Não precisa pedir nada, não precisa pagar taxa e nem contratar ninguém. O perdão é automático."
+    },
+    {
+     "fala": "Vale para dívida vencida até treze de outubro de dois mil e vinte e seis. Entram o valor original, as multas, os juros e os encargos.",
+     "tela": "Vale para dívida vencida até 13 de outubro de 2026. Entram o valor original, as multas, os juros e os encargos."
+    },
+    {
+     "fala": "Pela estimativa do governo, cerca de quatro milhões de contribuintes podem ser beneficiados.",
+     "tela": "Pela estimativa do governo, cerca de 4 milhões de contribuintes podem ser beneficiados."
+    },
+    {
+     "fala": "E tem mais: o teto para ser MEI subiu de oitenta e um mil para cento e dez mil reais de faturamento por ano.",
+     "tela": "E tem mais: o teto para ser MEI subiu de R$ 81 mil para R$ 110 mil de faturamento por ano."
+    },
+    {
+     "fala": "Mas calma: a orientação é esperar até o dia dez do mês para consultar sua situação atualizada.",
+     "tela": "Mas calma: a orientação é esperar até o dia 10 do mês para consultar sua situação atualizada."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber onde consultar sua situação, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber onde consultar sua situação, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Dívida do MEI *perdoada sozinha*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 4,
+     "antes": "",
+     "depois": " mi",
+     "rotulo": "de contribuintes podem ser beneficiados",
+     "cor": "verde"
+    },
+    {
+     "linha": 0,
+     "palavra": 16,
+     "tipo": "manchete",
+     "texto": "A *SUA* dívida entrou?",
+     "emoji": "🤔"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE VOCÊ NÃO PRECISA FAZER",
+     "itens": [
+      {
+       "t": "Pedir o perdão",
+       "ok": true,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "t": "Pagar taxa",
+       "ok": true,
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "t": "Contratar ninguém",
+       "ok": true,
+       "linha": 1,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que o perdão apaga",
+     "cards": [
+      {
+       "emoji": "💰",
+       "t": "Valor original",
+       "valor": "perdoado",
+       "ok": true,
+       "linha": 2,
+       "palavra": 13
+      },
+      {
+       "emoji": "⚠️",
+       "t": "Multas",
+       "valor": "perdoadas",
+       "ok": true,
+       "linha": 2,
+       "palavra": 16
+      },
+      {
+       "emoji": "📈",
+       "t": "Juros e encargos",
+       "valor": "perdoados",
+       "ok": true,
+       "linha": 2,
+       "palavra": 19
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Teto de faturamento do MEI por ano",
+     "de": "R$ 81 mil",
+     "para": "R$ 110 mil",
+     "rotuloDe": "até 2026",
+     "rotuloPara": "a partir de 2027",
+     "ruim": false
+    },
+    {
+     "linha": 4,
+     "palavra": 9,
+     "tipo": "grafico",
+     "titulo": "Teto anual do MEI",
+     "barras": [
+      {
+       "rotulo": "antes",
+       "valor": 81,
+       "txt": "R$ 81 mil"
+      },
+      {
+       "rotulo": "agora",
+       "valor": 110,
+       "txt": "R$ 110 mil"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Teto maior para faturar!",
+     "cor": "verde"
+    },
+    {
+     "linha": 5,
+     "palavra": 5,
+     "tipo": "numero",
+     "ate": 10,
+     "antes": "dia ",
+     "depois": "",
+     "rotulo": "do mês para consultar a situação atualizada",
+     "cor": "verde"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 5,
+     "tipo": "pergunta",
+     "texto": "Onde consultar sua situação? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 17,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "02-cartao-rotativo",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro"
+    ],
+    "trechos": [
+     "As instituições financeiras terão novas obrigações para acompanhar o uso do crédito rotativo do cartão a partir desta sexta-feira, 1º de janeiro",
+     "A medida integra um pacote do BC para conter o superendividamento das famílias",
+     "considerem informações consolidadas sobre as operações de crédito dos clientes, incluindo o uso do rotativo em diferentes instituições",
+     "Após a identificação do perfil dos superendividados, o BC diminuirá os limites de crédito no rotativo do cartão",
+     "limites caem a partir de julho"
+    ]
+   },
+   "titulo_yt": "Cartão de crédito: o banco vai cruzar seus dados e baixar seu limite? 💳 #shorts",
+   "titulo_curto": "Cartão: o banco vai baixar o seu limite?",
+   "descricao_yt": "Desde 1º de janeiro, os bancos passaram a vigiar o uso do rotativo do cartão em todas as instituições. Quem usa muito pode perder limite a partir de julho. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central, 01/01/2027.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #cartaodecredito #rotativo #bancocentral #shorts",
+   "legenda": "Desde 1º de janeiro, os bancos passaram a cruzar dados do uso do rotativo do cartão. Quem usa muito pode perder limite a partir de julho. Isso vai pesar no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do Banco Central (01/01/2027).\n\n#plantaodotiao #cartaodecredito #rotativo #bancocentral #seubolso",
+   "legenda_curta": "Desde 1º de janeiro os bancos cruzam dados do rotativo do cartão, e os limites caem a partir de julho. Isso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "cartão de crédito",
+    "rotativo do cartão",
+    "banco central",
+    "limite do cartão",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Desde primeiro de janeiro, os bancos passaram a vigiar o seu cartão de crédito. E quem usa o rotativo pode perder limite!",
+     "tela": "Desde 1º de janeiro, os bancos passaram a vigiar o seu cartão de crédito. E quem usa o rotativo pode perder limite!"
+    },
+    {
+     "fala": "A regra é do Banco Central e faz parte de um pacote para conter o superendividamento das famílias.",
+     "tela": "A regra é do Banco Central e faz parte de um pacote para conter o superendividamento das famílias."
+    },
+    {
+     "fala": "Antes, cada banco olhava só a sua conta. Agora eles têm de juntar as informações do uso do rotativo em diferentes instituições.",
+     "tela": "Antes, cada banco olhava só a sua conta. Agora eles têm de juntar as informações do uso do rotativo em diferentes instituições."
+    },
+    {
+     "fala": "O objetivo é identificar quem recorre ao rotativo com frequência, mesmo que use vários bancos.",
+     "tela": "O objetivo é identificar quem recorre ao rotativo com frequência, mesmo que use vários bancos."
+    },
+    {
+     "fala": "Depois de identificar esse perfil, o Banco Central vai diminuir os limites de crédito no rotativo do cartão.",
+     "tela": "Depois de identificar esse perfil, o Banco Central vai diminuir os limites de crédito no rotativo do cartão."
+    },
+    {
+     "fala": "Mas isso não começa já: a redução dos limites está prevista para julho.",
+     "tela": "Mas isso não começa já: a redução dos limites está prevista para julho."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber como o banco vai acompanhar o seu uso, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber como o banco vai acompanhar o seu uso, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Bancos vão *vigiar* seu cartão",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 8,
+     "tipo": "manchete",
+     "texto": "Quem usa o rotativo pode *perder limite*",
+     "emoji": "💳"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O pacote do Banco Central",
+     "cards": [
+      {
+       "emoji": "🏦",
+       "t": "Banco Central",
+       "valor": "criou a regra",
+       "linha": 1,
+       "palavra": 4
+      },
+      {
+       "emoji": "👨‍👩‍👧",
+       "t": "Famílias",
+       "valor": "menos dívida",
+       "ok": true,
+       "linha": 1,
+       "palavra": 14
+      },
+      {
+       "emoji": "💳",
+       "t": "Rotativo",
+       "valor": "mais vigiado",
+       "ok": false,
+       "linha": 1,
+       "palavra": 16
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Como o banco olha o seu rotativo",
+     "de": "1 banco",
+     "para": "todos",
+     "rotuloDe": "antes",
+     "rotuloPara": "agora",
+     "ruim": true
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "O QUE O BANCO QUER DESCOBRIR",
+     "itens": [
+      {
+       "t": "Quem usa rotativo com frequência",
+       "ok": false,
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "t": "Mesmo em vários bancos",
+       "ok": false,
+       "linha": 3,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "O limite do rotativo vai *diminuir*",
+     "emoji": "📉"
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Linha do tempo das novas regras",
+     "modo": "barras",
+     "barras": [
+      {
+       "rotulo": "1º de janeiro",
+       "valor": 1,
+       "txt": "Bancos cruzam dados"
+      },
+      {
+       "rotulo": "julho",
+       "valor": 2,
+       "txt": "Limites caem"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Limite menor a partir de julho!",
+     "cor": "vermelho"
+    },
+    {
+     "linha": 5,
+     "palavra": 10,
+     "tipo": "manchete",
+     "texto": "Redução prevista para *julho*",
+     "emoji": "📅"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 5,
+     "tipo": "pergunta",
+     "texto": "Como o banco acompanha seu uso? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 20,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  },
+  {
+   "id": "03-salario-paternidade",
+   "fonte": {
+    "urls": [
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda"
+    ],
+    "trechos": [
+     "A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social (INSS) poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social",
+     "O benefício garante renda durante o período de afastamento do trabalho para cuidar do filho, em casos de nascimento, adoção ou guarda judicial para fins de adoção de criança ou adolescente",
+     "Criado pela Lei 15.371, de março do ano passado, o benefício foi regulamentado pelo Decreto 13.213",
+     "O período de afastamento será ampliado gradualmente",
+     "Para ter direito, o segurado precisa se afastar do trabalho ou de outras atividades remuneradas durante o benefício",
+     "Trabalhadores com carteira assinada; Empregados domésticos; Trabalhadores avulsos"
+    ]
+   },
+   "titulo_yt": "Salário-paternidade do INSS: já dá para pedir? 👶 #shorts",
+   "titulo_curto": "Salário-paternidade do INSS: já dá para pedir?",
+   "descricao_yt": "O salário-paternidade já pode ser pedido ao INSS desde 1º de janeiro. Quem tem direito e o que precisa fazer. O que muda no seu bolso, sem opinião de partido: só a conta.\n\nIsso vai pesar no SEU bolso? Comenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do INSS, 01/01/2027.\n\nSe inscreve no canal: todo dia tem Plantão do Tião, o que muda no SEU bolso.\n📱 O app do Tião: https://finmoovi.com/?utm_source=youtube&utm_medium=tiao-poupador&utm_campaign=plantao\n\n#plantaodotiao #inss #salariopaternidade #beneficio #shorts",
+   "legenda": "O salário-paternidade já pode ser pedido ao INSS desde 1º de janeiro. Isso vai mexer no SEU bolso?\n\nComenta SIM ou NÃO 👇\n\nFonte: Agência Brasil, com dados do INSS (01/01/2027).\n\n#plantaodotiao #inss #salariopaternidade #beneficio #seubolso",
+   "legenda_curta": "O salário-paternidade já pode ser pedido ao INSS desde 1º de janeiro. Isso vai mexer no SEU bolso? Comenta SIM ou NÃO 👇",
+   "tags": [
+    "plantão do tião",
+    "salário-paternidade",
+    "inss",
+    "benefício",
+    "licença-paternidade",
+    "tião poupador"
+   ],
+   "falas": [
+    {
+     "fala": "Desde primeiro de janeiro, já dá para pedir o salário-paternidade ao INSS. Será que você tem direito?",
+     "tela": "Desde 1º de janeiro, já dá para pedir o salário-paternidade ao INSS. Será que você tem direito?"
+    },
+    {
+     "fala": "O benefício garante renda enquanto o pai se afasta do trabalho para cuidar do filho.",
+     "tela": "O benefício garante renda enquanto o pai se afasta do trabalho para cuidar do filho."
+    },
+    {
+     "fala": "Vale para nascimento, para adoção e também para guarda judicial com fins de adoção de criança ou adolescente.",
+     "tela": "Vale para nascimento, para adoção e também para guarda judicial com fins de adoção de criança ou adolescente."
+    },
+    {
+     "fala": "Podem pedir os trabalhadores com carteira assinada, os empregados domésticos e os trabalhadores avulsos.",
+     "tela": "Podem pedir os trabalhadores com carteira assinada, os empregados domésticos e os trabalhadores avulsos."
+    },
+    {
+     "fala": "Tem uma condição: para receber, você precisa se afastar do trabalho ou de outras atividades pagas durante o benefício.",
+     "tela": "Tem uma condição: para receber, você precisa se afastar do trabalho ou de outras atividades pagas durante o benefício."
+    },
+    {
+     "fala": "E o período de afastamento vai ser ampliado aos poucos, conforme a lei.",
+     "tela": "E o período de afastamento vai ser ampliado aos poucos, conforme a lei."
+    },
+    {
+     "fala": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!",
+     "tela": "Isso vai pesar no seu bolso? Comenta SIM ou NÃO!"
+    },
+    {
+     "fala": "E se quiser saber quem mais pode pedir, comenta QUERO, que eu faço a parte dois. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que",
+     "tela": "E se quiser saber quem mais pode pedir, comenta QUERO, que eu faço a parte 2. Se inscreve, que todo dia tem Plantão do Tião, e hoje a notícia é que"
+    }
+   ],
+   "quadros": [
+    {
+     "linha": 0,
+     "palavra": 0,
+     "tipo": "manchete",
+     "texto": "Já dá para pedir o *salário-paternidade*",
+     "emoji": "🚨"
+    },
+    {
+     "linha": 0,
+     "palavra": 9,
+     "tipo": "manchete",
+     "texto": "O pedido é feito no *INSS*",
+     "emoji": "👶"
+    },
+    {
+     "linha": 1,
+     "palavra": 0,
+     "tipo": "cards",
+     "titulo": "O que o benefício faz",
+     "cards": [
+      {
+       "emoji": "💵",
+       "t": "Renda",
+       "valor": "garantida",
+       "ok": true,
+       "linha": 1,
+       "palavra": 2
+      },
+      {
+       "emoji": "👨",
+       "t": "Pai",
+       "valor": "se afasta",
+       "linha": 1,
+       "palavra": 6
+      },
+      {
+       "emoji": "👶",
+       "t": "Filho",
+       "valor": "mais cuidado",
+       "ok": true,
+       "linha": 1,
+       "palavra": 13
+      }
+     ]
+    },
+    {
+     "linha": 2,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "QUANDO VALE",
+     "itens": [
+      {
+       "t": "Nascimento",
+       "ok": true,
+       "linha": 2,
+       "palavra": 3
+      },
+      {
+       "t": "Adoção",
+       "ok": true,
+       "linha": 2,
+       "palavra": 6
+      },
+      {
+       "t": "Guarda judicial para adoção",
+       "ok": true,
+       "linha": 2,
+       "palavra": 11
+      }
+     ]
+    },
+    {
+     "linha": 3,
+     "palavra": 0,
+     "tipo": "lista",
+     "titulo": "QUEM PODE PEDIR",
+     "itens": [
+      {
+       "t": "Carteira assinada",
+       "ok": true,
+       "linha": 3,
+       "palavra": 4
+      },
+      {
+       "t": "Empregado doméstico",
+       "ok": true,
+       "linha": 3,
+       "palavra": 9
+      },
+      {
+       "t": "Trabalhador avulso",
+       "ok": true,
+       "linha": 3,
+       "palavra": 14
+      }
+     ]
+    },
+    {
+     "linha": 4,
+     "palavra": 0,
+     "tipo": "compara",
+     "titulo": "Para receber o benefício",
+     "de": "Trabalhando",
+     "para": "Afastado",
+     "rotuloDe": "sem benefício",
+     "rotuloPara": "com benefício",
+     "ruim": false
+    },
+    {
+     "linha": 5,
+     "palavra": 0,
+     "tipo": "grafico",
+     "titulo": "Período de afastamento",
+     "barras": [
+      {
+       "rotulo": "hoje",
+       "valor": 1,
+       "txt": "começa"
+      },
+      {
+       "rotulo": "depois",
+       "valor": 2,
+       "txt": "ampliado"
+      }
+     ],
+     "destaque": 1,
+     "nota": "Vai crescer aos poucos!",
+     "cor": "verde"
+    },
+    {
+     "linha": 6,
+     "palavra": 0,
+     "tipo": "pergunta",
+     "texto": "Isso vai pesar no SEU bolso?",
+     "opcoes": [
+      "SIM",
+      "NÃO"
+     ],
+     "emoji": "🤔"
+    },
+    {
+     "linha": 7,
+     "palavra": 5,
+     "tipo": "pergunta",
+     "texto": "Quem mais pode pedir? Comenta QUERO!",
+     "opcoes": [
+      "QUERO"
+     ],
+     "emoji": "🙋"
+    },
+    {
+     "linha": 7,
+     "palavra": 17,
+     "tipo": "inscrever",
+     "texto": "Todo dia tem Plantão do Tião!"
+    }
+   ]
+  }
+ ]
+}
